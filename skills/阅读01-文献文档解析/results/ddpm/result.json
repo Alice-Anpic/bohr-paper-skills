@@ -1,0 +1,4618 @@
+{
+  "schema": "pdf-layout-reader/result/v1",
+  "skill": {
+    "name": "pdf-layout-reader",
+    "version": "1.1.0"
+  },
+  "case_id": "ddpm_2col",
+  "input": {
+    "path": "ddpm_2col.pdf",
+    "sha256": "aee5e07a802e8dfd2a386374c94fd61d1d056cb7e1e0fec4f28e8120ff5d8505",
+    "bytes": 10267274,
+    "page_count": 25,
+    "pages_analysed": 3
+  },
+  "status": "success",
+  "status_reason": "structured result produced for all requested pages",
+  "document": {
+    "page_size": [
+      612.0,
+      792.0
+    ],
+    "layout": "single_column",
+    "body_font_size": 10,
+    "has_text_layer": true,
+    "chars_extracted": 9657,
+    "page_column_counts": {
+      "1": 3
+    }
+  },
+  "pages": [
+    {
+      "page": 2,
+      "size": [
+        612.0,
+        792.0
+      ],
+      "column_count": 1,
+      "gutters": [],
+      "text_x_range": [
+        107.5,
+        505.7
+      ],
+      "dropped_edge_lines": 1,
+      "block_count": 21,
+      "table_count": 0,
+      "formula_count": 2,
+      "figure_regions": [
+        [
+          157.5,
+          72.0,
+          475.5,
+          136.3
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "size": [
+        612.0,
+        792.0
+      ],
+      "column_count": 1,
+      "gutters": [],
+      "text_x_range": [
+        107.5,
+        505.7
+      ],
+      "dropped_edge_lines": 1,
+      "block_count": 46,
+      "table_count": 0,
+      "formula_count": 6,
+      "figure_regions": []
+    },
+    {
+      "page": 4,
+      "size": [
+        612.0,
+        792.0
+      ],
+      "column_count": 1,
+      "gutters": [],
+      "text_x_range": [
+        107.5,
+        505.7
+      ],
+      "dropped_edge_lines": 1,
+      "block_count": 58,
+      "table_count": 2,
+      "formula_count": 3,
+      "figure_regions": []
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p2-b1",
+      "page": 2,
+      "type": "figure_text",
+      "order": 0,
+      "bbox": [
+        276.0,
+        72.0,
+        315.1,
+        85.7
+      ],
+      "text": "p^{✓}(x^{t−1}|x^{t})",
+      "line_boxes": [
+        [
+          276.0,
+          72.0,
+          315.1,
+          85.7
+        ]
+      ],
+      "size": 7.9,
+      "bold": true,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b2",
+      "page": 2,
+      "type": "figure_text",
+      "order": 1,
+      "bbox": [
+        185.1,
+        79.9,
+        243.6,
+        100.4
+      ],
+      "text": "−! · · · −!",
+      "line_boxes": [
+        [
+          185.1,
+          79.9,
+          243.6,
+          100.4
+        ]
+      ],
+      "size": 11.8,
+      "bold": false,
+      "font": "CMSY10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b3",
+      "page": 2,
+      "type": "figure_text",
+      "order": 2,
+      "bbox": [
+        274.3,
+        79.9,
+        425.9,
+        101.6
+      ],
+      "text": "−−−−−!^{xt−1} −! · · · −! x^{0}",
+      "line_boxes": [
+        [
+          274.3,
+          79.9,
+          425.9,
+          101.6
+        ]
+      ],
+      "size": 11.8,
+      "bold": true,
+      "font": "CMSY10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b4",
+      "page": 2,
+      "type": "figure_text",
+      "order": 3,
+      "bbox": [
+        162.5,
+        80.2,
+        175.2,
+        92.9
+      ],
+      "text": "x_{T}",
+      "line_boxes": [
+        [
+          162.5,
+          80.2,
+          175.2,
+          92.9
+        ]
+      ],
+      "size": 11.8,
+      "bold": true,
+      "font": "CMBX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b5",
+      "page": 2,
+      "type": "figure_text",
+      "order": 4,
+      "bbox": [
+        253.3,
+        80.2,
+        292.0,
+        107.0
+      ],
+      "text": "x_{t}\n!",
+      "line_boxes": [
+        [
+          253.3,
+          80.2,
+          264.1,
+          92.9
+        ],
+        [
+          270.0,
+          83.6,
+          292.0,
+          107.0
+        ]
+      ],
+      "size": 11.8,
+      "bold": true,
+      "font": "CMBX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b6",
+      "page": 2,
+      "type": "figure_text",
+      "order": 5,
+      "bbox": [
+        277.7,
+        106.7,
+        313.0,
+        120.4
+      ],
+      "text": "q(x^{t}|x^{t−1})",
+      "line_boxes": [
+        [
+          277.7,
+          106.7,
+          313.0,
+          120.4
+        ]
+      ],
+      "size": 7.9,
+      "bold": true,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b7",
+      "page": 2,
+      "type": "figure_text",
+      "order": 6,
+      "bbox": [
+        189.5,
+        122.4,
+        422.5,
+        132.4
+      ],
+      "text": "Figure 2: The directed graphical model considered in this work.",
+      "line_boxes": [
+        [
+          189.5,
+          122.4,
+          422.5,
+          132.4
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b8",
+      "page": 2,
+      "type": "paragraph",
+      "order": 7,
+      "bbox": [
+        107.7,
+        142.5,
+        504.0,
+        217.9
+      ],
+      "text": "This paper presents progress in diffusion probabilistic models [53]. A diffusion probabilistic model\n(which we will call a “diffusion model” for brevity) is a parameterized Markov chain trained using\nvariational inference to produce samples matching the data after finite time. Transitions of this chain\nare learned to reverse a diffusion process, which is a Markov chain that gradually adds noise to the\ndata in the opposite direction of sampling until signal is destroyed. When the diffusion consists of\nsmall amounts of Gaussian noise, it is sufficient to set the sampling chain transitions to conditional\nGaussians too, allowing for a particularly simple neural network parameterization.",
+      "line_boxes": [
+        [
+          107.7,
+          142.5,
+          504.0,
+          152.5
+        ],
+        [
+          107.7,
+          153.4,
+          504.0,
+          163.4
+        ],
+        [
+          107.8,
+          164.4,
+          504.0,
+          174.3
+        ],
+        [
+          108.0,
+          175.2,
+          504.0,
+          185.2
+        ],
+        [
+          108.0,
+          186.1,
+          504.0,
+          196.1
+        ],
+        [
+          108.0,
+          197.0,
+          504.0,
+          207.0
+        ],
+        [
+          108.0,
+          208.0,
+          436.1,
+          217.9
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b9",
+      "page": 2,
+      "type": "paragraph",
+      "order": 8,
+      "bbox": [
+        108.0,
+        224.4,
+        505.7,
+        310.7
+      ],
+      "text": "Diffusion models are straightforward to define and efficient to train, but to the best of our knowledge,\nthere has been no demonstration that they are capable of generating high quality samples. We\nshow that diffusion models actually are capable of generating high quality samples, sometimes\nbetter than the published results on other types of generative models (Section 4). In addition, we\nshow that a certain parameterization of diffusion models reveals an equivalence with denoising\nscore matching over multiple noise levels during training and with annealed Langevin dynamics\nduring sampling (Section 3.2) [55, 61]. We obtained our best sample quality results using this\nparameterization (Section 4.2), so we consider this equivalence to be one of our primary contributions.",
+      "line_boxes": [
+        [
+          108.0,
+          224.4,
+          505.2,
+          234.3
+        ],
+        [
+          108.0,
+          235.2,
+          504.0,
+          245.3
+        ],
+        [
+          108.0,
+          246.1,
+          504.0,
+          256.2
+        ],
+        [
+          108.0,
+          257.0,
+          504.0,
+          267.1
+        ],
+        [
+          108.0,
+          267.9,
+          504.0,
+          278.0
+        ],
+        [
+          108.0,
+          278.8,
+          504.0,
+          288.9
+        ],
+        [
+          108.0,
+          289.7,
+          504.0,
+          299.8
+        ],
+        [
+          108.0,
+          300.8,
+          505.7,
+          310.7
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b10",
+      "page": 2,
+      "type": "paragraph",
+      "order": 9,
+      "bbox": [
+        108.0,
+        317.1,
+        504.2,
+        403.4
+      ],
+      "text": "Despite their sample quality, our models do not have competitive log likelihoods compared to other\nlikelihood-based models (our models do, however, have log likelihoods better than the large estimates\nannealed importance sampling has been reported to produce for energy based models and score\nmatching [11, 55]). We find that the majority of our models’ lossless codelengths are consumed\nto describe imperceptible image details (Section 4.3). We present a more refined analysis of this\nphenomenon in the language of lossy compression, and we show that the sampling procedure of\ndiffusion models is a type of progressive decoding that resembles autoregressive decoding along a bit\nordering that vastly generalizes what is normally possible with autoregressive models.",
+      "line_boxes": [
+        [
+          108.0,
+          317.1,
+          504.2,
+          327.1
+        ],
+        [
+          108.0,
+          328.1,
+          504.0,
+          338.0
+        ],
+        [
+          108.0,
+          338.9,
+          504.0,
+          348.9
+        ],
+        [
+          108.0,
+          349.8,
+          504.0,
+          359.8
+        ],
+        [
+          108.0,
+          360.7,
+          504.0,
+          370.7
+        ],
+        [
+          108.0,
+          371.6,
+          504.0,
+          381.6
+        ],
+        [
+          108.0,
+          382.6,
+          504.0,
+          392.5
+        ],
+        [
+          108.0,
+          393.5,
+          450.6,
+          403.4
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b11",
+      "page": 2,
+      "type": "heading",
+      "order": 10,
+      "bbox": [
+        108.0,
+        419.6,
+        188.8,
+        431.6
+      ],
+      "text": "2 Background",
+      "line_boxes": [
+        [
+          108.0,
+          419.6,
+          188.8,
+          431.6
+        ]
+      ],
+      "size": 12.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "2"
+    },
+    {
+      "id": "p2-b12",
+      "page": 2,
+      "type": "paragraph",
+      "order": 11,
+      "bbox": [
+        107.7,
+        443.5,
+        504.0,
+        477.1
+      ],
+      "text": "Diffusion models [53] are latent variable models of the form p_{θ}(x_{0}) :=\nx^{1}, . . . , x^{T} are latents of the same dimensionality as the data x^{0} ∼ q(x^{0}). The joint distribution\np_{θ}(x_{0:T} ) is called the reverse process, and it is defined as a Markov chain with learned Gaussian",
+      "line_boxes": [
+        [
+          108.0,
+          443.5,
+          400.6,
+          454.5
+        ],
+        [
+          107.7,
+          454.5,
+          504.0,
+          473.2
+        ],
+        [
+          108.0,
+          465.3,
+          504.0,
+          477.1
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.72,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b13",
+      "page": 2,
+      "type": "paragraph",
+      "order": 12,
+      "bbox": [
+        205.7,
+        491.5,
+        210.4,
+        498.5
+      ],
+      "text": "T",
+      "line_boxes": [
+        [
+          205.7,
+          491.5,
+          210.4,
+          498.5
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b14",
+      "page": 2,
+      "type": "paragraph",
+      "order": 13,
+      "bbox": [
+        202.3,
+        499.1,
+        215.0,
+        509.1
+      ],
+      "text": "Y",
+      "line_boxes": [
+        [
+          202.3,
+          499.1,
+          215.0,
+          509.1
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b15",
+      "page": 2,
+      "type": "paragraph",
+      "order": 14,
+      "bbox": [
+        107.5,
+        525.6,
+        504.0,
+        558.8
+      ],
+      "text": "What distinguishes diffusion models from other types of latent variable models is that the approximate\nposterior q(x^{1:T} |x^{0}), called the forward process or diffusion process, is fixed to a Markov chain that\ngradually adds Gaussian noise to the data according to a variance schedule β_{1}, . . . , β_{T} :",
+      "line_boxes": [
+        [
+          107.5,
+          525.6,
+          504.0,
+          535.4
+        ],
+        [
+          108.0,
+          536.2,
+          504.0,
+          555.0
+        ],
+        [
+          108.0,
+          547.3,
+          454.6,
+          558.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.42,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b16",
+      "page": 2,
+      "type": "paragraph",
+      "order": 15,
+      "bbox": [
+        215.0,
+        562.0,
+        219.7,
+        569.0
+      ],
+      "text": "T",
+      "line_boxes": [
+        [
+          215.0,
+          562.0,
+          219.7,
+          569.0
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b17",
+      "page": 2,
+      "type": "paragraph",
+      "order": 16,
+      "bbox": [
+        211.5,
+        569.6,
+        224.3,
+        579.6
+      ],
+      "text": "Y",
+      "line_boxes": [
+        [
+          211.5,
+          569.6,
+          224.3,
+          579.6
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b18",
+      "page": 2,
+      "type": "paragraph",
+      "order": 17,
+      "bbox": [
+        382.6,
+        570.1,
+        392.6,
+        580.0
+      ],
+      "text": "p",
+      "line_boxes": [
+        [
+          382.6,
+          570.1,
+          392.6,
+          580.0
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b19",
+      "page": 2,
+      "type": "paragraph",
+      "order": 18,
+      "bbox": [
+        107.7,
+        601.5,
+        472.2,
+        611.4
+      ],
+      "text": "Training is performed by optimizing the usual variational bound on negative log likelihood:",
+      "line_boxes": [
+        [
+          107.7,
+          601.5,
+          472.2,
+          611.4
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b20",
+      "page": 2,
+      "type": "paragraph",
+      "order": 19,
+      "bbox": [
+        377.7,
+        620.0,
+        392.1,
+        630.0
+      ],
+      "text": "X",
+      "line_boxes": [
+        [
+          377.7,
+          620.0,
+          392.1,
+          630.0
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b21",
+      "page": 2,
+      "type": "paragraph",
+      "order": 20,
+      "bbox": [
+        107.7,
+        648.1,
+        504.0,
+        710.4
+      ],
+      "text": "The forward process variances β_{t} can be learned by reparameterization [33] or held constant as\nhyperparameters, and expressiveness of the reverse process is ensured in part by the choice of\nGaussian conditionals in p^{θ}(x^{t−1}|x^{t}), because both processes have the same functional form when\nβ_{t} are small [53]. A notable property of the forward process is that it admits sampling x_{t} at an\narbitrary timestep t in closed form: using the notation α^{t} := 1 −β^{t} and ¯α^{t} := Q^{t}",
+      "line_boxes": [
+        [
+          107.7,
+          648.1,
+          504.0,
+          659.6
+        ],
+        [
+          108.0,
+          659.0,
+          504.0,
+          669.0
+        ],
+        [
+          108.0,
+          669.8,
+          504.0,
+          687.1
+        ],
+        [
+          108.0,
+          680.8,
+          504.0,
+          692.3
+        ],
+        [
+          108.0,
+          690.6,
+          433.1,
+          710.4
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.37,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b1",
+      "page": 3,
+      "type": "paragraph",
+      "order": 0,
+      "bbox": [
+        108.0,
+        74.3,
+        504.0,
+        95.4
+      ],
+      "text": "Efficient training is therefore possible by optimizing random terms of L with stochastic gradient\ndescent. Further improvements come from variance reduction by rewriting L (3) as:",
+      "line_boxes": [
+        [
+          108.0,
+          74.3,
+          504.0,
+          84.5
+        ],
+        [
+          108.0,
+          85.3,
+          442.2,
+          95.4
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.27,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b2",
+      "page": 3,
+      "type": "paragraph",
+      "order": 1,
+      "bbox": [
+        247.1,
+        105.1,
+        261.4,
+        115.1
+      ],
+      "text": "X",
+      "line_boxes": [
+        [
+          247.1,
+          105.1,
+          261.4,
+          115.1
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b3",
+      "page": 3,
+      "type": "paragraph",
+      "order": 2,
+      "bbox": [
+        117.3,
+        105.3,
+        127.6,
+        118.5
+      ],
+      "text": "E_{q}",
+      "line_boxes": [
+        [
+          117.3,
+          105.3,
+          127.6,
+          118.5
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "MSBM10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b4",
+      "page": 3,
+      "type": "paragraph",
+      "order": 3,
+      "bbox": [
+        237.6,
+        107.8,
+        245.4,
+        117.7
+      ],
+      "text": "+",
+      "line_boxes": [
+        [
+          237.6,
+          107.8,
+          245.4,
+          117.7
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b5",
+      "page": 3,
+      "type": "paragraph",
+      "order": 4,
+      "bbox": [
+        135.3,
+        121.3,
+        139.7,
+        131.3
+      ],
+      "text": "|",
+      "line_boxes": [
+        [
+          135.3,
+          121.3,
+          139.7,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b6",
+      "page": 3,
+      "type": "paragraph",
+      "order": 5,
+      "bbox": [
+        181.1,
+        121.3,
+        190.1,
+        131.3
+      ],
+      "text": "{z",
+      "line_boxes": [
+        [
+          181.1,
+          121.3,
+          190.1,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b7",
+      "page": 3,
+      "type": "paragraph",
+      "order": 6,
+      "bbox": [
+        231.5,
+        121.3,
+        236.0,
+        131.3
+      ],
+      "text": "}",
+      "line_boxes": [
+        [
+          231.5,
+          121.3,
+          236.0,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b8",
+      "page": 3,
+      "type": "paragraph",
+      "order": 7,
+      "bbox": [
+        263.1,
+        121.3,
+        267.6,
+        131.3
+      ],
+      "text": "|",
+      "line_boxes": [
+        [
+          263.1,
+          121.3,
+          267.6,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b9",
+      "page": 3,
+      "type": "paragraph",
+      "order": 8,
+      "bbox": [
+        331.8,
+        121.3,
+        340.8,
+        131.3
+      ],
+      "text": "{z",
+      "line_boxes": [
+        [
+          331.8,
+          121.3,
+          340.8,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b10",
+      "page": 3,
+      "type": "paragraph",
+      "order": 9,
+      "bbox": [
+        405.0,
+        121.3,
+        415.6,
+        131.3
+      ],
+      "text": "} |",
+      "line_boxes": [
+        [
+          405.0,
+          121.3,
+          415.6,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b11",
+      "page": 3,
+      "type": "paragraph",
+      "order": 10,
+      "bbox": [
+        439.2,
+        121.3,
+        448.1,
+        131.3
+      ],
+      "text": "{z",
+      "line_boxes": [
+        [
+          439.2,
+          121.3,
+          448.1,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b12",
+      "page": 3,
+      "type": "paragraph",
+      "order": 11,
+      "bbox": [
+        471.7,
+        121.3,
+        476.2,
+        131.3
+      ],
+      "text": "}",
+      "line_boxes": [
+        [
+          471.7,
+          121.3,
+          476.2,
+          131.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b13",
+      "page": 3,
+      "type": "paragraph",
+      "order": 12,
+      "bbox": [
+        180.1,
+        125.3,
+        189.7,
+        132.7
+      ],
+      "text": "L_{T}",
+      "line_boxes": [
+        [
+          180.1,
+          125.3,
+          189.7,
+          132.7
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b14",
+      "page": 3,
+      "type": "paragraph",
+      "order": 13,
+      "bbox": [
+        107.7,
+        138.2,
+        504.5,
+        166.3
+      ],
+      "text": "(See Appendix A for details. The labels on the terms are used in Section 3.) Equation (5) uses KL\ndivergence to directly compare p^{θ}(x^{t−1}|x^{t}) against forward process posteriors, which are tractable",
+      "line_boxes": [
+        [
+          107.7,
+          138.2,
+          504.5,
+          148.2
+        ],
+        [
+          108.0,
+          149.0,
+          504.0,
+          166.3
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.42,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b15",
+      "page": 3,
+      "type": "paragraph",
+      "order": 14,
+      "bbox": [
+        137.1,
+        197.5,
+        161.4,
+        207.5
+      ],
+      "text": "where",
+      "line_boxes": [
+        [
+          137.1,
+          197.5,
+          161.4,
+          207.5
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b16",
+      "page": 3,
+      "type": "paragraph",
+      "order": 15,
+      "bbox": [
+        357.7,
+        190.6,
+        474.4,
+        209.0
+      ],
+      "text": "x_{t} and ˜β_{t} := 1 −¯α^{t−1} β_{t}",
+      "line_boxes": [
+        [
+          357.7,
+          190.6,
+          474.4,
+          209.0
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "CMBX10",
+      "math_ratio": 0.88,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b17",
+      "page": 3,
+      "type": "paragraph",
+      "order": 16,
+      "bbox": [
+        108.0,
+        218.3,
+        504.0,
+        250.1
+      ],
+      "text": "Consequently, all KL divergences in Eq. (5) are comparisons between Gaussians, so they can be\ncalculated in a Rao-Blackwellized fashion with closed form expressions instead of high variance\nMonte Carlo estimates.",
+      "line_boxes": [
+        [
+          108.0,
+          218.3,
+          504.0,
+          228.3
+        ],
+        [
+          108.0,
+          229.2,
+          504.0,
+          239.2
+        ],
+        [
+          108.0,
+          240.2,
+          200.7,
+          250.1
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b18",
+      "page": 3,
+      "type": "heading",
+      "order": 17,
+      "bbox": [
+        108.0,
+        266.5,
+        356.4,
+        278.5
+      ],
+      "text": "3 Diffusion models and denoising autoencoders",
+      "line_boxes": [
+        [
+          108.0,
+          266.5,
+          356.4,
+          278.5
+        ]
+      ],
+      "size": 12.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "3"
+    },
+    {
+      "id": "p3-b19",
+      "page": 3,
+      "type": "paragraph",
+      "order": 18,
+      "bbox": [
+        108.0,
+        290.8,
+        504.3,
+        366.3
+      ],
+      "text": "Diffusion models might appear to be a restricted class of latent variable models, but they allow a\nlarge number of degrees of freedom in implementation. One must choose the variances β_{t} of the\nforward process and the model architecture and Gaussian distribution parameterization of the reverse\nprocess. To guide our choices, we establish a new explicit connection between diffusion models\nand denoising score matching (Section 3.2) that leads to a simplified, weighted variational bound\nobjective for diffusion models (Section 3.4). Ultimately, our model design is justified by simplicity\nand empirical results (Section 4). Our discussion is categorized by the terms of Eq. (5).",
+      "line_boxes": [
+        [
+          108.0,
+          290.8,
+          504.0,
+          300.9
+        ],
+        [
+          108.0,
+          301.7,
+          504.0,
+          313.3
+        ],
+        [
+          108.0,
+          312.7,
+          504.0,
+          322.6
+        ],
+        [
+          108.0,
+          323.5,
+          504.0,
+          333.6
+        ],
+        [
+          108.0,
+          334.4,
+          504.0,
+          344.5
+        ],
+        [
+          108.0,
+          345.4,
+          504.3,
+          355.4
+        ],
+        [
+          108.0,
+          356.3,
+          455.1,
+          366.3
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.04,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b20",
+      "page": 3,
+      "type": "heading",
+      "order": 19,
+      "bbox": [
+        108.0,
+        380.3,
+        234.2,
+        391.2
+      ],
+      "text": "3.1 Forward process and L_{T}",
+      "line_boxes": [
+        [
+          108.0,
+          380.3,
+          234.2,
+          391.2
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.33,
+      "hyphen_break": false,
+      "section_number": "3.1"
+    },
+    {
+      "id": "p3-b21",
+      "page": 3,
+      "type": "paragraph",
+      "order": 20,
+      "bbox": [
+        107.5,
+        400.3,
+        504.0,
+        433.6
+      ],
+      "text": "We ignore the fact that the forward process variances β_{t} are learnable by reparameterization and\ninstead fix them to constants (see Section 4 for details). Thus, in our implementation, the approximate\nposterior q has no learnable parameters, so L_{T} is a constant during training and can be ignored.",
+      "line_boxes": [
+        [
+          107.5,
+          400.3,
+          504.0,
+          411.8
+        ],
+        [
+          108.0,
+          411.3,
+          504.0,
+          421.2
+        ],
+        [
+          108.0,
+          422.2,
+          487.8,
+          433.6
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.28,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b22",
+      "page": 3,
+      "type": "heading",
+      "order": 21,
+      "bbox": [
+        108.0,
+        446.1,
+        505.2,
+        483.3
+      ],
+      "text": "3.2 Reverse process and L_{1:T −1}\nNow we discuss our choices in p^{θ}(x^{t−1}|x^{t}) = N(x^{t−1}; µ^{θ}(x^{t}, t), Σ^{θ}(x^{t}, t)) for 1 < t ≤T. First,",
+      "line_boxes": [
+        [
+          108.0,
+          446.1,
+          247.8,
+          461.9
+        ],
+        [
+          108.0,
+          466.0,
+          505.2,
+          483.3
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.65,
+      "hyphen_break": false,
+      "section_number": "3.2"
+    },
+    {
+      "id": "p3-b23",
+      "page": 3,
+      "type": "paragraph",
+      "order": 22,
+      "bbox": [
+        164.2,
+        489.8,
+        504.0,
+        508.6
+      ],
+      "text": "^{1−¯αt} β^{t} had similar results. The first choice is optimal for x^{0} ∼ N(0, I), and the",
+      "line_boxes": [
+        [
+          164.2,
+          489.8,
+          504.0,
+          508.6
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.44,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b24",
+      "page": 3,
+      "type": "paragraph",
+      "order": 23,
+      "bbox": [
+        108.0,
+        502.1,
+        504.0,
+        534.0
+      ],
+      "text": "second is optimal for x_{0} deterministically set to one point. These are the two extreme choices\ncorresponding to upper and lower bounds on reverse process entropy for data with coordinatewise\nunit variance [53].",
+      "line_boxes": [
+        [
+          108.0,
+          502.1,
+          504.0,
+          513.7
+        ],
+        [
+          108.0,
+          513.0,
+          504.0,
+          523.1
+        ],
+        [
+          108.0,
+          524.0,
+          181.1,
+          534.0
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.03,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b25",
+      "page": 3,
+      "type": "paragraph",
+      "order": 24,
+      "bbox": [
+        108.0,
+        540.2,
+        504.0,
+        552.1
+      ],
+      "text": "Second, to represent the mean µ_{θ}(x_{t}, t), we propose a specific parameterization motivated by the",
+      "line_boxes": [
+        [
+          108.0,
+          540.2,
+          504.0,
+          552.1
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.78,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b26",
+      "page": 3,
+      "type": "paragraph",
+      "order": 25,
+      "bbox": [
+        268.2,
+        585.6,
+        271.2,
+        592.6
+      ],
+      "text": "t",
+      "line_boxes": [
+        [
+          268.2,
+          585.6,
+          271.2,
+          592.6
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b27",
+      "page": 3,
+      "type": "paragraph",
+      "order": 26,
+      "bbox": [
+        107.6,
+        596.2,
+        505.7,
+        635.1
+      ],
+      "text": "where C is a constant that does not depend on θ. So, we see that the most straightforward parameteri-\nzation of µ_{θ} is a model that predicts ˜µ_{t}, the forward process posterior mean. However, we can expand\nEq. (8) further by reparameterizing Eq. (4) as x^{t}(x^{0}, ϵ) = √¯α^{t}x^{0} + √1 −¯α^{t}ϵ for ϵ ∼N(0, I) and",
+      "line_boxes": [
+        [
+          107.6,
+          596.2,
+          505.7,
+          606.2
+        ],
+        [
+          108.0,
+          606.8,
+          504.0,
+          619.4
+        ],
+        [
+          108.0,
+          610.3,
+          504.0,
+          635.1
+        ]
+      ],
+      "size": 9.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.57,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b28",
+      "page": 3,
+      "type": "paragraph",
+      "order": 27,
+      "bbox": [
+        190.0,
+        644.1,
+        195.8,
+        654.1
+      ],
+      "text": "\"",
+      "line_boxes": [
+        [
+          190.0,
+          644.1,
+          195.8,
+          654.1
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b29",
+      "page": 3,
+      "type": "paragraph",
+      "order": 28,
+      "bbox": [
+        487.5,
+        644.1,
+        497.7,
+        654.1
+      ],
+      "text": "^{2}#",
+      "line_boxes": [
+        [
+          487.5,
+          644.1,
+          497.7,
+          654.1
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b30",
+      "page": 3,
+      "type": "paragraph",
+      "order": 29,
+      "bbox": [
+        481.9,
+        646.7,
+        487.5,
+        674.6
+      ],
+      "text": "⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩",
+      "line_boxes": [
+        [
+          481.9,
+          646.7,
+          487.5,
+          674.6
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b31",
+      "page": 3,
+      "type": "paragraph",
+      "order": 30,
+      "bbox": [
+        231.5,
+        647.1,
+        238.8,
+        657.1
+      ],
+      "text": "⟨U+0012⟩",
+      "line_boxes": [
+        [
+          231.5,
+          647.1,
+          238.8,
+          657.1
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b32",
+      "page": 3,
+      "type": "paragraph",
+      "order": 31,
+      "bbox": [
+        398.0,
+        647.1,
+        405.3,
+        657.1
+      ],
+      "text": "⟨U+0013⟩",
+      "line_boxes": [
+        [
+          398.0,
+          647.1,
+          405.3,
+          657.1
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b33",
+      "page": 3,
+      "type": "paragraph",
+      "order": 32,
+      "bbox": [
+        202.3,
+        647.6,
+        207.3,
+        657.5
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          202.3,
+          647.6,
+          207.3,
+          657.5
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b34",
+      "page": 3,
+      "type": "paragraph",
+      "order": 33,
+      "bbox": [
+        288.1,
+        647.6,
+        293.1,
+        657.5
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          288.1,
+          647.6,
+          293.1,
+          657.5
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b35",
+      "page": 3,
+      "type": "paragraph",
+      "order": 34,
+      "bbox": [
+        207.7,
+        665.8,
+        210.7,
+        672.8
+      ],
+      "text": "t",
+      "line_boxes": [
+        [
+          207.7,
+          665.8,
+          210.7,
+          672.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b36",
+      "page": 3,
+      "type": "paragraph",
+      "order": 35,
+      "bbox": [
+        190.0,
+        689.9,
+        195.8,
+        699.8
+      ],
+      "text": "\"",
+      "line_boxes": [
+        [
+          190.0,
+          689.9,
+          195.8,
+          699.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b37",
+      "page": 3,
+      "type": "paragraph",
+      "order": 36,
+      "bbox": [
+        431.7,
+        689.9,
+        442.0,
+        699.8
+      ],
+      "text": "^{2}#",
+      "line_boxes": [
+        [
+          431.7,
+          689.9,
+          442.0,
+          699.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b38",
+      "page": 3,
+      "type": "paragraph",
+      "order": 37,
+      "bbox": [
+        215.4,
+        692.5,
+        220.9,
+        720.4
+      ],
+      "text": "⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩",
+      "line_boxes": [
+        [
+          215.4,
+          692.5,
+          220.9,
+          720.4
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b39",
+      "page": 3,
+      "type": "paragraph",
+      "order": 38,
+      "bbox": [
+        426.2,
+        692.5,
+        431.7,
+        720.4
+      ],
+      "text": "⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩",
+      "line_boxes": [
+        [
+          426.2,
+          692.5,
+          431.7,
+          720.4
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b40",
+      "page": 3,
+      "type": "paragraph",
+      "order": 39,
+      "bbox": [
+        243.1,
+        692.9,
+        250.5,
+        702.8
+      ],
+      "text": "⟨U+0012⟩",
+      "line_boxes": [
+        [
+          243.1,
+          692.9,
+          250.5,
+          702.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b41",
+      "page": 3,
+      "type": "paragraph",
+      "order": 40,
+      "bbox": [
+        342.3,
+        692.9,
+        349.6,
+        702.8
+      ],
+      "text": "⟨U+0013⟩",
+      "line_boxes": [
+        [
+          342.3,
+          692.9,
+          349.6,
+          702.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b42",
+      "page": 3,
+      "type": "paragraph",
+      "order": 41,
+      "bbox": [
+        202.3,
+        693.3,
+        207.3,
+        703.3
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          202.3,
+          693.3,
+          207.3,
+          703.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b43",
+      "page": 3,
+      "type": "paragraph",
+      "order": 42,
+      "bbox": [
+        228.7,
+        693.3,
+        233.7,
+        703.3
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          228.7,
+          693.3,
+          233.7,
+          703.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b44",
+      "page": 3,
+      "type": "paragraph",
+      "order": 43,
+      "bbox": [
+        314.0,
+        693.3,
+        342.3,
+        709.7
+      ],
+      "text": "β_{t}\nϵ",
+      "line_boxes": [
+        [
+          314.0,
+          693.3,
+          322.7,
+          704.0
+        ],
+        [
+          337.5,
+          699.8,
+          342.3,
+          709.7
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMMI10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b45",
+      "page": 3,
+      "type": "paragraph",
+      "order": 44,
+      "bbox": [
+        222.1,
+        700.2,
+        239.8,
+        717.6
+      ],
+      "text": "√α_{t}",
+      "line_boxes": [
+        [
+          222.1,
+          700.2,
+          239.8,
+          717.6
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMSY10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b46",
+      "page": 3,
+      "type": "paragraph",
+      "order": 45,
+      "bbox": [
+        207.7,
+        711.6,
+        210.7,
+        718.6
+      ],
+      "text": "t",
+      "line_boxes": [
+        [
+          207.7,
+          711.6,
+          210.7,
+          718.6
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b1",
+      "page": 4,
+      "type": "table_text",
+      "order": 0,
+      "bbox": [
+        107.6,
+        86.0,
+        195.8,
+        96.0
+      ],
+      "text": "Algorithm 1 Training",
+      "line_boxes": [
+        [
+          107.6,
+          86.0,
+          195.8,
+          96.0
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b2",
+      "page": 4,
+      "type": "table_text",
+      "order": 1,
+      "bbox": [
+        307.6,
+        86.0,
+        400.1,
+        96.0
+      ],
+      "text": "Algorithm 2 Sampling",
+      "line_boxes": [
+        [
+          307.6,
+          86.0,
+          400.1,
+          96.0
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b3",
+      "page": 4,
+      "type": "table_text",
+      "order": 2,
+      "bbox": [
+        111.8,
+        101.1,
+        147.5,
+        110.2
+      ],
+      "text": "1: repeat",
+      "line_boxes": [
+        [
+          111.8,
+          101.1,
+          147.5,
+          110.2
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b4",
+      "page": 4,
+      "type": "table_text",
+      "order": 3,
+      "bbox": [
+        311.8,
+        104.4,
+        376.4,
+        114.4
+      ],
+      "text": "1: x_{T} ∼N(0, I)",
+      "line_boxes": [
+        [
+          311.8,
+          104.4,
+          376.4,
+          114.4
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMBX9",
+      "math_ratio": 0.91,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b5",
+      "page": 4,
+      "type": "table_text",
+      "order": 4,
+      "bbox": [
+        111.8,
+        110.9,
+        171.1,
+        120.8
+      ],
+      "text": "x_{0} ∼q(x_{0})\n2:",
+      "line_boxes": [
+        [
+          127.7,
+          110.9,
+          171.1,
+          120.8
+        ],
+        [
+          111.8,
+          111.2,
+          118.8,
+          120.2
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMBX9",
+      "math_ratio": 0.5,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b6",
+      "page": 4,
+      "type": "table_text",
+      "order": 5,
+      "bbox": [
+        311.8,
+        114.5,
+        395.2,
+        123.7
+      ],
+      "text": "2: for t = T, . . . , 1 do",
+      "line_boxes": [
+        [
+          311.8,
+          114.5,
+          395.2,
+          123.7
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMMI9",
+      "math_ratio": 0.5,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b7",
+      "page": 4,
+      "type": "table_text",
+      "order": 6,
+      "bbox": [
+        111.8,
+        120.8,
+        224.8,
+        130.1
+      ],
+      "text": "t ∼Uniform({1, . . . , T})\n3:",
+      "line_boxes": [
+        [
+          127.7,
+          120.8,
+          224.8,
+          129.9
+        ],
+        [
+          111.8,
+          121.1,
+          118.8,
+          130.1
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "CMMI9",
+      "math_ratio": 0.5,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b8",
+      "page": 4,
+      "type": "table_text",
+      "order": 7,
+      "bbox": [
+        311.8,
+        124.3,
+        447.3,
+        133.6
+      ],
+      "text": "z ∼N(0, I) if t > 1, else z = 0\n3:",
+      "line_boxes": [
+        [
+          327.7,
+          124.3,
+          447.3,
+          133.6
+        ],
+        [
+          311.8,
+          124.7,
+          318.7,
+          133.6
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.43,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b9",
+      "page": 4,
+      "type": "table_text",
+      "order": 8,
+      "bbox": [
+        111.8,
+        130.8,
+        173.9,
+        140.1
+      ],
+      "text": "ϵ ∼N(0, I)\n4:",
+      "line_boxes": [
+        [
+          127.7,
+          130.8,
+          173.9,
+          139.9
+        ],
+        [
+          111.8,
+          131.1,
+          118.8,
+          140.1
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMSY9",
+      "math_ratio": 0.5,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b10",
+      "page": 4,
+      "type": "table_text",
+      "order": 9,
+      "bbox": [
+        376.4,
+        134.5,
+        381.9,
+        143.5
+      ],
+      "text": "⟨U+0010⟩",
+      "line_boxes": [
+        [
+          376.4,
+          134.5,
+          381.9,
+          143.5
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "CMEX9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b11",
+      "page": 4,
+      "type": "table_text",
+      "order": 10,
+      "bbox": [
+        460.2,
+        134.5,
+        465.7,
+        143.5
+      ],
+      "text": "⟨U+0011⟩",
+      "line_boxes": [
+        [
+          460.2,
+          134.5,
+          465.7,
+          143.5
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "CMEX9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b12",
+      "page": 4,
+      "type": "table_text",
+      "order": 11,
+      "bbox": [
+        406.3,
+        136.5,
+        423.3,
+        143.5
+      ],
+      "text": "1−αt",
+      "line_boxes": [
+        [
+          406.3,
+          136.5,
+          423.3,
+          143.5
+        ]
+      ],
+      "size": 6.0,
+      "bold": false,
+      "font": "CMR6",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b13",
+      "page": 4,
+      "type": "table_text",
+      "order": 12,
+      "bbox": [
+        364.8,
+        136.7,
+        368.4,
+        142.7
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          364.8,
+          136.7,
+          368.4,
+          142.7
+        ]
+      ],
+      "size": 6.0,
+      "bold": false,
+      "font": "CMR6",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b14",
+      "page": 4,
+      "type": "table_text",
+      "order": 13,
+      "bbox": [
+        381.9,
+        137.9,
+        400.0,
+        147.9
+      ],
+      "text": "x_{t} −",
+      "line_boxes": [
+        [
+          381.9,
+          137.9,
+          400.0,
+          147.9
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMSY9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b15",
+      "page": 4,
+      "type": "table_text",
+      "order": 14,
+      "bbox": [
+        327.7,
+        138.0,
+        355.8,
+        148.0
+      ],
+      "text": "x_{t−1} =",
+      "line_boxes": [
+        [
+          327.7,
+          138.0,
+          355.8,
+          148.0
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMR9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b16",
+      "page": 4,
+      "type": "table_text",
+      "order": 15,
+      "bbox": [
+        403.3,
+        138.0,
+        490.3,
+        151.4
+      ],
+      "text": "^{√1−¯α}_{t} ϵ^{θ}(x^{t}, t) + σ^{t}z",
+      "line_boxes": [
+        [
+          403.3,
+          138.0,
+          490.3,
+          151.4
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMMI6",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b17",
+      "page": 4,
+      "type": "table_text",
+      "order": 16,
+      "bbox": [
+        311.8,
+        138.2,
+        318.7,
+        147.2
+      ],
+      "text": "4:",
+      "line_boxes": [
+        [
+          311.8,
+          138.2,
+          318.7,
+          147.2
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b18",
+      "page": 4,
+      "type": "table_text",
+      "order": 17,
+      "bbox": [
+        359.5,
+        139.5,
+        373.1,
+        150.3
+      ],
+      "text": "√αt",
+      "line_boxes": [
+        [
+          359.5,
+          139.5,
+          373.1,
+          150.3
+        ]
+      ],
+      "size": 6.0,
+      "bold": false,
+      "font": "CMSY6",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b19",
+      "page": 4,
+      "type": "table_text",
+      "order": 18,
+      "bbox": [
+        111.8,
+        141.1,
+        233.5,
+        150.0
+      ],
+      "text": "5: Take gradient descent step on",
+      "line_boxes": [
+        [
+          111.8,
+          141.1,
+          233.5,
+          150.0
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b20",
+      "page": 4,
+      "type": "table_text",
+      "order": 19,
+      "bbox": [
+        154.6,
+        145.8,
+        273.9,
+        166.0
+      ],
+      "text": "⟨U+000D⟩⟨U+000D⟩ϵ −ϵ^{θ}(√¯α^{t}x^{0} + √1 −¯α^{t}ϵ, t)",
+      "line_boxes": [
+        [
+          154.6,
+          145.8,
+          273.9,
+          166.0
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "CMSY9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b21",
+      "page": 4,
+      "type": "table_text",
+      "order": 20,
+      "bbox": [
+        273.9,
+        150.0,
+        282.7,
+        166.0
+      ],
+      "text": "⟨U+000D⟩⟨U+000D⟩^{2}",
+      "line_boxes": [
+        [
+          273.9,
+          150.0,
+          282.7,
+          166.0
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "CMEX9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b22",
+      "page": 4,
+      "type": "table_text",
+      "order": 21,
+      "bbox": [
+        311.8,
+        151.1,
+        350.6,
+        160.2
+      ],
+      "text": "5: end for",
+      "line_boxes": [
+        [
+          311.8,
+          151.1,
+          350.6,
+          160.2
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b23",
+      "page": 4,
+      "type": "table_text",
+      "order": 22,
+      "bbox": [
+        141.2,
+        152.8,
+        152.4,
+        162.2
+      ],
+      "text": "∇_{θ}",
+      "line_boxes": [
+        [
+          141.2,
+          152.8,
+          152.4,
+          162.2
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "CMSY9",
+      "math_ratio": 1.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b24",
+      "page": 4,
+      "type": "table_text",
+      "order": 23,
+      "bbox": [
+        311.8,
+        161.0,
+        359.3,
+        170.3
+      ],
+      "text": "6: return x_{0}",
+      "line_boxes": [
+        [
+          311.8,
+          161.0,
+          359.3,
+          170.3
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.4,
+      "hyphen_break": false,
+      "ref": "p4-t2"
+    },
+    {
+      "id": "p4-b25",
+      "page": 4,
+      "type": "table_text",
+      "order": 24,
+      "bbox": [
+        111.8,
+        163.0,
+        180.1,
+        172.0
+      ],
+      "text": "6: until converged",
+      "line_boxes": [
+        [
+          111.8,
+          163.0,
+          180.1,
+          172.0
+        ]
+      ],
+      "size": 9.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p4-t1"
+    },
+    {
+      "id": "p4-b26",
+      "page": 4,
+      "type": "paragraph",
+      "order": 25,
+      "bbox": [
+        301.6,
+        183.3,
+        307.6,
+        193.3
+      ],
+      "text": "⟨U+0010⟩",
+      "line_boxes": [
+        [
+          301.6,
+          183.3,
+          307.6,
+          193.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b27",
+      "page": 4,
+      "type": "paragraph",
+      "order": 26,
+      "bbox": [
+        361.7,
+        183.3,
+        367.7,
+        193.3
+      ],
+      "text": "⟨U+0011⟩",
+      "line_boxes": [
+        [
+          361.7,
+          183.3,
+          367.7,
+          193.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b28",
+      "page": 4,
+      "type": "paragraph",
+      "order": 27,
+      "bbox": [
+        339.2,
+        185.3,
+        346.5,
+        192.8
+      ],
+      "text": "β_{t}",
+      "line_boxes": [
+        [
+          339.2,
+          185.3,
+          346.5,
+          192.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b29",
+      "page": 4,
+      "type": "paragraph",
+      "order": 28,
+      "bbox": [
+        289.3,
+        185.9,
+        293.2,
+        192.8
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          289.3,
+          185.9,
+          293.2,
+          192.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b30",
+      "page": 4,
+      "type": "paragraph",
+      "order": 29,
+      "bbox": [
+        108.0,
+        187.2,
+        280.0,
+        199.9
+      ],
+      "text": "Equation (10) reveals that µ_{θ} must predict",
+      "line_boxes": [
+        [
+          108.0,
+          187.2,
+          280.0,
+          199.9
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.4,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b31",
+      "page": 4,
+      "type": "paragraph",
+      "order": 30,
+      "bbox": [
+        370.2,
+        187.4,
+        504.0,
+        198.9
+      ],
+      "text": "given x_{t}. Since x_{t} is available as",
+      "line_boxes": [
+        [
+          370.2,
+          187.4,
+          504.0,
+          198.9
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.4,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b32",
+      "page": 4,
+      "type": "paragraph",
+      "order": 31,
+      "bbox": [
+        283.7,
+        188.5,
+        298.3,
+        200.7
+      ],
+      "text": "√α_{t}",
+      "line_boxes": [
+        [
+          283.7,
+          188.5,
+          298.3,
+          200.7
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMSY7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b33",
+      "page": 4,
+      "type": "paragraph",
+      "order": 32,
+      "bbox": [
+        108.0,
+        201.7,
+        331.3,
+        211.7
+      ],
+      "text": "input to the model, we may choose the parameterization",
+      "line_boxes": [
+        [
+          108.0,
+          201.7,
+          331.3,
+          211.7
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b34",
+      "page": 4,
+      "type": "paragraph",
+      "order": 33,
+      "bbox": [
+        185.6,
+        214.8,
+        192.9,
+        224.8
+      ],
+      "text": "⟨U+0012⟩",
+      "line_boxes": [
+        [
+          185.6,
+          214.8,
+          192.9,
+          224.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b35",
+      "page": 4,
+      "type": "paragraph",
+      "order": 34,
+      "bbox": [
+        318.9,
+        214.8,
+        326.3,
+        224.8
+      ],
+      "text": "⟨U+0013⟩",
+      "line_boxes": [
+        [
+          318.9,
+          214.8,
+          326.3,
+          224.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b36",
+      "page": 4,
+      "type": "paragraph",
+      "order": 35,
+      "bbox": [
+        361.8,
+        214.8,
+        369.1,
+        224.8
+      ],
+      "text": "⟨U+0012⟩",
+      "line_boxes": [
+        [
+          361.8,
+          214.8,
+          369.1,
+          224.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b37",
+      "page": 4,
+      "type": "paragraph",
+      "order": 36,
+      "bbox": [
+        463.2,
+        214.8,
+        470.6,
+        224.8
+      ],
+      "text": "⟨U+0013⟩",
+      "line_boxes": [
+        [
+          463.2,
+          214.8,
+          470.6,
+          224.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b38",
+      "page": 4,
+      "type": "paragraph",
+      "order": 37,
+      "bbox": [
+        214.7,
+        215.3,
+        219.7,
+        225.3
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          214.7,
+          215.3,
+          219.7,
+          225.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b39",
+      "page": 4,
+      "type": "paragraph",
+      "order": 38,
+      "bbox": [
+        347.3,
+        215.3,
+        352.3,
+        225.3
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          347.3,
+          215.3,
+          352.3,
+          225.3
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMR10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b40",
+      "page": 4,
+      "type": "paragraph",
+      "order": 39,
+      "bbox": [
+        405.1,
+        215.3,
+        463.2,
+        232.8
+      ],
+      "text": "β_{t}\nϵ_{θ}(x_{t}, t)",
+      "line_boxes": [
+        [
+          405.1,
+          215.3,
+          413.8,
+          226.0
+        ],
+        [
+          428.6,
+          221.7,
+          463.2,
+          232.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "CMMI10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b41",
+      "page": 4,
+      "type": "paragraph",
+      "order": 40,
+      "bbox": [
+        192.9,
+        222.0,
+        205.2,
+        232.8
+      ],
+      "text": "x_{t},",
+      "line_boxes": [
+        [
+          192.9,
+          222.0,
+          205.2,
+          232.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "CMBX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b42",
+      "page": 4,
+      "type": "paragraph",
+      "order": 41,
+      "bbox": [
+        340.7,
+        222.2,
+        358.4,
+        239.6
+      ],
+      "text": "√α_{t}",
+      "line_boxes": [
+        [
+          340.7,
+          222.2,
+          358.4,
+          239.6
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMSY10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b43",
+      "page": 4,
+      "type": "paragraph",
+      "order": 42,
+      "bbox": [
+        107.6,
+        242.8,
+        504.0,
+        261.7
+      ],
+      "text": "where ϵ^{θ} is a function approximator intended to predict ϵ from x^{t}. To sample x^{t−1} ∼p^{θ}(x^{t−1}|x^{t}) is",
+      "line_boxes": [
+        [
+          107.6,
+          242.8,
+          504.0,
+          261.7
+        ]
+      ],
+      "size": 9.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.73,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b44",
+      "page": 4,
+      "type": "paragraph",
+      "order": 43,
+      "bbox": [
+        108.0,
+        272.0,
+        504.0,
+        293.1
+      ],
+      "text": "procedure, Algorithm 2, resembles Langevin dynamics with ϵ_{θ} as a learned gradient of the data\ndensity. Furthermore, with the parameterization (11), Eq. (10) simplifies to:",
+      "line_boxes": [
+        [
+          108.0,
+          272.0,
+          504.0,
+          283.7
+        ],
+        [
+          108.0,
+          283.1,
+          409.3,
+          293.1
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.05,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b45",
+      "page": 4,
+      "type": "paragraph",
+      "order": 44,
+      "bbox": [
+        247.1,
+        301.9,
+        250.2,
+        308.8
+      ],
+      "text": "t",
+      "line_boxes": [
+        [
+          247.1,
+          301.9,
+          250.2,
+          308.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMMI7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b46",
+      "page": 4,
+      "type": "paragraph",
+      "order": 45,
+      "bbox": [
+        107.6,
+        323.7,
+        504.7,
+        366.4
+      ],
+      "text": "which resembles denoising score matching over multiple noise scales indexed by t [55]. As Eq. (12)\nis equal to (one term of) the variational bound for the Langevin-like reverse process (11), we see\nthat optimizing an objective resembling denoising score matching is equivalent to using variational\ninference to fit the finite-time marginal of a sampling chain resembling Langevin dynamics.",
+      "line_boxes": [
+        [
+          107.6,
+          323.7,
+          504.7,
+          333.7
+        ],
+        [
+          108.0,
+          334.5,
+          504.0,
+          344.6
+        ],
+        [
+          108.0,
+          345.5,
+          504.0,
+          355.5
+        ],
+        [
+          108.0,
+          356.4,
+          473.1,
+          366.4
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.04,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b47",
+      "page": 4,
+      "type": "paragraph",
+      "order": 46,
+      "bbox": [
+        107.7,
+        372.6,
+        505.2,
+        444.5
+      ],
+      "text": "To summarize, we can train the reverse process mean function approximator µ_{θ} to predict ˜µ_{t}, or by\nmodifying its parameterization, we can train it to predict ϵ. (There is also the possibility of predicting\nx_{0}, but we found this to lead to worse sample quality early in our experiments.) We have shown that\nthe ϵ-prediction parameterization both resembles Langevin dynamics and simplifies the diffusion\nmodel’s variational bound to an objective that resembles denoising score matching. Nonetheless,\nit is just another parameterization of p^{θ}(x^{t−1}|x^{t}), so we verify its effectiveness in Section 4 in an",
+      "line_boxes": [
+        [
+          107.7,
+          372.6,
+          504.4,
+          385.2
+        ],
+        [
+          108.0,
+          383.5,
+          504.0,
+          393.7
+        ],
+        [
+          107.7,
+          394.7,
+          504.0,
+          405.4
+        ],
+        [
+          108.0,
+          405.3,
+          504.0,
+          415.5
+        ],
+        [
+          108.0,
+          416.4,
+          505.2,
+          426.4
+        ],
+        [
+          108.0,
+          427.2,
+          504.0,
+          444.5
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.4,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b48",
+      "page": 4,
+      "type": "heading",
+      "order": 47,
+      "bbox": [
+        108.0,
+        461.9,
+        321.7,
+        472.8
+      ],
+      "text": "3.3 Data scaling, reverse process decoder, and L_{0}",
+      "line_boxes": [
+        [
+          108.0,
+          461.9,
+          321.7,
+          472.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.33,
+      "hyphen_break": false,
+      "section_number": "3.3"
+    },
+    {
+      "id": "p4-b49",
+      "page": 4,
+      "type": "paragraph",
+      "order": 48,
+      "bbox": [
+        107.5,
+        481.8,
+        504.0,
+        531.8
+      ],
+      "text": "We assume that image data consists of integers in {0, 1, . . . , 255} scaled linearly to [−1, 1]. This\nensures that the neural network reverse process operates on consistently scaled inputs starting from\nthe standard normal prior p(x_{T} ). To obtain discrete log likelihoods, we set the last term of the reverse\nprocess to an independent discrete decoder derived from the Gaussian N(x^{0}; µ^{θ}(x^{1}, 1), σ^{2}",
+      "line_boxes": [
+        [
+          107.5,
+          481.8,
+          504.0,
+          499.1
+        ],
+        [
+          108.0,
+          492.8,
+          504.0,
+          502.8
+        ],
+        [
+          108.0,
+          503.8,
+          504.0,
+          515.3
+        ],
+        [
+          108.0,
+          513.4,
+          470.8,
+          531.8
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.55,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b50",
+      "page": 4,
+      "type": "paragraph",
+      "order": 49,
+      "bbox": [
+        216.3,
+        536.5,
+        229.0,
+        546.5
+      ],
+      "text": "Y",
+      "line_boxes": [
+        [
+          216.3,
+          536.5,
+          229.0,
+          546.5
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "CMEX10",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b51",
+      "page": 4,
+      "type": "paragraph",
+      "order": 50,
+      "bbox": [
+        253.5,
+        550.4,
+        260.5,
+        559.1
+      ],
+      "text": "_{0})",
+      "line_boxes": [
+        [
+          253.5,
+          550.4,
+          260.5,
+          559.1
+        ]
+      ],
+      "size": 5.0,
+      "bold": false,
+      "font": "CMR5",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b52",
+      "page": 4,
+      "type": "paragraph",
+      "order": 51,
+      "bbox": [
+        246.7,
+        576.4,
+        250.7,
+        583.4
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          246.7,
+          576.4,
+          250.7,
+          583.4
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b53",
+      "page": 4,
+      "type": "paragraph",
+      "order": 52,
+      "bbox": [
+        389.5,
+        576.4,
+        393.5,
+        583.4
+      ],
+      "text": "1",
+      "line_boxes": [
+        [
+          389.5,
+          576.4,
+          393.5,
+          583.4
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b54",
+      "page": 4,
+      "type": "paragraph",
+      "order": 53,
+      "bbox": [
+        242.8,
+        583.8,
+        254.7,
+        590.8
+      ],
+      "text": "255",
+      "line_boxes": [
+        [
+          242.8,
+          583.8,
+          254.7,
+          590.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b55",
+      "page": 4,
+      "type": "paragraph",
+      "order": 54,
+      "bbox": [
+        385.6,
+        583.8,
+        397.5,
+        590.8
+      ],
+      "text": "255",
+      "line_boxes": [
+        [
+          385.6,
+          583.8,
+          397.5,
+          590.8
+        ]
+      ],
+      "size": 7.0,
+      "bold": false,
+      "font": "CMR7",
+      "math_ratio": 1.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b56",
+      "page": 4,
+      "type": "paragraph",
+      "order": 55,
+      "bbox": [
+        107.6,
+        592.3,
+        505.7,
+        669.6
+      ],
+      "text": "where D is the data dimensionality and the i superscript indicates extraction of one coordinate.\n(It would be straightforward to instead incorporate a more powerful decoder like a conditional\nautoregressive model, but we leave that to future work.) Similar to the discretized continuous\ndistributions used in VAE decoders and autoregressive models [34, 52], our choice here ensures that\nthe variational bound is a lossless codelength of discrete data, without need of adding noise to the\ndata or incorporating the Jacobian of the scaling operation into the log likelihood. At the end of\nsampling, we display µ_{θ}(x_{1}, 1) noiselessly.",
+      "line_boxes": [
+        [
+          107.6,
+          592.3,
+          505.7,
+          602.5
+        ],
+        [
+          107.7,
+          603.3,
+          504.0,
+          613.3
+        ],
+        [
+          108.0,
+          614.2,
+          504.0,
+          624.2
+        ],
+        [
+          108.0,
+          625.1,
+          504.0,
+          635.1
+        ],
+        [
+          108.0,
+          636.0,
+          504.0,
+          646.0
+        ],
+        [
+          108.0,
+          646.9,
+          504.0,
+          657.0
+        ],
+        [
+          108.0,
+          657.6,
+          282.2,
+          669.6
+        ]
+      ],
+      "size": 10.1,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.13,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b57",
+      "page": 4,
+      "type": "heading",
+      "order": 56,
+      "bbox": [
+        108.0,
+        681.5,
+        250.9,
+        691.4
+      ],
+      "text": "3.4 Simplified training objective",
+      "line_boxes": [
+        [
+          108.0,
+          681.5,
+          250.9,
+          691.4
+        ]
+      ],
+      "size": 10.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "3.4"
+    },
+    {
+      "id": "p4-b58",
+      "page": 4,
+      "type": "paragraph",
+      "order": 57,
+      "bbox": [
+        107.5,
+        701.6,
+        504.2,
+        722.5
+      ],
+      "text": "With the reverse process and decoder defined above, the variational bound, consisting of terms derived\nfrom Eqs. (12) and (13), is clearly differentiable with respect to θ and is ready to be employed for",
+      "line_boxes": [
+        [
+          107.5,
+          701.6,
+          504.0,
+          711.5
+        ],
+        [
+          108.0,
+          712.4,
+          504.2,
+          722.5
+        ]
+      ],
+      "size": 10.1,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.17,
+      "hyphen_break": false
+    }
+  ],
+  "sections": [
+    {
+      "level": 1,
+      "number": "2",
+      "title": "2 Background",
+      "page": 2,
+      "block_id": "p2-b11",
+      "bbox": [
+        108.0,
+        419.6,
+        188.8,
+        431.6
+      ]
+    },
+    {
+      "level": 1,
+      "number": "3",
+      "title": "3 Diffusion models and denoising autoencoders",
+      "page": 3,
+      "block_id": "p3-b18",
+      "bbox": [
+        108.0,
+        266.5,
+        356.4,
+        278.5
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.1",
+      "title": "3.1 Forward process and L_{T}",
+      "page": 3,
+      "block_id": "p3-b20",
+      "bbox": [
+        108.0,
+        380.3,
+        234.2,
+        391.2
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.2",
+      "title": "3.2 Reverse process and L_{1:T −1}",
+      "page": 3,
+      "block_id": "p3-b22",
+      "bbox": [
+        108.0,
+        446.1,
+        505.2,
+        483.3
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.3",
+      "title": "3.3 Data scaling, reverse process decoder, and L_{0}",
+      "page": 4,
+      "block_id": "p4-b48",
+      "bbox": [
+        108.0,
+        461.9,
+        321.7,
+        472.8
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.4",
+      "title": "3.4 Simplified training objective",
+      "page": 4,
+      "block_id": "p4-b57",
+      "bbox": [
+        108.0,
+        681.5,
+        250.9,
+        691.4
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "p4-t1",
+      "page": 4,
+      "bbox": [
+        106.0,
+        82.4,
+        306.0,
+        177.8
+      ],
+      "row_count": 9,
+      "col_count": 2,
+      "rows": [
+        {
+          "index": 0,
+          "cells": [
+            {
+              "text": "Algorithm 1 Training",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cells": [
+            {
+              "text": "repeat 1:",
+              "row": 1,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cells": [
+            {
+              "text": "∼q(x0) x0 2:",
+              "row": 2,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cells": [
+            {
+              "text": "∼Uniform({1, T}) t . . . , 3:",
+              "row": 3,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 3,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cells": [
+            {
+              "text": "∼N(0, ϵ I) 4:",
+              "row": 4,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cells": [
+            {
+              "text": "5: Take gradient descent step on",
+              "row": 5,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "cells": [
+            {
+              "text": "√1 −ϵθ(√¯αtx0",
+              "row": 6,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "cells": [
+            {
+              "text": "∇θ ϵ +",
+              "row": 7,
+              "col": 0
+            },
+            {
+              "text": "2 −¯αtϵ, t)",
+              "row": 7,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "cells": [
+            {
+              "text": "until 6: converged",
+              "row": 8,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 1
+            }
+          ]
+        }
+      ],
+      "method": "horizontal-rule extent + x-projection columns + baseline rows (booktabs)",
+      "cell_fill_ratio": 0.56
+    },
+    {
+      "id": "p4-t2",
+      "page": 4,
+      "bbox": [
+        306.0,
+        82.4,
+        506.0,
+        177.8
+      ],
+      "row_count": 7,
+      "col_count": 2,
+      "rows": [
+        {
+          "index": 0,
+          "cells": [
+            {
+              "text": "Algorithm 2 Sampling",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cells": [
+            {
+              "text": "∼N(0, xT I) 1:",
+              "row": 1,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cells": [
+            {
+              "text": "t = T, . . . , 1 for do 2:",
+              "row": 2,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cells": [
+            {
+              "text": "∼N(0, z I) t > 1, z 3: if else",
+              "row": 3,
+              "col": 0
+            },
+            {
+              "text": "= 0",
+              "row": 3,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cells": [
+            {
+              "text": "1−αt 1 − xt−1 = xt 4: √1−¯αt √αt",
+              "row": 4,
+              "col": 0
+            },
+            {
+              "text": "ϵθ(xt, t) + σtz",
+              "row": 4,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cells": [
+            {
+              "text": "end for 5:",
+              "row": 5,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "cells": [
+            {
+              "text": "x0 return 6:",
+              "row": 6,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 1
+            }
+          ]
+        }
+      ],
+      "method": "horizontal-rule extent + x-projection columns + baseline rows (booktabs)",
+      "cell_fill_ratio": 0.64
+    }
+  ],
+  "formulas": [
+    {
+      "id": "p2-eq1",
+      "page": 2,
+      "label": "(1)",
+      "bbox": [
+        124.1,
+        500.4,
+        504.0,
+        523.6
+      ],
+      "text": "pθ(x0:T ) := p(xT ) pθ(xt−1|xt), pθ(xt−1|xt) := N(xt−1; µθ(xt, t), Σθ(xt, t)) t=1",
+      "fragment_count": 4,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMMI7",
+        "CMR10",
+        "CMR7"
+      ],
+      "note": "reassembled from 4 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 21
+    },
+    {
+      "id": "p2-eq2",
+      "page": 2,
+      "label": "(2)",
+      "bbox": [
+        113.0,
+        570.9,
+        504.0,
+        649.0
+      ],
+      "text": "q(xt|xt−1), q(xt|xt−1) := N(xt; 1 −βtxt−1, βtI) q(x1:T |x0) := t=1 ∏ ∑ ∏ ∑ log pθ(xt−1|xt) = Eq =: L (3) −log pθ(x0:T ) E [−log pθ(x0)] ≤Eq −log p(xT ) − q(xt|xt−1) q(x1:T |x0)",
+      "fragment_count": 17,
+      "math_ratio": 0.97,
+      "fonts": [
+        "CMEX10",
+        "CMMI10",
+        "CMR10",
+        "CMR7",
+        "MSBM10",
+        "NimbusRomNo9L-Regu"
+      ],
+      "note": "reassembled from 17 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 22
+    },
+    {
+      "id": "p3-eq5",
+      "page": 3,
+      "label": "(5)",
+      "bbox": [
+        128.3,
+        99.6,
+        504.0,
+        137.2
+      ],
+      "text": "∏ ∑ DKL(q(xt−1|xt, x0) ∥pθ(xt−1|xt)) −log pθ(x0|x1) DKL(q(xT |x0) ∥p(xT )) t>1 L0 Lt−1",
+      "fragment_count": 8,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMEX10",
+        "CMMI7",
+        "CMR10"
+      ],
+      "note": "reassembled from 8 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 69
+    },
+    {
+      "id": "p3-eq6",
+      "page": 3,
+      "label": "(6)",
+      "bbox": [
+        154.6,
+        172.2,
+        504.0,
+        193.9
+      ],
+      "text": "q(xt−1|xt, x0) = N(xt−1; ˜µt(xt, x0), ˜βtI),",
+      "fragment_count": 1,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMR10"
+      ],
+      "note": "reassembled from 1 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 70
+    },
+    {
+      "id": "p3-eq7",
+      "page": 3,
+      "label": "(7)",
+      "bbox": [
+        171.4,
+        182.9,
+        504.0,
+        210.2
+      ],
+      "text": "√¯αt−1βt √αt(1 −¯αt−1) ˜µt(xt, x0) := x0 +",
+      "fragment_count": 4,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMMI10",
+        "CMR10"
+      ],
+      "note": "reassembled from 4 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 71
+    },
+    {
+      "id": "p3-eq8",
+      "page": 3,
+      "label": "(8)",
+      "bbox": [
+        206.2,
+        559.0,
+        504.0,
+        592.1
+      ],
+      "text": "∏ 1 ∑ + C Lt−1 = Eq ∥˜µt(xt, x0) −µθ(xt, t)∥2 2σ2",
+      "fragment_count": 6,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMEX10",
+        "CMMI10",
+        "CMMI7",
+        "CMR10"
+      ],
+      "note": "reassembled from 6 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 72
+    },
+    {
+      "id": "p3-eq9",
+      "page": 3,
+      "label": "(9)",
+      "bbox": [
+        114.3,
+        645.1,
+        504.0,
+        675.6
+      ],
+      "text": "√ xt(x0, ϵ), ⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩⟨U+000D⟩˜µt Lt−1 −C = Ex0,ϵ (xt(x0, ϵ) − 1 −¯αtϵ) −µθ(xt(x0, ϵ), t) √¯αt 2σ2",
+      "fragment_count": 9,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMBX10",
+        "CMEX10",
+        "CMMI10",
+        "CMR10",
+        "CMSY10"
+      ],
+      "note": "reassembled from 9 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 73
+    },
+    {
+      "id": "p3-eq10",
+      "page": 3,
+      "label": "(10)",
+      "bbox": [
+        157.5,
+        696.6,
+        504.0,
+        725.3
+      ],
+      "text": "= Ex0,ϵ xt(x0, ϵ) − −µθ(xt(x0, ϵ), t) 2σ2 √1 −¯αt",
+      "fragment_count": 5,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMBX10",
+        "CMR10",
+        "CMSY10",
+        "MSBM10"
+      ],
+      "note": "reassembled from 5 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 74
+    },
+    {
+      "id": "p4-eq11",
+      "page": 4,
+      "label": "(11)",
+      "bbox": [
+        124.9,
+        186.2,
+        504.0,
+        241.6
+      ],
+      "text": "√1−¯αt ϵ xt − √ = µθ(xt, t) = ˜µt 1 −¯αtϵθ(xt)) √¯αt (xt − xt −",
+      "fragment_count": 9,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMR10",
+        "CMSY10",
+        "CMSY7"
+      ],
+      "note": "reassembled from 9 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 133
+    },
+    {
+      "id": "p4-eq12",
+      "page": 4,
+      "label": "(12)",
+      "bbox": [
+        188.3,
+        294.7,
+        504.0,
+        321.9
+      ],
+      "text": "β2 ∏ √ ⟨U+000D⟩⟨U+000D⟩2∑ Ex0,ϵ ⟨U+000D⟩⟨U+000D⟩ϵ −ϵθ(√¯αtx0 + 1 −¯αtϵ, t) 2σ2",
+      "fragment_count": 8,
+      "math_ratio": 1.0,
+      "fonts": [
+        "CMEX10",
+        "CMMI10",
+        "CMR10",
+        "CMSY10",
+        "MSBM10"
+      ],
+      "note": "reassembled from 8 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 134
+    },
+    {
+      "id": "p4-eq13",
+      "page": 4,
+      "label": "(13)",
+      "bbox": [
+        161.9,
+        536.2,
+        504.0,
+        589.1
+      ],
+      "text": "θ(x1, 1), σ2 1) dx N(x; µi pθ(x0|x1) = δ−(xi i=1 if x = 1 ⟨U+001A⟩∞ ⟨U+001A⟩−∞ if x = −1 δ+(x) = δ−(x) = if x < 1 x +",
+      "fragment_count": 14,
+      "math_ratio": 0.94,
+      "fonts": [
+        "CMEX10",
+        "CMMI10",
+        "CMMI7",
+        "CMR10",
+        "CMR7",
+        "CMSY10"
+      ],
+      "note": "reassembled from 14 PDF fragment blocks; symbol fidelity is limited by the embedded font's Unicode mapping",
+      "order": 135
+    }
+  ],
+  "evidence": {
+    "unit": "block",
+    "locator": "page + bbox [x0,y0,x1,y1] in PDF points, origin top-left",
+    "block_count": 125,
+    "blocks_with_bbox": 125,
+    "table_count": 2,
+    "formula_count": 11,
+    "section_count": 6,
+    "edge_noise_dropped": 3
+  },
+  "uncertainties": [
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b30",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        481.9,
+        646.7,
+        487.5,
+        674.6
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b31",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        231.5,
+        647.1,
+        238.8,
+        657.1
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b32",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        398.0,
+        647.1,
+        405.3,
+        657.1
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b38",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        215.4,
+        692.5,
+        220.9,
+        720.4
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b39",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        426.2,
+        692.5,
+        431.7,
+        720.4
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b40",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        243.1,
+        692.9,
+        250.5,
+        702.8
+      ]
+    },
+    {
+      "page": 3,
+      "kind": "unmapped_glyph",
+      "block_id": "p3-b41",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        342.3,
+        692.9,
+        349.6,
+        702.8
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b10",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        376.4,
+        134.5,
+        381.9,
+        143.5
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b11",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        460.2,
+        134.5,
+        465.7,
+        143.5
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b20",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        154.6,
+        145.8,
+        273.9,
+        166.0
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b21",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        273.9,
+        150.0,
+        282.7,
+        166.0
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b26",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        301.6,
+        183.3,
+        307.6,
+        193.3
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b27",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        361.7,
+        183.3,
+        367.7,
+        193.3
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b34",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        185.6,
+        214.8,
+        192.9,
+        224.8
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b35",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        318.9,
+        214.8,
+        326.3,
+        224.8
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b36",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        361.8,
+        214.8,
+        369.1,
+        224.8
+      ]
+    },
+    {
+      "page": 4,
+      "kind": "unmapped_glyph",
+      "block_id": "p4-b37",
+      "detail": "code point had no Unicode mapping; kept as a marked placeholder rather than guessed",
+      "bbox": [
+        463.2,
+        214.8,
+        470.6,
+        224.8
+      ]
+    }
+  ],
+  "warnings": [],
+  "change_log": [
+    "v1.1.0 glyph-gap space reconstruction, figure-region separation, same-baseline block merge, heading/title disambiguation"
+  ]
+}
