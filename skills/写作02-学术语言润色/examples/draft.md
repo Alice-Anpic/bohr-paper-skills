@@ -1,0 +1,1 @@
+In this paper we  introduce a method that improves accuracy by 3.2% on three benchmarks [12]. The gain holds under domain shift, and we report the full ablation in Table 2. This is important for practice.
