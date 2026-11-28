@@ -1,0 +1,33 @@
+{
+  "coverage": {
+    "segments": 13,
+    "translated": 13,
+    "excluded_metadata": 2,
+    "rate": 1.0
+  },
+  "numbers": {
+    "in_source": 76,
+    "lost": 0
+  },
+  "citations": {
+    "in_source": 0,
+    "lost": 0
+  },
+  "glossary": {
+    "locked": 14,
+    "consistency_rate": 1.0,
+    "violations": 0,
+    "collisions": [
+      {
+        "zh": "预训练",
+        "terms": [
+          "pre-trained",
+          "pre-training"
+        ]
+      }
+    ]
+  },
+  "segments_with_issues": 0,
+  "issues": [],
+  "issue_kinds": {}
+}
