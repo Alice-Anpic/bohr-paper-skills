@@ -1,0 +1,502 @@
+{
+  "_README": "EXAMPLE ONLY — trimmed excerpt produced by pdf-layout-reader on a real two-column paper, kept to show the result shape. It is not the output for any evaluation case.",
+  "schema": "pdf-layout-reader/result/v1",
+  "skill": {
+    "name": "pdf-layout-reader",
+    "version": "1.1.0"
+  },
+  "case_id": "local-demo-bert",
+  "input": {
+    "path": "paper.pdf",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "bytes": 775166,
+    "page_count": 16,
+    "pages_analysed": 3
+  },
+  "status": "success",
+  "status_reason": "structured result produced for all requested pages",
+  "document": {
+    "page_size": [
+      595.3,
+      841.9
+    ],
+    "layout": "two_column",
+    "body_font_size": 11,
+    "has_text_layer": true,
+    "chars_extracted": 13151,
+    "page_column_counts": {
+      "2": 3
+    }
+  },
+  "pages": [
+    {
+      "page": 2,
+      "size": [
+        595.3,
+        841.9
+      ],
+      "column_count": 2,
+      "gutters": [
+        {
+          "x0": 291.0,
+          "x1": 307.0
+        }
+      ],
+      "text_x_range": [
+        72.0,
+        525.5
+      ],
+      "dropped_edge_lines": 0,
+      "block_count": 11,
+      "table_count": 0,
+      "formula_count": 0,
+      "figure_regions": []
+    },
+    {
+      "page": 3,
+      "size": [
+        595.3,
+        841.9
+      ],
+      "column_count": 2,
+      "gutters": [
+        {
+          "x0": 291.0,
+          "x1": 303.0
+        }
+      ],
+      "text_x_range": [
+        72.0,
+        525.5
+      ],
+      "dropped_edge_lines": 0,
+      "block_count": 69,
+      "table_count": 2,
+      "formula_count": 0,
+      "figure_regions": [
+        [
+          72.0,
+          62.8,
+          525.6,
+          243.7
+        ]
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p2-b1",
+      "page": 2,
+      "type": "paragraph",
+      "order": 0,
+      "bbox": [
+        72.0,
+        65.5,
+        290.3,
+        184.8
+      ],
+      "text": "word based only on its context. Unlike left-to-\nright language model pre-training, the MLM ob-\njective enables the representation to fuse the left\nand the right context, which allows us to pre-\ntrain a deep bidirectional Transformer. In addi-\ntion to the masked language model, we also use\na “next sentence prediction” task that jointly pre-\ntrains text-pair representations. The contributions\nof our paper are as follows:",
+      "line_boxes": [
+        [
+          72.0,
+          65.5,
+          290.3,
+          76.4
+        ],
+        [
+          72.0,
+          79.0,
+          290.3,
+          90.0
+        ],
+        [
+          72.0,
+          92.6,
+          290.3,
+          103.5
+        ],
+        [
+          72.0,
+          106.1,
+          290.3,
+          117.1
+        ],
+        [
+          72.0,
+          119.7,
+          290.3,
+          130.6
+        ],
+        [
+          72.0,
+          133.2,
+          290.3,
+          144.1
+        ],
+        [
+          72.0,
+          146.8,
+          290.3,
+          157.7
+        ],
+        [
+          72.0,
+          160.3,
+          290.3,
+          171.2
+        ],
+        [
+          72.0,
+          173.9,
+          191.4,
+          184.8
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p2-b2",
+      "page": 2,
+      "type": "paragraph",
+      "order": 1,
+      "bbox": [
+        74.1,
+        194.4,
+        290.3,
+        313.7
+      ],
+      "text": "• We demonstrate the importance of bidirectional\npre-training for language representations. Un-\nlike Radford et al. (2018), which uses unidirec-\ntional language models for pre-training, BERT\nuses masked language models to enable pre-\ntrained deep bidirectional representations. This\nis also in contrast to Peters et al. (2018a), which\nuses a shallow concatenation of independently\ntrained left-to-right and right-to-left LMs.",
+      "line_boxes": [
+        [
+          74.1,
+          194.4,
+          290.3,
+          205.3
+        ],
+        [
+          82.9,
+          207.9,
+          290.3,
+          218.8
+        ],
+        [
+          82.9,
+          221.5,
+          290.3,
+          232.4
+        ],
+        [
+          82.9,
+          235.0,
+          290.3,
+          245.9
+        ],
+        [
+          82.9,
+          248.6,
+          290.3,
+          259.5
+        ],
+        [
+          82.9,
+          262.1,
+          290.3,
+          273.0
+        ],
+        [
+          82.9,
+          275.7,
+          290.3,
+          286.6
+        ],
+        [
+          82.9,
+          289.2,
+          290.3,
+          300.1
+        ],
+        [
+          82.9,
+          302.8,
+          265.0,
+          313.7
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b3",
+      "page": 2,
+      "type": "paragraph",
+      "order": 2,
+      "bbox": [
+        74.1,
+        324.5,
+        290.3,
+        416.7
+      ],
+      "text": "• We show that pre-trained representations reduce\nthe need for many heavily-engineered task-\nspecific architectures. BERT is the first fine-\ntuning based representation model that achieves\nstate-of-the-art performance on a large suite\nof sentence-level and token-level tasks, outper-\nforming many task-specific architectures.",
+      "line_boxes": [
+        [
+          74.1,
+          324.5,
+          290.3,
+          335.4
+        ],
+        [
+          82.9,
+          338.0,
+          290.3,
+          348.9
+        ],
+        [
+          82.9,
+          351.6,
+          290.3,
+          362.5
+        ],
+        [
+          82.9,
+          365.1,
+          290.3,
+          376.0
+        ],
+        [
+          82.9,
+          378.7,
+          290.3,
+          389.6
+        ],
+        [
+          82.9,
+          392.0,
+          290.3,
+          403.1
+        ],
+        [
+          82.9,
+          405.8,
+          263.3,
+          416.7
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    }
+  ],
+  "sections": [
+    {
+      "level": 1,
+      "number": "2",
+      "title": "2 Related Work",
+      "page": 2,
+      "block_id": "p2-b5",
+      "bbox": [
+        72.0,
+        490.6,
+        161.1,
+        502.5
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.1",
+      "title": "2.1 Unsupervised Feature-based Approaches",
+      "page": 2,
+      "block_id": "p2-b7",
+      "bbox": [
+        72.0,
+        561.0,
+        287.0,
+        571.9
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.2",
+      "title": "2.2 Unsupervised Fine-tuning Approaches",
+      "page": 2,
+      "block_id": "p2-b10",
+      "bbox": [
+        307.3,
+        528.9,
+        510.7,
+        539.8
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "p3-t1",
+      "page": 3,
+      "bbox": [
+        322.3,
+        87.6,
+        501.9,
+        205.6
+      ],
+      "row_count": 9,
+      "col_count": 12,
+      "method": "lines-based grid (PyMuPDF find_tables)",
+      "cell_fill_ratio": 0.17,
+      "rows": [
+        {
+          "index": 0,
+          "cells": [
+            {
+              "text": "",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "text": "C T ... T T T’ ...\n1 N [SEP] 1\nBERT BERT\nE[CLS] E ... E E E 1’ .\n1 N [SEP]",
+              "row": 0,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 9
+            },
+            {
+              "text": "T ’\nM",
+              "row": 0,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cells": [
+            {
+              "text": "",
+              "row": 1,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 6
+            },
+            {
+              "text": "T’\n1",
+              "row": 1,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 8
+            },
+            {
+              "text": "...",
+              "row": 1,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formulas": [],
+  "evidence": {
+    "unit": "block",
+    "locator": "page + bbox [x0,y0,x1,y1] in PDF points, origin top-left",
+    "block_count": 88,
+    "blocks_with_bbox": 88,
+    "table_count": 2,
+    "formula_count": 0,
+    "section_count": 6,
+    "edge_noise_dropped": 0
+  },
+  "uncertainties": [],
+  "change_log": [
+    "v1.1.0 glyph-gap space reconstruction, figure-region separation, same-baseline block merge, heading/title disambiguation"
+  ]
+}
