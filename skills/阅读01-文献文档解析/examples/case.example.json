@@ -1,0 +1,12 @@
+{
+  "case_id": "demo-two-column",
+  "output_contract": [
+    "reading_order",
+    "sections",
+    "tables",
+    "formulas",
+    "evidence",
+    "uncertainties"
+  ],
+  "pdf": "paper.pdf"
+}
