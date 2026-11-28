@@ -1,0 +1,199 @@
+{
+  "schema": "kg-kit/result/v1",
+  "graph": {
+    "nodes": [
+      {
+        "id": "BERT",
+        "surfaces": [
+          "BERT"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      {
+        "id": "a 4",
+        "surfaces": [
+          "a 4"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      {
+        "id": "the top ensemble system in terms of F1 score",
+        "surfaces": [
+          "the top ensemble system in terms of F1 score"
+        ],
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "subject": "BERT",
+        "relation": "obtain",
+        "object": "a 4",
+        "qualifier": "",
+        "page": 6,
+        "bbox": [
+          72.0,
+          414.5,
+          290.3,
+          629.3
+        ],
+        "block_id": "p6-b23",
+        "section": "4.1 GLUE",
+        "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement.",
+        "edge_id": "e001",
+        "subject_id": "BERT",
+        "object_id": "a 4"
+      },
+      {
+        "subject": "BERT",
+        "relation": "outperform",
+        "object": "the top ensemble system in terms of F1 score",
+        "qualifier": "",
+        "page": 6,
+        "bbox": [
+          307.3,
+          420.6,
+          525.5,
+          732.0
+        ],
+        "block_id": "p6-b31",
+        "section": "4.2 SQuAD v1.1",
+        "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score.",
+        "edge_id": "e002",
+        "subject_id": "BERT",
+        "object_id": "the top ensemble system in terms of F1 score"
+      }
+    ],
+    "aliases": [
+      {
+        "abbr": "NSP",
+        "full": "Next Sentence Prediction",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "QA",
+        "full": "Question Answering",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "NLI",
+        "full": "Natural Language Inference",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "GLUE",
+        "full": "The General Language Understanding Evaluation",
+        "page": 5,
+        "bbox": [
+          307.3,
+          516.0,
+          525.5,
+          716.6
+        ],
+        "block_id": "p5-b58"
+      },
+      {
+        "abbr": "SWAG",
+        "full": "The Situations With Adversarial Generations",
+        "page": 7,
+        "bbox": [
+          307.3,
+          434.7,
+          525.5,
+          690.6
+        ],
+        "block_id": "p7-b72"
+      },
+      {
+        "abbr": "NER",
+        "full": "CoNLL-2003 Named Entity Recognition",
+        "page": 9,
+        "bbox": [
+          72.0,
+          285.5,
+          290.3,
+          581.7
+        ],
+        "block_id": "p9-b3"
+      },
+      {
+        "abbr": "EMNLP",
+        "full": "In Empirical Methods in Natural Language Processing",
+        "page": 11,
+        "bbox": [
+          72.0,
+          607.7,
+          290.3,
+          661.5
+        ],
+        "block_id": "p11-b13"
+      }
+    ],
+    "conflicts": [
+      {
+        "abbr": "EMNLP",
+        "first": "In Empirical Methods in Natural Language Processing",
+        "second": "Conference on Empirical Methods in Natural Language Processing",
+        "page": 12,
+        "block_id": "p12-b12"
+      }
+    ]
+  },
+  "verify": {
+    "edges": 2,
+    "verified": 2,
+    "edge_binding": 1.0,
+    "failures": []
+  },
+  "queries": [
+    {
+      "query": "BERT|outperform|-",
+      "hits": 1,
+      "evidence": [
+        {
+          "edge_id": "e002",
+          "triple": [
+            "BERT",
+            "outperform",
+            "the top ensemble system in terms of F1 score"
+          ],
+          "qualifier": "",
+          "page": 6,
+          "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score."
+        }
+      ]
+    },
+    {
+      "query": "-|improve|-",
+      "hits": 0,
+      "evidence": []
+    }
+  ]
+}
