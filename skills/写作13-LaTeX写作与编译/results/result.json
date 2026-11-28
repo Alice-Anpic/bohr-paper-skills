@@ -1,0 +1,198 @@
+{
+  "schema": "latex-doctor/result/v1",
+  "skill": {
+    "name": "latex-doctor",
+    "version": "1.0.0"
+  },
+  "case_id": "paper",
+  "status": "success",
+  "status_reason": "no blocking defect found by static analysis",
+  "project": "paper",
+  "tex_files": [
+    "main.tex"
+  ],
+  "findings": [],
+  "fix_order": [],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "bib_entries": 1,
+    "cited_keys": 1,
+    "uncited_bib_entries": [],
+    "by_code": {}
+  },
+  "build": {
+    "compiler": null,
+    "compiler_available": false,
+    "status": "unavailable",
+    "reason": "no TeX engine on this machine (latexmk/pdflatex/xelatex/lualatex all missing); static diagnosis ran, compilation was not attempted and is not claimed",
+    "main": "main.tex",
+    "passes": 0
+  },
+  "corpus": {
+    "cases": 13,
+    "expected_faults": 12,
+    "detected": 12,
+    "recall": 1.0,
+    "clean_case_false_positives": 0,
+    "per_case": [
+      {
+        "case": "00_clean",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "01_brace_extra",
+        "expected": [
+          "LAT001"
+        ],
+        "detected": [
+          "LAT001"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "02_brace_missing",
+        "expected": [
+          "LAT002"
+        ],
+        "detected": [
+          "LAT002"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "03_env_cross",
+        "expected": [
+          "LAT004"
+        ],
+        "detected": [
+          "LAT004"
+        ],
+        "missed": [],
+        "extra": [
+          "LAT003",
+          "LAT005"
+        ]
+      },
+      {
+        "case": "04_env_unclosed",
+        "expected": [
+          "LAT005"
+        ],
+        "detected": [
+          "LAT005"
+        ],
+        "missed": [],
+        "extra": [
+          "LAT004"
+        ]
+      },
+      {
+        "case": "05_math_unclosed",
+        "expected": [
+          "LAT006"
+        ],
+        "detected": [
+          "LAT006"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "06_ref_undefined",
+        "expected": [
+          "LAT008"
+        ],
+        "detected": [
+          "LAT008"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "07_cite_missing",
+        "expected": [
+          "LAT009"
+        ],
+        "detected": [
+          "LAT009"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "08_pkg_after_body",
+        "expected": [
+          "LAT010"
+        ],
+        "detected": [
+          "LAT010"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "09_tabular_mismatch",
+        "expected": [
+          "LAT012"
+        ],
+        "detected": [
+          "LAT012"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "10_graphic_missing",
+        "expected": [
+          "LAT013"
+        ],
+        "detected": [
+          "LAT013"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "11_cjk_no_package",
+        "expected": [
+          "LAT011"
+        ],
+        "detected": [
+          "LAT011"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "12_label_duplicate",
+        "expected": [
+          "LAT007"
+        ],
+        "detected": [
+          "LAT007"
+        ],
+        "missed": [],
+        "extra": []
+      }
+    ]
+  },
+  "evidence": {
+    "locator": "file + line + column inside the project sources",
+    "findings_total": 0,
+    "findings_with_line": 0,
+    "corpus_cases": 13
+  },
+  "uncertainties": [
+    {
+      "kind": "no_compiler",
+      "detail": "this machine has no TeX engine, so compilation was not performed and no compiled PDF is claimed; the static layer is verified against a labelled corpus, the build layer is not"
+    }
+  ],
+  "elapsed_s": 0.01
+}
