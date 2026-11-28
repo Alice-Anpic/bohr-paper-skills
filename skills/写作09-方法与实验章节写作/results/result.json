@@ -1,0 +1,187 @@
+{
+  "schema": "methods-audit/result/v1",
+  "skill": {
+    "name": "methods-audit",
+    "version": "1.0.0"
+  },
+  "case_id": "methods",
+  "status": "success",
+  "status_reason": "6 params matched, 0 mismatched, 0 checklist items missing",
+  "section": "methods.md",
+  "config": "config.json",
+  "log": "run.log",
+  "findings": [],
+  "comparison": [
+    {
+      "parameter": "batch_size",
+      "config": 32,
+      "section": [
+        32.0
+      ],
+      "status": "match"
+    },
+    {
+      "parameter": "dropout",
+      "config": 0.1,
+      "section": [
+        0.1
+      ],
+      "status": "match"
+    },
+    {
+      "parameter": "epochs",
+      "config": 10,
+      "section": [
+        10.0
+      ],
+      "status": "match"
+    },
+    {
+      "parameter": "lr",
+      "config": 2e-05,
+      "section": [
+        2e-05
+      ],
+      "status": "match"
+    },
+    {
+      "parameter": "seed",
+      "config": 42,
+      "section": [
+        42.0,
+        42.0
+      ],
+      "status": "match"
+    },
+    {
+      "parameter": "warmup_steps",
+      "config": 500,
+      "section": [
+        500.0
+      ],
+      "status": "match"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "parameters_compared": 6,
+    "checklist_missing": [],
+    "log_runs": 3,
+    "config_keys": 6,
+    "by_code": {}
+  },
+  "checklist_path": "methods_checklist.md",
+  "corpus": {
+    "cases": 8,
+    "expected": 7,
+    "detected": 7,
+    "recall": 1.0,
+    "clean_false_positives": 0,
+    "per_case": [
+      {
+        "case": "00_clean",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "01_value_mismatch",
+        "expected": [
+          "M01"
+        ],
+        "detected": [
+          "M01"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "02_unsourced_number",
+        "expected": [
+          "M01"
+        ],
+        "detected": [
+          "M01"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "03_missing_item",
+        "expected": [
+          "M04"
+        ],
+        "detected": [
+          "M04"
+        ],
+        "missed": [],
+        "extra": [
+          "M03"
+        ]
+      },
+      {
+        "case": "04_runs_mismatch",
+        "expected": [
+          "M06"
+        ],
+        "detected": [
+          "M06"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "05_limitation_generic",
+        "expected": [
+          "M05"
+        ],
+        "detected": [
+          "M05"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "06_config_unmentioned",
+        "expected": [
+          "M03"
+        ],
+        "detected": [
+          "M03"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "07_unsourced_only",
+        "expected": [
+          "M02"
+        ],
+        "detected": [
+          "M02"
+        ],
+        "missed": [],
+        "extra": []
+      }
+    ]
+  },
+  "evidence": {
+    "locator": "parameter name + config line + the sentence stating it",
+    "parameters_compared": 6,
+    "log_runs": 3,
+    "checklist_missing": []
+  },
+  "uncertainties": [
+    {
+      "kind": "config_is_ground_truth",
+      "detail": "a mismatch may be a stale config rather than a wrong sentence; both values are printed so a human can decide which side to fix"
+    },
+    {
+      "kind": "design_quality",
+      "detail": "completeness and consistency are checked; whether the design is adequate for the claim is not, and is not implied"
+    }
+  ],
+  "elapsed_s": 0.01
+}
