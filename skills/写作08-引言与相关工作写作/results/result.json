@@ -1,0 +1,314 @@
+{
+  "schema": "related-work-synth/result/v1",
+  "skill": {
+    "name": "related-work-synth",
+    "version": "1.0.0"
+  },
+  "case_id": "related",
+  "status": "success",
+  "status_reason": "2 routes with multiple works, citations bound to sentences, no blocking defect",
+  "section": "related.md",
+  "bib": "refs.bib",
+  "matrix": [
+    {
+      "index": 0,
+      "text": "Related work falls into two routes.",
+      "citations": [],
+      "has_contrast": false,
+      "has_gap": false,
+      "has_filler": false,
+      "has_contrib": false,
+      "has_crossref": false
+    },
+    {
+      "index": 1,
+      "text": "Contrastive objectives align sentence embeddings by pulling positives together [1], whereas hard-negative mining sharpens the same objective [2].",
+      "citations": [
+        "li2021",
+        "zhao2022"
+      ],
+      "has_contrast": true,
+      "has_gap": false,
+      "has_filler": false,
+      "has_contrib": false,
+      "has_crossref": false
+    },
+    {
+      "index": 2,
+      "text": "Sparse attention reduces quadratic cost [3], and efficient attention extends it to long documents [4].",
+      "citations": [
+        "wang2019",
+        "kim2020"
+      ],
+      "has_contrast": false,
+      "has_gap": false,
+      "has_filler": false,
+      "has_contrib": false,
+      "has_crossref": false
+    },
+    {
+      "index": 3,
+      "text": "Compared with the contrastive route, attention work targets compute rather than representation quality [2, 4].",
+      "citations": [
+        "zhao2022",
+        "kim2020"
+      ],
+      "has_contrast": false,
+      "has_gap": false,
+      "has_filler": false,
+      "has_contrib": false,
+      "has_crossref": false
+    },
+    {
+      "index": 4,
+      "text": "However, no prior work quantifies how these two routes interact under domain shift [1-4].",
+      "citations": [
+        "li2021",
+        "zhao2022",
+        "wang2019",
+        "kim2020"
+      ],
+      "has_contrast": true,
+      "has_gap": true,
+      "has_filler": false,
+      "has_contrib": false,
+      "has_crossref": false
+    },
+    {
+      "index": 5,
+      "text": "We contribute a joint analysis, reported in Figure 2.",
+      "citations": [],
+      "has_contrast": false,
+      "has_gap": false,
+      "has_filler": false,
+      "has_contrib": true,
+      "has_crossref": true
+    }
+  ],
+  "works": {
+    "li2021": {
+      "id": "li2021",
+      "title": "Contrastive Objectives for Sentence Embeddings",
+      "year": "2021",
+      "venue": "JNLP"
+    },
+    "zhao2022": {
+      "id": "zhao2022",
+      "title": "Contrastive Learning with Hard Negatives",
+      "year": "2022",
+      "venue": "TMLR"
+    },
+    "wang2019": {
+      "id": "wang2019",
+      "title": "Sparse Attention Revisited",
+      "year": "2019",
+      "venue": "Proc. ACL"
+    },
+    "kim2020": {
+      "id": "kim2020",
+      "title": "Efficient Attention for Long Documents",
+      "year": "2020",
+      "venue": "EMNLP"
+    }
+  },
+  "grouping": {
+    "route_words": {
+      "contrastive": 2,
+      "attention": 2
+    },
+    "groups": [
+      {
+        "route": "attention",
+        "members": [
+          "kim2020",
+          "wang2019"
+        ],
+        "shared_words": [
+          "attention"
+        ],
+        "titles": [
+          "Efficient Attention for Long Documents",
+          "Sparse Attention Revisited"
+        ]
+      },
+      {
+        "route": "contrastive",
+        "members": [
+          "li2021",
+          "zhao2022"
+        ],
+        "shared_words": [
+          "contrastive"
+        ],
+        "titles": [
+          "Contrastive Objectives for Sentence Embeddings",
+          "Contrastive Learning with Hard Negatives"
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "findings": [],
+    "summary": {
+      "errors": 0,
+      "warnings": 0,
+      "sentences": 6,
+      "cited_sentences": 4,
+      "single_work_sentences": 0,
+      "comparison_sentences": 4,
+      "by_code": {}
+    }
+  },
+  "outline_path": "related_work_outline.md",
+  "corpus": {
+    "cases": 6,
+    "rule_expected": 6,
+    "rule_detected": 6,
+    "rule_recall": 1.0,
+    "rule_clean_false_positives": 0,
+    "group_cases": 1,
+    "group_correct": 1,
+    "grouping_accuracy": 1.0,
+    "per_case": [
+      {
+        "case": "00_clean",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "groups": [
+          [
+            "kim2020",
+            "wang2019"
+          ],
+          [
+            "li2021",
+            "zhao2022"
+          ]
+        ],
+        "routes": [
+          "attention",
+          "contrastive"
+        ]
+      },
+      {
+        "case": "01_filler",
+        "expected": [
+          "RW01"
+        ],
+        "detected": [
+          "RW01"
+        ],
+        "missed": [],
+        "groups": [
+          [
+            "kim2020",
+            "wang2019"
+          ],
+          [
+            "li2021",
+            "zhao2022"
+          ]
+        ],
+        "routes": [
+          "attention",
+          "contrastive"
+        ]
+      },
+      {
+        "case": "02_chain",
+        "expected": [
+          "RW02"
+        ],
+        "detected": [
+          "RW02"
+        ],
+        "missed": [],
+        "groups": [
+          [
+            "kim2020",
+            "wang2019"
+          ],
+          [
+            "li2021",
+            "zhao2022"
+          ]
+        ],
+        "routes": [
+          "attention",
+          "contrastive"
+        ]
+      },
+      {
+        "case": "03_gap_unsupported",
+        "expected": [
+          "RW03"
+        ],
+        "detected": [
+          "RW03"
+        ],
+        "missed": [],
+        "groups": [],
+        "routes": [
+          "__ungrouped__"
+        ]
+      },
+      {
+        "case": "04_contrib_no_anchor",
+        "expected": [
+          "RW04"
+        ],
+        "detected": [
+          "RW04"
+        ],
+        "missed": [],
+        "groups": [
+          [
+            "kim2020",
+            "wang2019"
+          ],
+          [
+            "li2021",
+            "zhao2022"
+          ]
+        ],
+        "routes": [
+          "attention",
+          "contrastive"
+        ]
+      },
+      {
+        "case": "05_no_citation",
+        "expected": [
+          "RW06",
+          "RW03"
+        ],
+        "detected": [
+          "RW03",
+          "RW06"
+        ],
+        "missed": [],
+        "groups": [],
+        "routes": []
+      }
+    ]
+  },
+  "evidence": {
+    "locator": "sentence index + citation id; title term for each route",
+    "sentences": 6,
+    "cited_sentences": 4,
+    "routes": 2,
+    "works": 4,
+    "findings": 0
+  },
+  "uncertainties": [
+    {
+      "kind": "paraphrase_fidelity",
+      "detail": "whether each verb about a cited work matches that work's own claims needs the cited paper's text; this run checks binding, grouping and gap adjacency only"
+    },
+    {
+      "kind": "gap_entailment",
+      "detail": "RW03 verifies that cited literature precedes the gap sentence, not that the gap logically follows from it"
+    }
+  ],
+  "elapsed_s": 0.01
+}
