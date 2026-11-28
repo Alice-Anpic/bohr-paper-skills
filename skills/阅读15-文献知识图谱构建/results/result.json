@@ -1,0 +1,357 @@
+{
+  "schema": "kg-kit/result/v1",
+  "skill": {
+    "name": "kg-kit",
+    "version": "1.0.0"
+  },
+  "case_id": "bert_acl",
+  "status": "success",
+  "status_reason": "2 edges over 3 nodes, edge binding 1.0, 1/2 queries answered",
+  "pdf": "bert_acl.pdf",
+  "graph_path": "kg.json",
+  "graph": {
+    "nodes": [
+      {
+        "id": "BERT",
+        "surfaces": [
+          "BERT"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      {
+        "id": "a 4",
+        "surfaces": [
+          "a 4"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      {
+        "id": "the top ensemble system in terms of F1 score",
+        "surfaces": [
+          "the top ensemble system in terms of F1 score"
+        ],
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "subject": "BERT",
+        "relation": "obtain",
+        "object": "a 4",
+        "qualifier": "",
+        "page": 6,
+        "bbox": [
+          72.0,
+          414.5,
+          290.3,
+          629.3
+        ],
+        "block_id": "p6-b23",
+        "section": "4.1 GLUE",
+        "quote": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement.",
+        "edge_id": "e001",
+        "subject_id": "BERT",
+        "object_id": "a 4"
+      },
+      {
+        "subject": "BERT",
+        "relation": "outperform",
+        "object": "the top ensemble system in terms of F1 score",
+        "qualifier": "",
+        "page": 6,
+        "bbox": [
+          307.3,
+          420.6,
+          525.5,
+          732.0
+        ],
+        "block_id": "p6-b31",
+        "section": "4.2 SQuAD v1.1",
+        "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score.",
+        "edge_id": "e002",
+        "subject_id": "BERT",
+        "object_id": "the top ensemble system in terms of F1 score"
+      }
+    ],
+    "aliases": [
+      {
+        "abbr": "NSP",
+        "full": "Next Sentence Prediction",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "QA",
+        "full": "Question Answering",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "NLI",
+        "full": "Natural Language Inference",
+        "page": 4,
+        "bbox": [
+          307.3,
+          471.1,
+          525.5,
+          726.0
+        ],
+        "block_id": "p4-b7"
+      },
+      {
+        "abbr": "GLUE",
+        "full": "The General Language Understanding Evaluation",
+        "page": 5,
+        "bbox": [
+          307.3,
+          516.0,
+          525.5,
+          716.6
+        ],
+        "block_id": "p5-b58"
+      },
+      {
+        "abbr": "SWAG",
+        "full": "The Situations With Adversarial Generations",
+        "page": 7,
+        "bbox": [
+          307.3,
+          434.7,
+          525.5,
+          690.6
+        ],
+        "block_id": "p7-b72"
+      },
+      {
+        "abbr": "NER",
+        "full": "CoNLL-2003 Named Entity Recognition",
+        "page": 9,
+        "bbox": [
+          72.0,
+          285.5,
+          290.3,
+          581.7
+        ],
+        "block_id": "p9-b3"
+      },
+      {
+        "abbr": "EMNLP",
+        "full": "In Empirical Methods in Natural Language Processing",
+        "page": 11,
+        "bbox": [
+          72.0,
+          607.7,
+          290.3,
+          661.5
+        ],
+        "block_id": "p11-b13"
+      }
+    ],
+    "conflicts": [
+      {
+        "abbr": "EMNLP",
+        "first": "In Empirical Methods in Natural Language Processing",
+        "second": "Conference on Empirical Methods in Natural Language Processing",
+        "page": 12,
+        "block_id": "p12-b12"
+      }
+    ]
+  },
+  "verify": {
+    "edges": 2,
+    "verified": 2,
+    "edge_binding": 1.0,
+    "failures": []
+  },
+  "aliases_resolved": 7,
+  "conflicts": [
+    {
+      "abbr": "EMNLP",
+      "first": "In Empirical Methods in Natural Language Processing",
+      "second": "Conference on Empirical Methods in Natural Language Processing",
+      "page": 12,
+      "block_id": "p12-b12"
+    }
+  ],
+  "queries": [
+    {
+      "query": "BERT|outperform|-",
+      "hits": 1,
+      "evidence": [
+        {
+          "edge_id": "e002",
+          "triple": [
+            "BERT",
+            "outperform",
+            "the top ensemble system in terms of F1 score"
+          ],
+          "qualifier": "",
+          "page": 6,
+          "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score."
+        }
+      ]
+    },
+    {
+      "query": "-|improve|-",
+      "hits": 0,
+      "evidence": []
+    }
+  ],
+  "corpus": {
+    "cases": 4,
+    "triples_correct": 4,
+    "triple_accuracy": 1.0,
+    "graph_correct": 4,
+    "node_alias_accuracy": 1.0,
+    "per_case": [
+      {
+        "case": "00_basic",
+        "triples_ok": true,
+        "got": [
+          [
+            "GloVe",
+            "improve",
+            "accuracy"
+          ],
+          [
+            "GloVe",
+            "reduce",
+            "latency"
+          ]
+        ],
+        "want": [
+          [
+            "GloVe",
+            "improve",
+            "accuracy"
+          ],
+          [
+            "GloVe",
+            "reduce",
+            "latency"
+          ]
+        ],
+        "nodes": 3,
+        "nodes_expected": 3,
+        "must_merge": [],
+        "merged_ok": true
+      },
+      {
+        "case": "01_acronym_merge",
+        "triples_ok": true,
+        "got": [
+          [
+            "BERT",
+            "improve",
+            "F1"
+          ],
+          [
+            "BERT",
+            "reduce",
+            "latency"
+          ]
+        ],
+        "want": [
+          [
+            "BERT",
+            "improve",
+            "F1"
+          ],
+          [
+            "BERT",
+            "reduce",
+            "latency"
+          ]
+        ],
+        "nodes": 3,
+        "nodes_expected": 3,
+        "must_merge": [
+          "BERT"
+        ],
+        "merged_ok": true
+      },
+      {
+        "case": "02_no_false_merge",
+        "triples_ok": true,
+        "got": [
+          [
+            "BERT",
+            "improve",
+            "accuracy"
+          ],
+          [
+            "GPT",
+            "reduce",
+            "accuracy"
+          ]
+        ],
+        "want": [
+          [
+            "BERT",
+            "improve",
+            "accuracy"
+          ],
+          [
+            "GPT",
+            "reduce",
+            "accuracy"
+          ]
+        ],
+        "nodes": 3,
+        "nodes_expected": 3,
+        "must_merge": [
+          "GPT"
+        ],
+        "merged_ok": true
+      },
+      {
+        "case": "03_no_relation",
+        "triples_ok": true,
+        "got": [],
+        "want": [],
+        "nodes": 0,
+        "nodes_expected": 0,
+        "must_merge": [],
+        "merged_ok": true
+      }
+    ]
+  },
+  "evidence": {
+    "edges": 2,
+    "nodes": 3,
+    "alias_pairs": 7,
+    "conflicts": 1,
+    "edge_binding": 1.0,
+    "queries_answered": 1,
+    "queries_total": 2
+  },
+  "uncertainties": [
+    {
+      "kind": "pattern_extraction",
+      "detail": "one pattern family and a fixed verb vocabulary; relations phrased otherwise are missed"
+    },
+    {
+      "kind": "no_world_knowledge",
+      "detail": "nodes exist only if they appear in the text, so the graph can be smaller than a reader expects — deliberately, to avoid invented entities"
+    }
+  ],
+  "elapsed_s": 3.68
+}
