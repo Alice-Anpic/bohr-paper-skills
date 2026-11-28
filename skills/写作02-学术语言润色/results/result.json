@@ -1,0 +1,251 @@
+{
+  "schema": "polish-audit/result/v1",
+  "skill": {
+    "name": "polish-audit",
+    "version": "1.0.0"
+  },
+  "case_id": "draft",
+  "status": "success",
+  "status_reason": "no fact drift and no error-severity finding after polishing",
+  "audit": {
+    "sentences": 3,
+    "findings": [
+      {
+        "code": "PL02",
+        "severity": "error",
+        "line": 1,
+        "message": "multiple spaces inside a line",
+        "evidence": "e  i",
+        "action": "collapse to one space"
+      },
+      {
+        "code": "PL08",
+        "severity": "warning",
+        "line": 1,
+        "message": "'This' at sentence start with no noun",
+        "evidence": "This is important for practice.",
+        "action": "name the referent: 'This result', 'This discrepancy'"
+      }
+    ],
+    "summary": {
+      "errors": 1,
+      "warnings": 1,
+      "by_code": {
+        "PL02": 1,
+        "PL08": 1
+      }
+    }
+  },
+  "audit_after": {
+    "sentences": 3,
+    "findings": [],
+    "summary": {
+      "errors": 0,
+      "warnings": 0,
+      "by_code": {}
+    }
+  },
+  "diff": {
+    "sentence_pairs": 3,
+    "changes": [
+      {
+        "type": "wording",
+        "before": "In this paper we  introduce a method that improves accuracy by 3.2% on three benchmarks [12].",
+        "after": "We introduce a method that improves accuracy by 3.2% on three benchmarks [12].",
+        "rationale": "shorter: removes words that carry no information"
+      },
+      {
+        "type": "lengthen",
+        "before": "This is important for practice.",
+        "after": "That robustness matters when models are deployed on unseen domains.",
+        "rationale": "longer: restores the subject or the condition the draft elided"
+      }
+    ],
+    "fact_drift": [],
+    "drift_summary": {
+      "total": 0,
+      "by_kind": {}
+    }
+  },
+  "corpus": {
+    "rule_cases": 9,
+    "rule_expected": 8,
+    "rule_detected": 8,
+    "rule_recall": 1.0,
+    "rule_clean_false_positives": 0,
+    "drift_cases": 6,
+    "drift_detected": 6,
+    "drift_recall": 1.0,
+    "drift_clean_false_positives": 0,
+    "rule_per_case": [
+      {
+        "case": "00_clean",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL01_long_sentence",
+        "expected": [
+          "PL01"
+        ],
+        "detected": [
+          "PL01"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL02_spacing",
+        "expected": [
+          "PL02"
+        ],
+        "detected": [
+          "PL02"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL03_repeat",
+        "expected": [
+          "PL03"
+        ],
+        "detected": [
+          "PL03"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL04_terms",
+        "expected": [
+          "PL04"
+        ],
+        "detected": [
+          "PL04"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL05_abbr",
+        "expected": [
+          "PL05"
+        ],
+        "detected": [
+          "PL05"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL06_hedge",
+        "expected": [
+          "PL06"
+        ],
+        "detected": [
+          "PL06"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL07_bare_claim",
+        "expected": [
+          "PL07"
+        ],
+        "detected": [
+          "PL07"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      {
+        "case": "PL08_dangling",
+        "expected": [
+          "PL08"
+        ],
+        "detected": [
+          "PL08"
+        ],
+        "missed": [],
+        "extra": []
+      }
+    ],
+    "drift_per_case": [
+      {
+        "case": "FD01_number_changed",
+        "expected": "number_changed",
+        "detected": [
+          "number_changed"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD02_citation_dropped",
+        "expected": "citation_changed",
+        "detected": [
+          "citation_changed"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD03_claim_strengthened",
+        "expected": "claim_strengthened",
+        "detected": [
+          "claim_strengthened"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD05_negation_changed",
+        "expected": "negation_changed",
+        "detected": [
+          "negation_changed"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD06_unit_changed",
+        "expected": "unit_changed",
+        "detected": [
+          "unit_changed"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD07_crossref_changed",
+        "expected": "crossref_changed",
+        "detected": [
+          "crossref_changed"
+        ],
+        "ok": true
+      },
+      {
+        "case": "FD99_no_change",
+        "expected": null,
+        "detected": [],
+        "ok": true
+      }
+    ]
+  },
+  "evidence": {
+    "locator": "draft line number for audit findings; before/after sentence pairs for drift",
+    "findings": 2,
+    "changes": 2,
+    "fact_drift": 0
+  },
+  "uncertainties": [
+    {
+      "kind": "rule_coverage",
+      "detail": "8 rule codes only; defects outside them are not reported, and a clean audit does not mean the prose is good"
+    },
+    {
+      "kind": "meaning_preserved",
+      "detail": "drift detection covers numbers, citations, hedge strength, negation, units and cross-references; a reorganisation that preserves all of those can still shift meaning"
+    }
+  ],
+  "elapsed_s": 0.01
+}
