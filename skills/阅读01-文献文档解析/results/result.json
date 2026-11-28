@@ -1,0 +1,4670 @@
+{
+  "schema": "pdf-layout-reader/result/v1",
+  "skill": {
+    "name": "pdf-layout-reader",
+    "version": "1.1.0"
+  },
+  "case_id": "bert_acl",
+  "input": {
+    "path": "bert_acl.pdf",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "bytes": 775166,
+    "page_count": 16,
+    "pages_analysed": 3
+  },
+  "status": "success",
+  "status_reason": "structured result produced for all requested pages",
+  "document": {
+    "page_size": [
+      595.3,
+      841.9
+    ],
+    "layout": "two_column",
+    "body_font_size": 11,
+    "has_text_layer": true,
+    "chars_extracted": 13151,
+    "page_column_counts": {
+      "2": 3
+    }
+  },
+  "pages": [
+    {
+      "page": 2,
+      "size": [
+        595.3,
+        841.9
+      ],
+      "column_count": 2,
+      "gutters": [
+        {
+          "x0": 291.0,
+          "x1": 307.0
+        }
+      ],
+      "text_x_range": [
+        72.0,
+        525.5
+      ],
+      "dropped_edge_lines": 0,
+      "block_count": 11,
+      "table_count": 0,
+      "formula_count": 0,
+      "figure_regions": []
+    },
+    {
+      "page": 3,
+      "size": [
+        595.3,
+        841.9
+      ],
+      "column_count": 2,
+      "gutters": [
+        {
+          "x0": 291.0,
+          "x1": 303.0
+        }
+      ],
+      "text_x_range": [
+        72.0,
+        525.5
+      ],
+      "dropped_edge_lines": 0,
+      "block_count": 69,
+      "table_count": 2,
+      "formula_count": 0,
+      "figure_regions": [
+        [
+          72.0,
+          62.8,
+          525.6,
+          243.7
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "size": [
+        595.3,
+        841.9
+      ],
+      "column_count": 2,
+      "gutters": [
+        {
+          "x0": 291.0,
+          "x1": 307.0
+        }
+      ],
+      "text_x_range": [
+        72.0,
+        525.5
+      ],
+      "dropped_edge_lines": 0,
+      "block_count": 8,
+      "table_count": 0,
+      "formula_count": 0,
+      "figure_regions": []
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p2-b1",
+      "page": 2,
+      "type": "paragraph",
+      "order": 0,
+      "bbox": [
+        72.0,
+        65.5,
+        290.3,
+        184.8
+      ],
+      "text": "word based only on its context. Unlike left-to-\nright language model pre-training, the MLM ob-\njective enables the representation to fuse the left\nand the right context, which allows us to pre-\ntrain a deep bidirectional Transformer. In addi-\ntion to the masked language model, we also use\na “next sentence prediction” task that jointly pre-\ntrains text-pair representations. The contributions\nof our paper are as follows:",
+      "line_boxes": [
+        [
+          72.0,
+          65.5,
+          290.3,
+          76.4
+        ],
+        [
+          72.0,
+          79.0,
+          290.3,
+          90.0
+        ],
+        [
+          72.0,
+          92.6,
+          290.3,
+          103.5
+        ],
+        [
+          72.0,
+          106.1,
+          290.3,
+          117.1
+        ],
+        [
+          72.0,
+          119.7,
+          290.3,
+          130.6
+        ],
+        [
+          72.0,
+          133.2,
+          290.3,
+          144.1
+        ],
+        [
+          72.0,
+          146.8,
+          290.3,
+          157.7
+        ],
+        [
+          72.0,
+          160.3,
+          290.3,
+          171.2
+        ],
+        [
+          72.0,
+          173.9,
+          191.4,
+          184.8
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p2-b2",
+      "page": 2,
+      "type": "paragraph",
+      "order": 1,
+      "bbox": [
+        74.1,
+        194.4,
+        290.3,
+        313.7
+      ],
+      "text": "• We demonstrate the importance of bidirectional\npre-training for language representations. Un-\nlike Radford et al. (2018), which uses unidirec-\ntional language models for pre-training, BERT\nuses masked language models to enable pre-\ntrained deep bidirectional representations. This\nis also in contrast to Peters et al. (2018a), which\nuses a shallow concatenation of independently\ntrained left-to-right and right-to-left LMs.",
+      "line_boxes": [
+        [
+          74.1,
+          194.4,
+          290.3,
+          205.3
+        ],
+        [
+          82.9,
+          207.9,
+          290.3,
+          218.8
+        ],
+        [
+          82.9,
+          221.5,
+          290.3,
+          232.4
+        ],
+        [
+          82.9,
+          235.0,
+          290.3,
+          245.9
+        ],
+        [
+          82.9,
+          248.6,
+          290.3,
+          259.5
+        ],
+        [
+          82.9,
+          262.1,
+          290.3,
+          273.0
+        ],
+        [
+          82.9,
+          275.7,
+          290.3,
+          286.6
+        ],
+        [
+          82.9,
+          289.2,
+          290.3,
+          300.1
+        ],
+        [
+          82.9,
+          302.8,
+          265.0,
+          313.7
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b3",
+      "page": 2,
+      "type": "paragraph",
+      "order": 2,
+      "bbox": [
+        74.1,
+        324.5,
+        290.3,
+        416.7
+      ],
+      "text": "• We show that pre-trained representations reduce\nthe need for many heavily-engineered task-\nspecific architectures. BERT is the first fine-\ntuning based representation model that achieves\nstate-of-the-art performance on a large suite\nof sentence-level and token-level tasks, outper-\nforming many task-specific architectures.",
+      "line_boxes": [
+        [
+          74.1,
+          324.5,
+          290.3,
+          335.4
+        ],
+        [
+          82.9,
+          338.0,
+          290.3,
+          348.9
+        ],
+        [
+          82.9,
+          351.6,
+          290.3,
+          362.5
+        ],
+        [
+          82.9,
+          365.1,
+          290.3,
+          376.0
+        ],
+        [
+          82.9,
+          378.7,
+          290.3,
+          389.6
+        ],
+        [
+          82.9,
+          392.0,
+          290.3,
+          403.1
+        ],
+        [
+          82.9,
+          405.8,
+          263.3,
+          416.7
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b4",
+      "page": 2,
+      "type": "paragraph",
+      "order": 3,
+      "bbox": [
+        74.1,
+        427.5,
+        290.3,
+        479.0
+      ],
+      "text": "• BERT advances the state of the art for eleven\nNLP tasks. The code and pre-trained mod-\nels are available at https://github.com/\ngoogle-research/bert.",
+      "line_boxes": [
+        [
+          74.1,
+          427.5,
+          290.3,
+          438.4
+        ],
+        [
+          82.9,
+          441.0,
+          290.3,
+          451.9
+        ],
+        [
+          82.9,
+          454.0,
+          290.3,
+          465.5
+        ],
+        [
+          82.9,
+          467.6,
+          217.0,
+          479.0
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b5",
+      "page": 2,
+      "type": "heading",
+      "order": 4,
+      "bbox": [
+        72.0,
+        490.6,
+        161.1,
+        502.5
+      ],
+      "text": "2 Related Work",
+      "line_boxes": [
+        [
+          72.0,
+          490.6,
+          161.1,
+          502.5
+        ]
+      ],
+      "size": 12.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "2"
+    },
+    {
+      "id": "p2-b6",
+      "page": 2,
+      "type": "paragraph",
+      "order": 5,
+      "bbox": [
+        72.0,
+        512.0,
+        290.3,
+        550.0
+      ],
+      "text": "There is a long history of pre-training general lan-\nguage representations, and we briefly review the\nmost widely-used approaches in this section.",
+      "line_boxes": [
+        [
+          72.0,
+          512.0,
+          290.3,
+          522.9
+        ],
+        [
+          72.0,
+          525.5,
+          290.3,
+          536.5
+        ],
+        [
+          72.0,
+          539.1,
+          267.1,
+          550.0
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p2-b7",
+      "page": 2,
+      "type": "heading",
+      "order": 6,
+      "bbox": [
+        72.0,
+        561.0,
+        287.0,
+        571.9
+      ],
+      "text": "2.1 Unsupervised Feature-based Approaches",
+      "line_boxes": [
+        [
+          72.0,
+          561.0,
+          287.0,
+          571.9
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "2.1"
+    },
+    {
+      "id": "p2-b8",
+      "page": 2,
+      "type": "paragraph",
+      "order": 7,
+      "bbox": [
+        72.0,
+        578.6,
+        290.3,
+        765.6
+      ],
+      "text": "Learning widely applicable representations of\nwords has been an active area of research for\ndecades, including non-neural (Brown et al., 1992;\nAndo and Zhang, 2005; Blitzer et al., 2006) and\nneural (Mikolov et al., 2013; Pennington et al.,\n2014) methods. Pre-trained word embeddings\nare an integral part of modern NLP systems, of-\nfering significant improvements over embeddings\nlearned from scratch (Turian et al., 2010). To pre-\ntrain word embedding vectors, left-to-right lan-\nguage modeling objectives have been used (Mnih\nand Hinton, 2009), as well as objectives to dis-\ncriminate correct from incorrect words in left and\nright context (Mikolov et al., 2013).",
+      "line_boxes": [
+        [
+          72.0,
+          578.6,
+          290.3,
+          589.5
+        ],
+        [
+          72.0,
+          592.1,
+          290.3,
+          603.0
+        ],
+        [
+          72.0,
+          605.7,
+          290.3,
+          616.6
+        ],
+        [
+          72.0,
+          619.2,
+          290.3,
+          630.1
+        ],
+        [
+          72.0,
+          632.7,
+          290.3,
+          643.7
+        ],
+        [
+          72.0,
+          646.3,
+          290.3,
+          657.2
+        ],
+        [
+          72.0,
+          659.8,
+          290.3,
+          670.8
+        ],
+        [
+          72.0,
+          673.4,
+          290.3,
+          684.3
+        ],
+        [
+          72.0,
+          686.9,
+          290.3,
+          697.9
+        ],
+        [
+          72.0,
+          700.5,
+          290.3,
+          711.4
+        ],
+        [
+          72.0,
+          714.0,
+          290.3,
+          725.0
+        ],
+        [
+          72.0,
+          727.6,
+          290.3,
+          738.5
+        ],
+        [
+          72.0,
+          741.1,
+          290.3,
+          752.1
+        ],
+        [
+          72.0,
+          754.7,
+          228.5,
+          765.6
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b9",
+      "page": 2,
+      "type": "paragraph",
+      "order": 8,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        511.7
+      ],
+      "text": "These approaches have been generalized to\ncoarser granularities, such as sentence embed-\ndings (Kiros et al., 2015; Logeswaran and Lee,\n2018) or paragraph embeddings (Le and Mikolov,\n2014). To train sentence representations, prior\nwork has used objectives to rank candidate next\nsentences (Jernite et al., 2017; Logeswaran and\nLee, 2018), left-to-right generation of next sen-\ntence words given a representation of the previous\nsentence (Kiros et al., 2015), or denoising auto-\nencoder derived objectives (Hill et al., 2016).\nELMo and its predecessor (Peters et al., 2017,\n2018a) generalize traditional word embedding re-\nsearch along a different dimension. They extract\ncontext-sensitive features from a left-to-right and a\nright-to-left language model. The contextual rep-\nresentation of each token is the concatenation of\nthe left-to-right and right-to-left representations.\nWhen integrating contextual word embeddings\nwith existing task-specific architectures, ELMo\nadvances the state of the art for several major NLP\nbenchmarks (Peters et al., 2018a) including ques-\ntion answering (Rajpurkar et al., 2016), sentiment\nanalysis (Socher et al., 2013), and named entity\nrecognition (Tjong Kim Sang and De Meulder,\n2003). Melamud et al. (2016) proposed learning\ncontextual representations through a task to pre-\ndict a single word from both left and right context\nusing LSTMs. Similar to ELMo, their model is\nfeature-based and not deeply bidirectional. Fedus\net al. (2018) shows that the cloze task can be used\nto improve the robustness of text generation mod-\nels.",
+      "line_boxes": [
+        [
+          318.2,
+          65.5,
+          525.5,
+          76.4
+        ],
+        [
+          307.3,
+          79.0,
+          525.5,
+          90.0
+        ],
+        [
+          307.3,
+          92.6,
+          525.5,
+          103.5
+        ],
+        [
+          307.3,
+          106.1,
+          525.5,
+          117.1
+        ],
+        [
+          307.3,
+          119.7,
+          525.5,
+          130.6
+        ],
+        [
+          307.3,
+          133.2,
+          525.5,
+          144.1
+        ],
+        [
+          307.3,
+          146.8,
+          525.5,
+          157.7
+        ],
+        [
+          307.3,
+          160.3,
+          525.5,
+          171.2
+        ],
+        [
+          307.3,
+          173.9,
+          525.5,
+          184.8
+        ],
+        [
+          307.3,
+          187.4,
+          525.5,
+          198.3
+        ],
+        [
+          307.3,
+          201.0,
+          504.2,
+          211.9
+        ],
+        [
+          318.2,
+          216.2,
+          525.5,
+          227.1
+        ],
+        [
+          307.3,
+          229.8,
+          525.5,
+          240.7
+        ],
+        [
+          307.3,
+          243.3,
+          525.5,
+          254.2
+        ],
+        [
+          307.3,
+          256.7,
+          525.5,
+          267.8
+        ],
+        [
+          307.3,
+          270.4,
+          525.5,
+          281.3
+        ],
+        [
+          307.3,
+          284.0,
+          525.5,
+          294.9
+        ],
+        [
+          307.3,
+          297.5,
+          525.5,
+          308.4
+        ],
+        [
+          307.3,
+          311.1,
+          525.5,
+          322.0
+        ],
+        [
+          307.3,
+          324.6,
+          525.5,
+          335.5
+        ],
+        [
+          307.3,
+          338.2,
+          525.5,
+          349.1
+        ],
+        [
+          307.3,
+          351.7,
+          525.5,
+          362.6
+        ],
+        [
+          307.3,
+          365.3,
+          525.5,
+          376.2
+        ],
+        [
+          307.3,
+          378.8,
+          525.5,
+          389.7
+        ],
+        [
+          307.3,
+          392.4,
+          525.5,
+          403.3
+        ],
+        [
+          307.3,
+          405.9,
+          525.5,
+          416.8
+        ],
+        [
+          307.3,
+          419.5,
+          525.5,
+          430.4
+        ],
+        [
+          307.3,
+          433.0,
+          525.5,
+          443.9
+        ],
+        [
+          307.3,
+          446.6,
+          525.5,
+          457.5
+        ],
+        [
+          307.3,
+          460.1,
+          525.5,
+          471.0
+        ],
+        [
+          307.3,
+          473.7,
+          525.5,
+          484.6
+        ],
+        [
+          307.3,
+          487.2,
+          525.5,
+          498.1
+        ],
+        [
+          307.3,
+          500.8,
+          322.1,
+          511.7
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p2-b10",
+      "page": 2,
+      "type": "heading",
+      "order": 9,
+      "bbox": [
+        307.3,
+        528.9,
+        510.7,
+        539.8
+      ],
+      "text": "2.2 Unsupervised Fine-tuning Approaches",
+      "line_boxes": [
+        [
+          307.3,
+          528.9,
+          510.7,
+          539.8
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "2.2"
+    },
+    {
+      "id": "p2-b11",
+      "page": 2,
+      "type": "paragraph",
+      "order": 10,
+      "bbox": [
+        307.3,
+        549.8,
+        525.5,
+        765.6
+      ],
+      "text": "As with the feature-based approaches, the first\nworks in this direction only pre-trained word em-\nbedding parameters from unlabeled text (Col-\nlobert and Weston, 2008).\nMore recently, sentence or document encoders\nwhich produce contextual token representations\nhave been pre-trained from unlabeled text and\nfine-tuned for a supervised downstream task (Dai\nand Le, 2015; Howard and Ruder, 2018; Radford\net al., 2018). The advantage of these approaches\nis that few parameters need to be learned from\nscratch. At least partly due to this advantage,\nOpenAI GPT (Radford et al., 2018) achieved pre-\nviously state-of-the-art results on many sentence-\nlevel tasks from the GLUE benchmark (Wang\net al., 2018a). Left-to-right language model-",
+      "line_boxes": [
+        [
+          307.3,
+          549.8,
+          525.5,
+          560.7
+        ],
+        [
+          307.3,
+          563.3,
+          525.5,
+          574.2
+        ],
+        [
+          307.3,
+          576.9,
+          525.5,
+          587.8
+        ],
+        [
+          307.3,
+          590.4,
+          420.0,
+          601.3
+        ],
+        [
+          318.2,
+          605.7,
+          525.5,
+          616.6
+        ],
+        [
+          307.3,
+          619.2,
+          525.5,
+          630.1
+        ],
+        [
+          307.3,
+          632.8,
+          525.5,
+          643.7
+        ],
+        [
+          307.3,
+          646.3,
+          525.5,
+          657.2
+        ],
+        [
+          307.3,
+          659.8,
+          525.5,
+          670.8
+        ],
+        [
+          307.3,
+          673.4,
+          525.5,
+          684.3
+        ],
+        [
+          307.3,
+          686.9,
+          525.5,
+          697.9
+        ],
+        [
+          307.3,
+          700.5,
+          525.5,
+          711.4
+        ],
+        [
+          307.3,
+          714.0,
+          525.5,
+          725.0
+        ],
+        [
+          307.3,
+          727.6,
+          525.5,
+          738.5
+        ],
+        [
+          307.3,
+          741.1,
+          525.5,
+          752.1
+        ],
+        [
+          307.3,
+          754.7,
+          525.5,
+          765.6
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b1",
+      "page": 3,
+      "type": "figure_text",
+      "order": 0,
+      "bbox": [
+        89.4,
+        75.2,
+        102.7,
+        81.7
+      ],
+      "text": "NSP",
+      "line_boxes": [
+        [
+          89.4,
+          75.2,
+          102.7,
+          81.7
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b2",
+      "page": 3,
+      "type": "figure_text",
+      "order": 1,
+      "bbox": [
+        122.7,
+        75.2,
+        149.0,
+        81.7
+      ],
+      "text": "Mask LM",
+      "line_boxes": [
+        [
+          122.7,
+          75.2,
+          149.0,
+          81.7
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b3",
+      "page": 3,
+      "type": "figure_text",
+      "order": 2,
+      "bbox": [
+        197.7,
+        75.2,
+        224.0,
+        81.7
+      ],
+      "text": "Mask LM",
+      "line_boxes": [
+        [
+          197.7,
+          75.2,
+          224.0,
+          81.7
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b4",
+      "page": 3,
+      "type": "figure_text",
+      "order": 3,
+      "bbox": [
+        94.5,
+        99.1,
+        118.8,
+        106.7
+      ],
+      "text": "C\nT_{1}",
+      "line_boxes": [
+        [
+          94.5,
+          99.1,
+          98.5,
+          104.7
+        ],
+        [
+          113.4,
+          99.4,
+          118.8,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b5",
+      "page": 3,
+      "type": "figure_text",
+      "order": 4,
+      "bbox": [
+        151.9,
+        99.4,
+        158.0,
+        106.7
+      ],
+      "text": "T_{N}",
+      "line_boxes": [
+        [
+          151.9,
+          99.4,
+          158.0,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b6",
+      "page": 3,
+      "type": "figure_text",
+      "order": 5,
+      "bbox": [
+        193.3,
+        99.4,
+        200.0,
+        106.7
+      ],
+      "text": "T_{1}’",
+      "line_boxes": [
+        [
+          193.3,
+          99.4,
+          200.0,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b7",
+      "page": 3,
+      "type": "figure_text",
+      "order": 6,
+      "bbox": [
+        228.9,
+        99.4,
+        236.6,
+        106.7
+      ],
+      "text": "T_{M}’",
+      "line_boxes": [
+        [
+          228.9,
+          99.4,
+          236.6,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b8",
+      "page": 3,
+      "type": "figure_text",
+      "order": 7,
+      "bbox": [
+        128.1,
+        99.5,
+        133.5,
+        106.0
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          128.1,
+          99.5,
+          133.5,
+          106.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b9",
+      "page": 3,
+      "type": "figure_text",
+      "order": 8,
+      "bbox": [
+        169.5,
+        99.5,
+        182.3,
+        106.7
+      ],
+      "text": "T_{[SEP]}",
+      "line_boxes": [
+        [
+          169.5,
+          99.5,
+          182.3,
+          106.7
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b10",
+      "page": 3,
+      "type": "figure_text",
+      "order": 9,
+      "bbox": [
+        208.6,
+        99.5,
+        214.0,
+        106.0
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          208.6,
+          99.5,
+          214.0,
+          106.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b11",
+      "page": 3,
+      "type": "table_text",
+      "order": 10,
+      "bbox": [
+        151.5,
+        123.7,
+        180.9,
+        134.8
+      ],
+      "text": "BERT",
+      "line_boxes": [
+        [
+          151.5,
+          123.7,
+          180.9,
+          134.8
+        ]
+      ],
+      "size": 11.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b12",
+      "page": 3,
+      "type": "table_text",
+      "order": 11,
+      "bbox": [
+        113.2,
+        148.0,
+        119.0,
+        155.2
+      ],
+      "text": "E_{1}",
+      "line_boxes": [
+        [
+          113.2,
+          148.0,
+          119.0,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b13",
+      "page": 3,
+      "type": "table_text",
+      "order": 12,
+      "bbox": [
+        128.1,
+        148.0,
+        133.5,
+        154.5
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          128.1,
+          148.0,
+          133.5,
+          154.5
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b14",
+      "page": 3,
+      "type": "table_text",
+      "order": 13,
+      "bbox": [
+        151.8,
+        148.0,
+        158.2,
+        155.2
+      ],
+      "text": "E_{N}",
+      "line_boxes": [
+        [
+          151.8,
+          148.0,
+          158.2,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b15",
+      "page": 3,
+      "type": "table_text",
+      "order": 14,
+      "bbox": [
+        169.9,
+        148.0,
+        184.6,
+        155.3
+      ],
+      "text": "E_{[SEP]}",
+      "line_boxes": [
+        [
+          169.9,
+          148.0,
+          184.6,
+          155.3
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b16",
+      "page": 3,
+      "type": "table_text",
+      "order": 15,
+      "bbox": [
+        195.9,
+        148.0,
+        216.8,
+        155.2
+      ],
+      "text": "E_{1}’ ...",
+      "line_boxes": [
+        [
+          195.9,
+          148.0,
+          216.8,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b17",
+      "page": 3,
+      "type": "table_text",
+      "order": 16,
+      "bbox": [
+        228.7,
+        148.0,
+        236.7,
+        155.2
+      ],
+      "text": "E_{M}’",
+      "line_boxes": [
+        [
+          228.7,
+          148.0,
+          236.7,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b18",
+      "page": 3,
+      "type": "table_text",
+      "order": 17,
+      "bbox": [
+        91.5,
+        148.3,
+        102.3,
+        154.4
+      ],
+      "text": "E_{[CLS]}",
+      "line_boxes": [
+        [
+          91.5,
+          148.3,
+          102.3,
+          154.4
+        ]
+      ],
+      "size": 3.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t2"
+    },
+    {
+      "id": "p3-b19",
+      "page": 3,
+      "type": "figure_text",
+      "order": 18,
+      "bbox": [
+        128.1,
+        172.3,
+        133.5,
+        178.8
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          128.1,
+          172.3,
+          133.5,
+          178.8
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b20",
+      "page": 3,
+      "type": "figure_text",
+      "order": 19,
+      "bbox": [
+        211.4,
+        172.3,
+        216.8,
+        178.8
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          211.4,
+          172.3,
+          216.8,
+          178.8
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b21",
+      "page": 3,
+      "type": "figure_text",
+      "order": 20,
+      "bbox": [
+        111.7,
+        173.4,
+        120.5,
+        177.1
+      ],
+      "text": "Tok 1",
+      "line_boxes": [
+        [
+          111.7,
+          173.4,
+          120.5,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b22",
+      "page": 3,
+      "type": "figure_text",
+      "order": 21,
+      "bbox": [
+        149.8,
+        173.4,
+        159.3,
+        177.1
+      ],
+      "text": "Tok N",
+      "line_boxes": [
+        [
+          149.8,
+          173.4,
+          159.3,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b23",
+      "page": 3,
+      "type": "figure_text",
+      "order": 22,
+      "bbox": [
+        195.0,
+        173.4,
+        203.8,
+        177.1
+      ],
+      "text": "Tok 1",
+      "line_boxes": [
+        [
+          195.0,
+          173.4,
+          203.8,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b24",
+      "page": 3,
+      "type": "figure_text",
+      "order": 23,
+      "bbox": [
+        228.3,
+        173.4,
+        237.1,
+        177.1
+      ],
+      "text": "TokM",
+      "line_boxes": [
+        [
+          228.3,
+          173.4,
+          237.1,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b25",
+      "page": 3,
+      "type": "figure_text",
+      "order": 24,
+      "bbox": [
+        172.0,
+        173.5,
+        182.5,
+        177.2
+      ],
+      "text": "[SEP]",
+      "line_boxes": [
+        [
+          172.0,
+          173.5,
+          182.5,
+          177.2
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b26",
+      "page": 3,
+      "type": "figure_text",
+      "order": 25,
+      "bbox": [
+        92.5,
+        173.7,
+        100.6,
+        176.9
+      ],
+      "text": "[CLS]",
+      "line_boxes": [
+        [
+          92.5,
+          173.7,
+          100.6,
+          176.9
+        ]
+      ],
+      "size": 3.2,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b27",
+      "page": 3,
+      "type": "figure_text",
+      "order": 26,
+      "bbox": [
+        103.4,
+        196.2,
+        161.0,
+        202.7
+      ],
+      "text": "Masked Sentence A",
+      "line_boxes": [
+        [
+          103.4,
+          196.2,
+          161.0,
+          202.7
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b28",
+      "page": 3,
+      "type": "figure_text",
+      "order": 27,
+      "bbox": [
+        183.7,
+        196.5,
+        241.7,
+        203.0
+      ],
+      "text": "Masked Sentence B",
+      "line_boxes": [
+        [
+          183.7,
+          196.5,
+          241.7,
+          203.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b29",
+      "page": 3,
+      "type": "figure_text",
+      "order": 28,
+      "bbox": [
+        121.3,
+        213.2,
+        218.9,
+        219.6
+      ],
+      "text": "Unlabeled Sentence A and B Pair",
+      "line_boxes": [
+        [
+          121.3,
+          213.2,
+          218.9,
+          219.6
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b30",
+      "page": 3,
+      "type": "figure_text",
+      "order": 29,
+      "bbox": [
+        139.2,
+        230.2,
+        196.6,
+        241.3
+      ],
+      "text": "Pre-training",
+      "line_boxes": [
+        [
+          139.2,
+          230.2,
+          196.6,
+          241.3
+        ]
+      ],
+      "size": 11.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b31",
+      "page": 3,
+      "type": "figure_text",
+      "order": 30,
+      "bbox": [
+        347.7,
+        73.1,
+        371.9,
+        80.0
+      ],
+      "text": "SQuAD",
+      "line_boxes": [
+        [
+          347.7,
+          73.1,
+          371.9,
+          80.0
+        ]
+      ],
+      "size": 6.9,
+      "bold": true,
+      "font": "Arial-BoldMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b32",
+      "page": 3,
+      "type": "figure_text",
+      "order": 31,
+      "bbox": [
+        303.2,
+        73.2,
+        340.1,
+        80.2
+      ],
+      "text": "MNLI NER",
+      "line_boxes": [
+        [
+          303.2,
+          73.2,
+          340.1,
+          80.2
+        ]
+      ],
+      "size": 6.9,
+      "bold": true,
+      "font": "Arial-BoldMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b33",
+      "page": 3,
+      "type": "figure_text",
+      "order": 32,
+      "bbox": [
+        458.3,
+        77.7,
+        502.2,
+        84.1
+      ],
+      "text": "Start/End Span",
+      "line_boxes": [
+        [
+          458.3,
+          77.7,
+          502.2,
+          84.1
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b34",
+      "page": 3,
+      "type": "table_text",
+      "order": 33,
+      "bbox": [
+        354.1,
+        99.1,
+        379.2,
+        106.7
+      ],
+      "text": "C\nT_{1}",
+      "line_boxes": [
+        [
+          354.1,
+          99.1,
+          358.1,
+          104.7
+        ],
+        [
+          373.7,
+          99.4,
+          379.2,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b35",
+      "page": 3,
+      "type": "table_text",
+      "order": 34,
+      "bbox": [
+        413.8,
+        99.4,
+        419.9,
+        106.7
+      ],
+      "text": "T_{N}",
+      "line_boxes": [
+        [
+          413.8,
+          99.4,
+          419.9,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b36",
+      "page": 3,
+      "type": "table_text",
+      "order": 35,
+      "bbox": [
+        456.8,
+        99.4,
+        463.5,
+        106.7
+      ],
+      "text": "T_{1}’",
+      "line_boxes": [
+        [
+          456.8,
+          99.4,
+          463.5,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b37",
+      "page": 3,
+      "type": "table_text",
+      "order": 36,
+      "bbox": [
+        493.9,
+        99.4,
+        501.6,
+        106.7
+      ],
+      "text": "T_{M}’",
+      "line_boxes": [
+        [
+          493.9,
+          99.4,
+          501.6,
+          106.7
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b38",
+      "page": 3,
+      "type": "table_text",
+      "order": 37,
+      "bbox": [
+        388.8,
+        99.5,
+        394.2,
+        106.0
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          388.8,
+          99.5,
+          394.2,
+          106.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b39",
+      "page": 3,
+      "type": "table_text",
+      "order": 38,
+      "bbox": [
+        432.2,
+        99.5,
+        445.0,
+        106.7
+      ],
+      "text": "T_{[SEP]}",
+      "line_boxes": [
+        [
+          432.2,
+          99.5,
+          445.0,
+          106.7
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b40",
+      "page": 3,
+      "type": "table_text",
+      "order": 39,
+      "bbox": [
+        472.6,
+        99.5,
+        478.0,
+        106.0
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          472.6,
+          99.5,
+          478.0,
+          106.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b41",
+      "page": 3,
+      "type": "table_text",
+      "order": 40,
+      "bbox": [
+        371.2,
+        123.7,
+        443.3,
+        134.8
+      ],
+      "text": "BERT BERT",
+      "line_boxes": [
+        [
+          371.2,
+          123.7,
+          443.3,
+          134.8
+        ]
+      ],
+      "size": 11.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b42",
+      "page": 3,
+      "type": "table_text",
+      "order": 41,
+      "bbox": [
+        373.6,
+        148.0,
+        379.3,
+        155.2
+      ],
+      "text": "E_{1}",
+      "line_boxes": [
+        [
+          373.6,
+          148.0,
+          379.3,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b43",
+      "page": 3,
+      "type": "table_text",
+      "order": 42,
+      "bbox": [
+        388.8,
+        148.0,
+        394.2,
+        154.5
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          388.8,
+          148.0,
+          394.2,
+          154.5
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b44",
+      "page": 3,
+      "type": "table_text",
+      "order": 43,
+      "bbox": [
+        413.7,
+        148.0,
+        420.1,
+        155.2
+      ],
+      "text": "E_{N}",
+      "line_boxes": [
+        [
+          413.7,
+          148.0,
+          420.1,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b45",
+      "page": 3,
+      "type": "table_text",
+      "order": 44,
+      "bbox": [
+        432.7,
+        148.0,
+        447.4,
+        155.3
+      ],
+      "text": "E_{[SEP]}",
+      "line_boxes": [
+        [
+          432.7,
+          148.0,
+          447.4,
+          155.3
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b46",
+      "page": 3,
+      "type": "table_text",
+      "order": 45,
+      "bbox": [
+        459.6,
+        148.0,
+        480.8,
+        155.2
+      ],
+      "text": "E_{1}’ ...",
+      "line_boxes": [
+        [
+          459.6,
+          148.0,
+          480.8,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b47",
+      "page": 3,
+      "type": "table_text",
+      "order": 46,
+      "bbox": [
+        493.7,
+        148.0,
+        501.7,
+        155.2
+      ],
+      "text": "E_{M}’",
+      "line_boxes": [
+        [
+          493.7,
+          148.0,
+          501.7,
+          155.2
+        ]
+      ],
+      "size": 5.6,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b48",
+      "page": 3,
+      "type": "table_text",
+      "order": 47,
+      "bbox": [
+        351.1,
+        148.3,
+        361.9,
+        154.4
+      ],
+      "text": "E_{[CLS]}",
+      "line_boxes": [
+        [
+          351.1,
+          148.3,
+          361.9,
+          154.4
+        ]
+      ],
+      "size": 3.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b49",
+      "page": 3,
+      "type": "table_text",
+      "order": 48,
+      "bbox": [
+        388.8,
+        172.3,
+        394.2,
+        178.8
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          388.8,
+          172.3,
+          394.2,
+          178.8
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b50",
+      "page": 3,
+      "type": "table_text",
+      "order": 49,
+      "bbox": [
+        475.5,
+        172.3,
+        480.8,
+        178.8
+      ],
+      "text": "...",
+      "line_boxes": [
+        [
+          475.5,
+          172.3,
+          480.8,
+          178.8
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b51",
+      "page": 3,
+      "type": "table_text",
+      "order": 50,
+      "bbox": [
+        372.0,
+        173.4,
+        380.9,
+        177.1
+      ],
+      "text": "Tok 1",
+      "line_boxes": [
+        [
+          372.0,
+          173.4,
+          380.9,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b52",
+      "page": 3,
+      "type": "table_text",
+      "order": 51,
+      "bbox": [
+        412.2,
+        173.4,
+        421.6,
+        177.1
+      ],
+      "text": "Tok N",
+      "line_boxes": [
+        [
+          412.2,
+          173.4,
+          421.6,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b53",
+      "page": 3,
+      "type": "table_text",
+      "order": 52,
+      "bbox": [
+        458.7,
+        173.4,
+        467.5,
+        177.1
+      ],
+      "text": "Tok 1",
+      "line_boxes": [
+        [
+          458.7,
+          173.4,
+          467.5,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b54",
+      "page": 3,
+      "type": "table_text",
+      "order": 53,
+      "bbox": [
+        493.3,
+        173.4,
+        502.2,
+        177.1
+      ],
+      "text": "TokM",
+      "line_boxes": [
+        [
+          493.3,
+          173.4,
+          502.2,
+          177.1
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b55",
+      "page": 3,
+      "type": "table_text",
+      "order": 54,
+      "bbox": [
+        434.8,
+        173.5,
+        445.3,
+        177.2
+      ],
+      "text": "[SEP]",
+      "line_boxes": [
+        [
+          434.8,
+          173.5,
+          445.3,
+          177.2
+        ]
+      ],
+      "size": 3.7,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b56",
+      "page": 3,
+      "type": "table_text",
+      "order": 55,
+      "bbox": [
+        352.1,
+        173.7,
+        360.2,
+        176.9
+      ],
+      "text": "[CLS]",
+      "line_boxes": [
+        [
+          352.1,
+          173.7,
+          360.2,
+          176.9
+        ]
+      ],
+      "size": 3.2,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b57",
+      "page": 3,
+      "type": "table_text",
+      "order": 56,
+      "bbox": [
+        380.8,
+        196.2,
+        406.7,
+        202.7
+      ],
+      "text": "Question",
+      "line_boxes": [
+        [
+          380.8,
+          196.2,
+          406.7,
+          202.7
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b58",
+      "page": 3,
+      "type": "table_text",
+      "order": 57,
+      "bbox": [
+        462.4,
+        196.5,
+        492.6,
+        203.0
+      ],
+      "text": "Paragraph",
+      "line_boxes": [
+        [
+          462.4,
+          196.5,
+          492.6,
+          203.0
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "ref": "p3-t1"
+    },
+    {
+      "id": "p3-b59",
+      "page": 3,
+      "type": "figure_text",
+      "order": 58,
+      "bbox": [
+        406.0,
+        210.7,
+        468.2,
+        217.2
+      ],
+      "text": "Question Answer Pair",
+      "line_boxes": [
+        [
+          406.0,
+          210.7,
+          468.2,
+          217.2
+        ]
+      ],
+      "size": 6.5,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b60",
+      "page": 3,
+      "type": "figure_text",
+      "order": 59,
+      "bbox": [
+        389.2,
+        230.2,
+        448.0,
+        241.3
+      ],
+      "text": "Fine-Tuning",
+      "line_boxes": [
+        [
+          389.2,
+          230.2,
+          448.0,
+          241.3
+        ]
+      ],
+      "size": 11.1,
+      "bold": false,
+      "font": "ArialMT",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b61",
+      "page": 3,
+      "type": "caption",
+      "order": 60,
+      "bbox": [
+        72.0,
+        259.1,
+        525.5,
+        316.8
+      ],
+      "text": "Figure 1: Overall pre-training and fine-tuning procedures for BERT. Apart from output layers, the same architec-\ntures are used in both pre-training and fine-tuning. The same pre-trained model parameters are used to initialize\nmodels for different down-stream tasks. During fine-tuning, all parameters are fine-tuned. [CLS] is a special\nsymbol added in front of every input example, and [SEP] is a special separator token (e.g. separating ques-\ntions/answers).",
+      "line_boxes": [
+        [
+          72.0,
+          259.1,
+          525.5,
+          269.0
+        ],
+        [
+          72.0,
+          271.0,
+          525.5,
+          281.0
+        ],
+        [
+          72.0,
+          282.5,
+          525.5,
+          292.9
+        ],
+        [
+          72.0,
+          294.4,
+          525.5,
+          304.9
+        ],
+        [
+          72.0,
+          306.9,
+          132.0,
+          316.8
+        ]
+      ],
+      "size": 10.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b62",
+      "page": 3,
+      "type": "paragraph",
+      "order": 61,
+      "bbox": [
+        72.0,
+        340.6,
+        290.3,
+        378.6
+      ],
+      "text": "ing and auto-encoder objectives have been used\nfor pre-training such models (Howard and Ruder,\n2018; Radford et al., 2018; Dai and Le, 2015).",
+      "line_boxes": [
+        [
+          72.0,
+          340.6,
+          290.3,
+          351.5
+        ],
+        [
+          72.0,
+          354.2,
+          290.3,
+          365.1
+        ],
+        [
+          72.0,
+          367.7,
+          274.4,
+          378.6
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p3-b63",
+      "page": 3,
+      "type": "heading",
+      "order": 62,
+      "bbox": [
+        72.0,
+        391.2,
+        287.4,
+        402.1
+      ],
+      "text": "2.3 Transfer Learning from Supervised Data",
+      "line_boxes": [
+        [
+          72.0,
+          391.2,
+          287.4,
+          402.1
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "2.3"
+    },
+    {
+      "id": "p3-b64",
+      "page": 3,
+      "type": "paragraph",
+      "order": 63,
+      "bbox": [
+        72.0,
+        409.5,
+        290.3,
+        528.8
+      ],
+      "text": "There has also been work showing effective trans-\nfer from supervised tasks with large datasets, such\nas natural language inference (Conneau et al.,\n2017) and machine translation (McCann et al.,\n2017). Computer vision research has also demon-\nstrated the importance of transfer learning from\nlarge pre-trained models, where an effective recipe\nis to fine-tune models pre-trained with Ima-\ngeNet (Deng et al., 2009; Yosinski et al., 2014).",
+      "line_boxes": [
+        [
+          72.0,
+          409.5,
+          290.3,
+          420.4
+        ],
+        [
+          72.0,
+          423.0,
+          290.3,
+          434.0
+        ],
+        [
+          72.0,
+          436.6,
+          290.3,
+          447.5
+        ],
+        [
+          72.0,
+          450.1,
+          290.3,
+          461.1
+        ],
+        [
+          72.0,
+          463.7,
+          290.3,
+          474.6
+        ],
+        [
+          72.0,
+          477.2,
+          290.3,
+          488.2
+        ],
+        [
+          72.0,
+          490.8,
+          290.3,
+          501.7
+        ],
+        [
+          72.0,
+          504.3,
+          290.3,
+          515.3
+        ],
+        [
+          72.0,
+          517.9,
+          280.2,
+          528.8
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b65",
+      "page": 3,
+      "type": "heading",
+      "order": 64,
+      "bbox": [
+        72.0,
+        542.0,
+        122.0,
+        553.9
+      ],
+      "text": "3 BERT",
+      "line_boxes": [
+        [
+          72.0,
+          542.0,
+          122.0,
+          553.9
+        ]
+      ],
+      "size": 12.0,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "3"
+    },
+    {
+      "id": "p3-b66",
+      "page": 3,
+      "type": "paragraph",
+      "order": 65,
+      "bbox": [
+        72.0,
+        564.7,
+        290.3,
+        765.6
+      ],
+      "text": "We introduce BERT and its detailed implementa-\ntion in this section. There are two steps in our\nframework: pre-training and fine-tuning. Dur-\ning pre-training, the model is trained on unlabeled\ndata over different pre-training tasks. For fine-\ntuning, the BERT model is first initialized with\nthe pre-trained parameters, and all of the param-\neters are fine-tuned using labeled data from the\ndownstream tasks. Each downstream task has sep-\narate fine-tuned models, even though they are ini-\ntialized with the same pre-trained parameters. The\nquestion-answering example in Figure 1 will serve\nas a running example for this section.\nA distinctive feature of BERT is its unified ar-\nchitecture across different tasks. There is mini-",
+      "line_boxes": [
+        [
+          72.0,
+          564.7,
+          290.3,
+          575.6
+        ],
+        [
+          72.0,
+          578.2,
+          290.3,
+          589.1
+        ],
+        [
+          72.0,
+          591.6,
+          290.3,
+          602.7
+        ],
+        [
+          72.0,
+          605.3,
+          290.3,
+          616.2
+        ],
+        [
+          72.0,
+          618.9,
+          290.3,
+          629.8
+        ],
+        [
+          72.0,
+          632.4,
+          290.3,
+          643.3
+        ],
+        [
+          72.0,
+          645.9,
+          290.3,
+          656.9
+        ],
+        [
+          72.0,
+          659.5,
+          290.3,
+          670.4
+        ],
+        [
+          72.0,
+          673.0,
+          290.3,
+          684.0
+        ],
+        [
+          72.0,
+          686.6,
+          290.3,
+          697.5
+        ],
+        [
+          72.0,
+          700.1,
+          290.3,
+          711.1
+        ],
+        [
+          72.0,
+          713.7,
+          290.3,
+          724.6
+        ],
+        [
+          72.0,
+          727.2,
+          235.1,
+          738.2
+        ],
+        [
+          82.9,
+          741.1,
+          290.3,
+          752.1
+        ],
+        [
+          72.0,
+          754.7,
+          290.3,
+          765.6
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b67",
+      "page": 3,
+      "type": "paragraph",
+      "order": 66,
+      "bbox": [
+        307.3,
+        340.6,
+        525.5,
+        365.1
+      ],
+      "text": "mal difference between the pre-trained architec-\nture and the final downstream architecture.",
+      "line_boxes": [
+        [
+          307.3,
+          340.6,
+          525.5,
+          351.5
+        ],
+        [
+          307.3,
+          354.2,
+          493.6,
+          365.1
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b68",
+      "page": 3,
+      "type": "paragraph",
+      "order": 67,
+      "bbox": [
+        307.3,
+        377.3,
+        525.5,
+        701.2
+      ],
+      "text": "Model Architecture BERT’s model architec-\nture is a multi-layer bidirectional Transformer en-\ncoder based on the original implementation de-\nscribed in Vaswani et al. (2017) and released in\nthe tensor2tensor library.^{1} Because the use\nof Transformers has become common and our im-\nplementation is almost identical to the original,\nwe will omit an exhaustive background descrip-\ntion of the model architecture and refer readers to\nVaswani et al. (2017) as well as excellent guides\nsuch as “The Annotated Transformer.”^{2}\nIn this work, we denote the number of layers\n(i.e., Transformer blocks) as L, the hidden size as\nH, and the number of self-attention heads as A.^{3}\nWe primarily report results on two model sizes:\nBERT_{BASE} (L=12, H=768, A=12, Total Param-\neters=110M) and BERT_{LARGE} (L=24, H=1024,\nA=16, Total Parameters=340M).\nBERT_{BASE} was chosen to have the same model\nsize as OpenAI GPT for comparison purposes.\nCritically, however, the BERT Transformer uses\nbidirectional self-attention, while the GPT Trans-\nformer uses constrained self-attention where every\ntoken can only attend to context to its left.^{4}",
+      "line_boxes": [
+        [
+          307.3,
+          377.3,
+          525.5,
+          388.3
+        ],
+        [
+          307.3,
+          390.9,
+          525.5,
+          401.8
+        ],
+        [
+          307.3,
+          404.4,
+          525.5,
+          415.4
+        ],
+        [
+          307.3,
+          418.0,
+          525.5,
+          428.9
+        ],
+        [
+          307.3,
+          427.6,
+          525.5,
+          442.5
+        ],
+        [
+          307.3,
+          445.1,
+          525.5,
+          456.0
+        ],
+        [
+          307.3,
+          458.6,
+          525.5,
+          469.6
+        ],
+        [
+          307.3,
+          472.2,
+          525.5,
+          483.1
+        ],
+        [
+          307.3,
+          485.7,
+          525.5,
+          496.7
+        ],
+        [
+          307.3,
+          499.3,
+          525.5,
+          510.2
+        ],
+        [
+          307.3,
+          511.1,
+          478.9,
+          523.8
+        ],
+        [
+          318.2,
+          527.0,
+          525.5,
+          538.0
+        ],
+        [
+          307.3,
+          540.3,
+          525.5,
+          551.5
+        ],
+        [
+          307.3,
+          552.4,
+          525.0,
+          565.1
+        ],
+        [
+          307.3,
+          567.7,
+          525.5,
+          578.6
+        ],
+        [
+          307.3,
+          581.1,
+          525.5,
+          593.9
+        ],
+        [
+          307.3,
+          594.7,
+          525.5,
+          607.4
+        ],
+        [
+          307.3,
+          608.3,
+          449.4,
+          619.2
+        ],
+        [
+          318.2,
+          622.5,
+          525.5,
+          635.1
+        ],
+        [
+          307.3,
+          636.1,
+          525.5,
+          647.0
+        ],
+        [
+          307.3,
+          649.6,
+          525.5,
+          660.5
+        ],
+        [
+          307.3,
+          663.2,
+          525.5,
+          674.1
+        ],
+        [
+          307.3,
+          676.7,
+          525.5,
+          687.6
+        ],
+        [
+          307.3,
+          688.6,
+          494.9,
+          701.2
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.02,
+      "hyphen_break": true
+    },
+    {
+      "id": "p3-b69",
+      "page": 3,
+      "type": "paragraph",
+      "order": 68,
+      "bbox": [
+        307.3,
+        712.0,
+        525.5,
+        765.1
+      ],
+      "text": "^{1}https://github.com/tensorflow/tensor2tensor\n^{2}http://nlp.seas.harvard.edu/2018/04/03/attention.html\n^{3}In all cases we set the feed-forward/filter size to be 4H,\ni.e., 3072 for the H = 768 and 4096 for the H = 1024.\n^{4}We note that in the literature the bidirectional Trans-",
+      "line_boxes": [
+        [
+          319.9,
+          712.0,
+          479.5,
+          722.5
+        ],
+        [
+          319.9,
+          722.9,
+          514.0,
+          733.4
+        ],
+        [
+          319.9,
+          733.8,
+          525.5,
+          744.3
+        ],
+        [
+          307.3,
+          745.1,
+          508.0,
+          754.3
+        ],
+        [
+          319.9,
+          754.6,
+          525.5,
+          765.1
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.21,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b1",
+      "page": 4,
+      "type": "paragraph",
+      "order": 0,
+      "bbox": [
+        72.0,
+        65.4,
+        290.3,
+        470.4
+      ],
+      "text": "Input/Output Representations To make BERT\nhandle a variety of down-stream tasks, our input\nrepresentation is able to unambiguously represent\nboth a single sentence and a pair of sentences\n(e.g., ⟨ Question, Answer ⟩) in one token sequence.\nThroughout this work, a “sentence” can be an arbi-\ntrary span of contiguous text, rather than an actual\nlinguistic sentence. A “sequence” refers to the in-\nput token sequence to BERT, which may be a sin-\ngle sentence or two sentences packed together.\nWe use WordPiece embeddings (Wu et al.,\n2016) with a 30,000 token vocabulary. The first\ntoken of every sequence is always a special clas-\nsification token ([CLS]). The final hidden state\ncorresponding to this token is used as the ag-\ngregate sequence representation for classification\ntasks. Sentence pairs are packed together into a\nsingle sequence. We differentiate the sentences in\ntwo ways. First, we separate them with a special\ntoken ([SEP]). Second, we add a learned embed-\nding to every token indicating whether it belongs\nto sentence A or sentence B. As shown in Figure 1,\nwe denote input embedding as E, the final hidden\nvector of the special [CLS] token as C ∈ R^{H},\nand the final hidden vector for the i^{th} input token\nas T_{i} ∈R^{H}.\nFor a given token, its input representation is\nconstructed by summing the corresponding token,\nsegment, and position embeddings. A visualiza-\ntion of this construction can be seen in Figure 2.",
+      "line_boxes": [
+        [
+          72.0,
+          65.4,
+          290.3,
+          76.4
+        ],
+        [
+          72.0,
+          79.0,
+          290.3,
+          90.0
+        ],
+        [
+          72.0,
+          92.6,
+          290.3,
+          103.5
+        ],
+        [
+          72.0,
+          106.1,
+          290.3,
+          117.1
+        ],
+        [
+          72.0,
+          119.3,
+          290.3,
+          130.6
+        ],
+        [
+          72.0,
+          133.2,
+          290.3,
+          144.1
+        ],
+        [
+          72.0,
+          146.8,
+          290.3,
+          157.7
+        ],
+        [
+          72.0,
+          160.3,
+          290.3,
+          171.2
+        ],
+        [
+          72.0,
+          173.9,
+          290.3,
+          184.8
+        ],
+        [
+          72.0,
+          187.4,
+          275.1,
+          198.3
+        ],
+        [
+          82.9,
+          201.5,
+          290.3,
+          212.4
+        ],
+        [
+          72.0,
+          215.1,
+          290.3,
+          226.0
+        ],
+        [
+          72.0,
+          228.6,
+          290.3,
+          239.5
+        ],
+        [
+          72.0,
+          241.6,
+          290.3,
+          253.1
+        ],
+        [
+          72.0,
+          255.7,
+          290.3,
+          266.6
+        ],
+        [
+          72.0,
+          269.3,
+          290.3,
+          280.2
+        ],
+        [
+          72.0,
+          282.8,
+          290.3,
+          293.7
+        ],
+        [
+          72.0,
+          296.4,
+          290.3,
+          307.3
+        ],
+        [
+          72.0,
+          309.9,
+          290.3,
+          320.8
+        ],
+        [
+          72.0,
+          322.9,
+          290.3,
+          334.4
+        ],
+        [
+          72.0,
+          337.0,
+          290.3,
+          347.9
+        ],
+        [
+          72.0,
+          350.0,
+          290.3,
+          361.5
+        ],
+        [
+          72.0,
+          363.9,
+          290.3,
+          375.0
+        ],
+        [
+          72.0,
+          375.0,
+          290.3,
+          388.6
+        ],
+        [
+          72.0,
+          387.2,
+          290.3,
+          402.1
+        ],
+        [
+          72.0,
+          402.1,
+          125.6,
+          416.9
+        ],
+        [
+          82.9,
+          418.8,
+          290.3,
+          429.7
+        ],
+        [
+          72.0,
+          432.4,
+          290.3,
+          443.3
+        ],
+        [
+          72.0,
+          445.9,
+          290.3,
+          456.8
+        ],
+        [
+          72.0,
+          459.5,
+          282.3,
+          470.4
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.07,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b2",
+      "page": 4,
+      "type": "heading",
+      "order": 1,
+      "bbox": [
+        72.0,
+        483.6,
+        185.9,
+        494.5
+      ],
+      "text": "3.1 Pre-training BERT",
+      "line_boxes": [
+        [
+          72.0,
+          483.6,
+          185.9,
+          494.5
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Medi",
+      "math_ratio": 0.0,
+      "hyphen_break": false,
+      "section_number": "3.1"
+    },
+    {
+      "id": "p4-b3",
+      "page": 4,
+      "type": "paragraph",
+      "order": 2,
+      "bbox": [
+        72.0,
+        502.2,
+        290.3,
+        580.9
+      ],
+      "text": "Unlike Peters et al. (2018a) and Radford et al.\n(2018), we do not use traditional left-to-right or\nright-to-left language models to pre-train BERT.\nInstead, we pre-train BERT using two unsuper-\nvised tasks, described in this section. This step\nis presented in the left part of Figure 1.",
+      "line_boxes": [
+        [
+          72.0,
+          502.2,
+          290.3,
+          513.2
+        ],
+        [
+          72.0,
+          515.8,
+          290.3,
+          526.7
+        ],
+        [
+          72.0,
+          529.3,
+          290.3,
+          540.3
+        ],
+        [
+          72.0,
+          542.9,
+          290.3,
+          553.8
+        ],
+        [
+          72.0,
+          556.4,
+          290.3,
+          567.3
+        ],
+        [
+          72.0,
+          570.0,
+          242.0,
+          580.9
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b4",
+      "page": 4,
+      "type": "paragraph",
+      "order": 3,
+      "bbox": [
+        72.0,
+        592.6,
+        290.3,
+        725.6
+      ],
+      "text": "Task #1: Masked LM Intuitively, it is reason-\nable to believe that a deep bidirectional model is\nstrictly more powerful than either a left-to-right\nmodel or the shallow concatenation of a left-to-\nright and a right-to-left model. Unfortunately,\nstandard conditional language models can only be\ntrained left-to-right or right-to-left, since bidirec-\ntional conditioning would allow each word to in-\ndirectly “see itself”, and the model could trivially\npredict the target word in a multi-layered context.",
+      "line_boxes": [
+        [
+          72.0,
+          592.6,
+          290.3,
+          603.7
+        ],
+        [
+          72.0,
+          606.3,
+          290.3,
+          617.2
+        ],
+        [
+          72.0,
+          619.8,
+          290.3,
+          630.8
+        ],
+        [
+          72.0,
+          633.4,
+          290.3,
+          644.3
+        ],
+        [
+          72.0,
+          646.9,
+          290.3,
+          657.8
+        ],
+        [
+          72.0,
+          660.5,
+          290.3,
+          671.4
+        ],
+        [
+          72.0,
+          673.8,
+          290.3,
+          684.9
+        ],
+        [
+          72.0,
+          687.6,
+          290.3,
+          698.5
+        ],
+        [
+          72.0,
+          701.1,
+          290.3,
+          712.0
+        ],
+        [
+          72.0,
+          714.7,
+          288.5,
+          725.6
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": true
+    },
+    {
+      "id": "p4-b5",
+      "page": 4,
+      "type": "paragraph",
+      "order": 4,
+      "bbox": [
+        72.0,
+        736.2,
+        290.3,
+        765.1
+      ],
+      "text": "former is often referred to as a “Transformer encoder” while\nthe left-context-only version is referred to as a “Transformer\ndecoder” since it can be used for text generation.",
+      "line_boxes": [
+        [
+          72.0,
+          736.2,
+          290.3,
+          745.2
+        ],
+        [
+          72.0,
+          746.2,
+          290.3,
+          755.2
+        ],
+        [
+          72.0,
+          756.2,
+          246.9,
+          765.1
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.0,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b6",
+      "page": 4,
+      "type": "paragraph",
+      "order": 5,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        455.8
+      ],
+      "text": "In order to train a deep bidirectional representa-\ntion, we simply mask some percentage of the input\ntokens at random, and then predict those masked\ntokens. We refer to this procedure as a “masked\nLM” (MLM), although it is often referred to as a\nCloze task in the literature (Taylor, 1953). In this\ncase, the final hidden vectors corresponding to the\nmask tokens are fed into an output softmax over\nthe vocabulary, as in a standard LM. In all of our\nexperiments, we mask 15% of all WordPiece to-\nkens in each sequence at random. In contrast to\ndenoising auto-encoders (Vincent et al., 2008), we\nonly predict the masked words rather than recon-\nstructing the entire input.\nAlthough this allows us to obtain a bidirec-\ntional pre-trained model, a downside is that we\nare creating a mismatch between pre-training and\nfine-tuning, since the [MASK] token does not ap-\npear during fine-tuning. To mitigate this, we do\nnot always replace “masked” words with the ac-\ntual [MASK] token. The training data generator\nchooses 15% of the token positions at random for\nprediction. If the i-th token is chosen, we replace\nthe i-th token with (1) the [MASK] token 80% of\nthe time (2) a random token 10% of the time (3)\nthe unchanged i-th token 10% of the time. Then,\nT_{i} will be used to predict the original token with\ncross entropy loss. We compare variations of this\nprocedure in Appendix C.2.",
+      "line_boxes": [
+        [
+          318.2,
+          65.5,
+          525.5,
+          76.4
+        ],
+        [
+          307.3,
+          79.0,
+          525.5,
+          90.0
+        ],
+        [
+          307.3,
+          92.6,
+          525.5,
+          103.5
+        ],
+        [
+          307.3,
+          106.1,
+          525.5,
+          117.1
+        ],
+        [
+          307.3,
+          119.7,
+          525.5,
+          130.6
+        ],
+        [
+          307.3,
+          133.0,
+          525.5,
+          144.1
+        ],
+        [
+          307.3,
+          146.8,
+          525.5,
+          157.7
+        ],
+        [
+          307.3,
+          160.3,
+          525.5,
+          171.2
+        ],
+        [
+          307.3,
+          173.9,
+          525.5,
+          184.8
+        ],
+        [
+          307.3,
+          187.4,
+          525.5,
+          198.3
+        ],
+        [
+          307.3,
+          201.0,
+          525.5,
+          211.9
+        ],
+        [
+          307.3,
+          214.5,
+          525.5,
+          225.4
+        ],
+        [
+          307.3,
+          228.1,
+          525.5,
+          239.0
+        ],
+        [
+          307.3,
+          241.6,
+          417.0,
+          252.5
+        ],
+        [
+          318.2,
+          255.2,
+          525.5,
+          266.1
+        ],
+        [
+          307.3,
+          268.7,
+          525.5,
+          279.6
+        ],
+        [
+          307.3,
+          282.3,
+          525.5,
+          293.2
+        ],
+        [
+          307.3,
+          295.3,
+          525.5,
+          306.7
+        ],
+        [
+          307.3,
+          309.4,
+          525.5,
+          320.3
+        ],
+        [
+          307.3,
+          322.9,
+          525.5,
+          333.8
+        ],
+        [
+          307.3,
+          335.9,
+          525.5,
+          347.4
+        ],
+        [
+          307.3,
+          350.0,
+          525.5,
+          360.9
+        ],
+        [
+          307.3,
+          363.3,
+          525.5,
+          374.5
+        ],
+        [
+          307.3,
+          376.6,
+          525.5,
+          388.0
+        ],
+        [
+          307.3,
+          390.7,
+          525.5,
+          401.6
+        ],
+        [
+          307.3,
+          404.0,
+          525.5,
+          415.1
+        ],
+        [
+          307.3,
+          417.5,
+          525.5,
+          430.3
+        ],
+        [
+          307.3,
+          431.3,
+          525.5,
+          442.2
+        ],
+        [
+          307.3,
+          444.9,
+          428.8,
+          455.8
+        ]
+      ],
+      "size": 10.9,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.02,
+      "hyphen_break": true
+    },
+    {
+      "id": "p4-b7",
+      "page": 4,
+      "type": "paragraph",
+      "order": 6,
+      "bbox": [
+        307.3,
+        471.1,
+        525.5,
+        726.0
+      ],
+      "text": "Task #2: Next Sentence Prediction (NSP)\nMany important downstream tasks such as Ques-\ntion Answering (QA) and Natural Language Infer-\nence (NLI) are based on understanding the rela-\ntionship between two sentences, which is not di-\nrectly captured by language modeling. In order\nto train a model that understands sentence rela-\ntionships, we pre-train for a binarized next sen-\ntence prediction task that can be trivially gener-\nated from any monolingual corpus. Specifically,\nwhen choosing the sentences A and B for each pre-\ntraining example, 50% of the time B is the actual\nnext sentence that follows A (labeled as IsNext),\nand 50% of the time it is a random sentence from\nthe corpus (labeled as NotNext). As we show\nin Figure 1, C is used for next sentence predic-\ntion (NSP).^{5} Despite its simplicity, we demon-\nstrate in Section 5.1 that pre-training towards this\ntask is very beneficial to both QA and NLI._{}^{6}",
+      "line_boxes": [
+        [
+          307.3,
+          471.1,
+          525.5,
+          482.0
+        ],
+        [
+          307.3,
+          484.8,
+          525.5,
+          495.7
+        ],
+        [
+          307.3,
+          498.3,
+          525.5,
+          509.2
+        ],
+        [
+          307.3,
+          511.7,
+          525.5,
+          522.8
+        ],
+        [
+          307.3,
+          525.2,
+          525.5,
+          536.3
+        ],
+        [
+          307.3,
+          539.0,
+          525.5,
+          549.9
+        ],
+        [
+          307.3,
+          552.5,
+          525.5,
+          563.4
+        ],
+        [
+          307.3,
+          565.9,
+          525.5,
+          577.0
+        ],
+        [
+          307.3,
+          579.4,
+          525.5,
+          590.5
+        ],
+        [
+          307.3,
+          593.2,
+          525.5,
+          604.1
+        ],
+        [
+          307.3,
+          606.2,
+          525.5,
+          617.6
+        ],
+        [
+          307.3,
+          619.7,
+          525.5,
+          631.2
+        ],
+        [
+          307.3,
+          633.3,
+          525.5,
+          644.7
+        ],
+        [
+          307.3,
+          647.4,
+          525.5,
+          658.3
+        ],
+        [
+          307.3,
+          660.9,
+          525.5,
+          671.8
+        ],
+        [
+          307.3,
+          674.2,
+          525.5,
+          685.4
+        ],
+        [
+          307.3,
+          684.1,
+          525.5,
+          698.9
+        ],
+        [
+          307.3,
+          701.6,
+          525.5,
+          712.5
+        ],
+        [
+          307.3,
+          713.4,
+          525.0,
+          726.0
+        ]
+      ],
+      "size": 10.9,
+      "bold": true,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.01,
+      "hyphen_break": false
+    },
+    {
+      "id": "p4-b8",
+      "page": 4,
+      "type": "paragraph",
+      "order": 7,
+      "bbox": [
+        307.3,
+        733.8,
+        525.5,
+        765.1
+      ],
+      "text": "^{5}The final model achieves 97%-98% accuracy on NSP.\n^{6}The vector C is not a meaningful sentence representation\nwithout fine-tuning, since it was trained with NSP.",
+      "line_boxes": [
+        [
+          319.9,
+          733.8,
+          516.2,
+          744.3
+        ],
+        [
+          319.9,
+          744.7,
+          525.5,
+          755.2
+        ],
+        [
+          307.3,
+          756.2,
+          487.8,
+          765.1
+        ]
+      ],
+      "size": 9.0,
+      "bold": false,
+      "font": "NimbusRomNo9L-Regu",
+      "math_ratio": 0.08,
+      "hyphen_break": false
+    }
+  ],
+  "sections": [
+    {
+      "level": 1,
+      "number": "2",
+      "title": "2 Related Work",
+      "page": 2,
+      "block_id": "p2-b5",
+      "bbox": [
+        72.0,
+        490.6,
+        161.1,
+        502.5
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.1",
+      "title": "2.1 Unsupervised Feature-based Approaches",
+      "page": 2,
+      "block_id": "p2-b7",
+      "bbox": [
+        72.0,
+        561.0,
+        287.0,
+        571.9
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.2",
+      "title": "2.2 Unsupervised Fine-tuning Approaches",
+      "page": 2,
+      "block_id": "p2-b10",
+      "bbox": [
+        307.3,
+        528.9,
+        510.7,
+        539.8
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.3",
+      "title": "2.3 Transfer Learning from Supervised Data",
+      "page": 3,
+      "block_id": "p3-b63",
+      "bbox": [
+        72.0,
+        391.2,
+        287.4,
+        402.1
+      ]
+    },
+    {
+      "level": 1,
+      "number": "3",
+      "title": "3 BERT",
+      "page": 3,
+      "block_id": "p3-b65",
+      "bbox": [
+        72.0,
+        542.0,
+        122.0,
+        553.9
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.1",
+      "title": "3.1 Pre-training BERT",
+      "page": 4,
+      "block_id": "p4-b2",
+      "bbox": [
+        72.0,
+        483.6,
+        185.9,
+        494.5
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "p3-t1",
+      "page": 3,
+      "bbox": [
+        322.3,
+        87.6,
+        501.9,
+        205.6
+      ],
+      "row_count": 9,
+      "col_count": 12,
+      "rows": [
+        {
+          "index": 0,
+          "cells": [
+            {
+              "text": "",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "text": "C T ... T T T’ ...\n1 N [SEP] 1\nBERT BERT\nE[CLS] E ... E E E 1’ .\n1 N [SEP]",
+              "row": 0,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 9
+            },
+            {
+              "text": "T ’\nM",
+              "row": 0,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cells": [
+            {
+              "text": "",
+              "row": 1,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 6
+            },
+            {
+              "text": "T’\n1",
+              "row": 1,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 8
+            },
+            {
+              "text": "...",
+              "row": 1,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 1,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "cells": [
+            {
+              "text": "",
+              "row": 2,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 1
+            },
+            {
+              "text": "BERT BERT",
+              "row": 2,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 2,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "cells": [
+            {
+              "text": "",
+              "row": 3,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 3,
+              "col": 1
+            },
+            {
+              "text": "E[CLS]",
+              "row": 3,
+              "col": 2
+            },
+            {
+              "text": "E\n1",
+              "row": 3,
+              "col": 3
+            },
+            {
+              "text": "...",
+              "row": 3,
+              "col": 4
+            },
+            {
+              "text": "E\nN",
+              "row": 3,
+              "col": 5
+            },
+            {
+              "text": "E\n[SEP]",
+              "row": 3,
+              "col": 6
+            },
+            {
+              "text": "E’\n1",
+              "row": 3,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 3,
+              "col": 8
+            },
+            {
+              "text": ".",
+              "row": 3,
+              "col": 9
+            },
+            {
+              "text": "..",
+              "row": 3,
+              "col": 10
+            },
+            {
+              "text": "E ’\nM",
+              "row": 3,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "cells": [
+            {
+              "text": "",
+              "row": 4,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 4,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "cells": [
+            {
+              "text": "",
+              "row": 5,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 9
+            },
+            {
+              "text": ".. TokM",
+              "row": 5,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 5,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "cells": [
+            {
+              "text": "",
+              "row": 6,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 8
+            },
+            {
+              "text": ".",
+              "row": 6,
+              "col": 9
+            },
+            {
+              "text": "..",
+              "row": 6,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 6,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "cells": [
+            {
+              "text": "",
+              "row": 7,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 7,
+              "col": 11
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "cells": [
+            {
+              "text": "",
+              "row": 8,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 6
+            },
+            {
+              "text": "Paragraph",
+              "row": 8,
+              "col": 7
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 8
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 9
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 10
+            },
+            {
+              "text": "",
+              "row": 8,
+              "col": 11
+            }
+          ]
+        }
+      ],
+      "method": "lines-based grid (PyMuPDF find_tables)",
+      "cell_fill_ratio": 0.17
+    },
+    {
+      "id": "p3-t2",
+      "page": 3,
+      "bbox": [
+        87.7,
+        106.9,
+        241.6,
+        155.4
+      ],
+      "row_count": 2,
+      "col_count": 8,
+      "rows": [
+        {
+          "index": 0,
+          "cells": [
+            {
+              "text": "BERT",
+              "row": 0,
+              "col": 0
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 1
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 2
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 3
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 4
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 5
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 6
+            },
+            {
+              "text": "",
+              "row": 0,
+              "col": 7
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "cells": [
+            {
+              "text": "E[CLS]",
+              "row": 1,
+              "col": 0
+            },
+            {
+              "text": "E\n1",
+              "row": 1,
+              "col": 1
+            },
+            {
+              "text": "...",
+              "row": 1,
+              "col": 2
+            },
+            {
+              "text": "E\nN",
+              "row": 1,
+              "col": 3
+            },
+            {
+              "text": "E\n[SEP]",
+              "row": 1,
+              "col": 4
+            },
+            {
+              "text": "E’\n1",
+              "row": 1,
+              "col": 5
+            },
+            {
+              "text": "...",
+              "row": 1,
+              "col": 6
+            },
+            {
+              "text": "E ’\nM",
+              "row": 1,
+              "col": 7
+            }
+          ]
+        }
+      ],
+      "method": "lines-based grid (PyMuPDF find_tables)",
+      "cell_fill_ratio": 0.56
+    }
+  ],
+  "formulas": [],
+  "evidence": {
+    "unit": "block",
+    "locator": "page + bbox [x0,y0,x1,y1] in PDF points, origin top-left",
+    "block_count": 88,
+    "blocks_with_bbox": 88,
+    "table_count": 2,
+    "formula_count": 0,
+    "section_count": 6,
+    "edge_noise_dropped": 0
+  },
+  "uncertainties": [],
+  "warnings": [],
+  "change_log": [
+    "v1.1.0 glyph-gap space reconstruction, figure-region separation, same-baseline block merge, heading/title disambiguation"
+  ]
+}
