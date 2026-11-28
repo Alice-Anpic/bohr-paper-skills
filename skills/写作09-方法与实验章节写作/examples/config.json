@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "epochs": 10,
+  "warmup_steps": 500,
+  "dropout": 0.1
+}
