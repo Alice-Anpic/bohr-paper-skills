@@ -1,0 +1,16 @@
+{
+  "trials": {
+    "number_drop": 11,
+    "number_drop_caught": 11,
+    "term_swap": 13,
+    "term_swap_caught": 13,
+    "citation_drop": 6,
+    "citation_drop_caught": 6
+  },
+  "detection_rate": {
+    "number_drop": 1.0,
+    "citation_drop": 1.0,
+    "term_swap": 1.0
+  },
+  "note": "faults are injected into a copy in memory; the recorded translations are untouched"
+}
