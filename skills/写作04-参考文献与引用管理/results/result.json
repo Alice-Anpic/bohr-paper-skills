@@ -1,0 +1,278 @@
+{
+  "schema": "cite-audit/result/v1",
+  "skill": {
+    "name": "cite-audit",
+    "version": "1.0.0"
+  },
+  "case_id": "main",
+  "status": "success",
+  "status_reason": "numbering is contiguous after renumbering and no blocking defect remains",
+  "tex": "main.tex",
+  "bib": "refs.bib",
+  "bibliography_entries": 3,
+  "audit": {
+    "findings": [
+      {
+        "code": "C06",
+        "severity": "info",
+        "file": "main.tex",
+        "line": 2,
+        "message": "numeric citations appear in order [3, 1, 2]",
+        "evidence": "3 citation numbers across 3 distinct",
+        "action": "renumber to first-appearance order with `cite-audit renumber`"
+      },
+      {
+        "code": "C07",
+        "severity": "error",
+        "file": "main.tex",
+        "line": 2,
+        "message": "citation numbers are not in order of first appearance (first out-of-order: [1])",
+        "evidence": "first appearance sequence: [3, 1, 2]",
+        "action": "run renumber; a reader who sees [7] before [1] cannot follow the list"
+      },
+      {
+        "code": "C08",
+        "severity": "info",
+        "file": "main.tex",
+        "line": 2,
+        "message": "citation sits on a very short closing sentence",
+        "evidence": "Sparse attention lowers cost [1].",
+        "action": "check that it supports the sentence it is attached to, not the paragraph as a whole"
+      }
+    ],
+    "citations": {
+      "total": 3,
+      "key_style": 0,
+      "numeric_style": 3,
+      "distinct_keys": [],
+      "first_appearance_order": [
+        3,
+        1,
+        2
+      ]
+    },
+    "summary": {
+      "errors": 1,
+      "warnings": 0,
+      "by_code": {
+        "C06": 1,
+        "C07": 1,
+        "C08": 1
+      }
+    }
+  },
+  "audit_after": {
+    "findings": [
+      {
+        "code": "C06",
+        "severity": "info",
+        "file": "main.renumbered.tex",
+        "line": 2,
+        "message": "numeric citations appear in order [1, 2, 3]",
+        "evidence": "3 citation numbers across 3 distinct",
+        "action": "renumber to first-appearance order with `cite-audit renumber`"
+      },
+      {
+        "code": "C08",
+        "severity": "info",
+        "file": "main.renumbered.tex",
+        "line": 2,
+        "message": "citation sits on a very short closing sentence",
+        "evidence": "Sparse attention lowers cost [2].",
+        "action": "check that it supports the sentence it is attached to, not the paragraph as a whole"
+      }
+    ],
+    "citations": {
+      "total": 3,
+      "key_style": 0,
+      "numeric_style": 3,
+      "distinct_keys": [],
+      "first_appearance_order": [
+        1,
+        2,
+        3
+      ]
+    },
+    "summary": {
+      "errors": 0,
+      "warnings": 0,
+      "by_code": {
+        "C06": 1,
+        "C08": 1
+      }
+    }
+  },
+  "dedupe": [],
+  "renumber": {
+    "changed": true,
+    "moves": [
+      {
+        "old": 3,
+        "new": 1
+      },
+      {
+        "old": 1,
+        "new": 2
+      },
+      {
+        "old": 2,
+        "new": 3
+      }
+    ],
+    "mapping": {
+      "3": 1,
+      "1": 2,
+      "2": 3
+    },
+    "first_seen_after": [
+      1,
+      2,
+      3
+    ],
+    "contiguous": true,
+    "output": "main.renumbered.tex"
+  },
+  "corpus": {
+    "cases": 9,
+    "rule_expected": 7,
+    "rule_detected": 7,
+    "rule_recall": 1.0,
+    "rule_clean_false_positives": 0,
+    "dedupe_cases": 2,
+    "dedupe_correct": 2,
+    "dedupe_accuracy": 1.0,
+    "renumber_cases": 3,
+    "renumber_contiguous": 3,
+    "renumber_accuracy": 1.0,
+    "per_case": [
+      {
+        "case": "00_clean_key",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "00_clean_numeric",
+        "expected": [],
+        "detected": [],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "case": "01_dangling_key",
+        "expected": [
+          "C01"
+        ],
+        "detected": [
+          "C01"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "02_unused_entry",
+        "expected": [
+          "C02"
+        ],
+        "detected": [
+          "C02"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "03_duplicate_key",
+        "expected": [
+          "C03"
+        ],
+        "detected": [
+          "C03"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "04_missing_field",
+        "expected": [
+          "C04"
+        ],
+        "detected": [
+          "C04"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "05_duplicate_work",
+        "expected": [
+          "C05"
+        ],
+        "detected": [
+          "C05"
+        ],
+        "missed": [],
+        "dedupe_groups": [
+          [
+            "li2021",
+            "li2021arxiv"
+          ]
+        ],
+        "renumber_first_seen": []
+      },
+      {
+        "case": "06_out_of_order",
+        "expected": [
+          "C07"
+        ],
+        "detected": [
+          "C07"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": [
+          1,
+          2
+        ]
+      },
+      {
+        "case": "07_gap",
+        "expected": [
+          "C07"
+        ],
+        "detected": [
+          "C07"
+        ],
+        "missed": [],
+        "dedupe_groups": [],
+        "renumber_first_seen": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "locator": "file + line for findings; key/number mapping for renumbering",
+    "findings": 3,
+    "dedupe_groups": 0,
+    "renumber_moves": 3
+  },
+  "uncertainties": [
+    {
+      "kind": "claim_citation_match",
+      "detail": "whether a cited work actually supports its sentence needs the cited paper's content; this run checks placement, numbering and metadata only"
+    }
+  ],
+  "elapsed_s": 0.01
+}
