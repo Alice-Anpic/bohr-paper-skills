@@ -1,0 +1,2807 @@
+{
+  "schema": "note-kit/result/v1",
+  "skill": {
+    "name": "note-kit",
+    "version": "1.0.0"
+  },
+  "case_id": "bert_acl",
+  "status": "success",
+  "status_reason": "143 notes over 35 sections, anchor fidelity 1.0",
+  "pdf": "bert_acl.pdf",
+  "page_count": 16,
+  "sections": [
+    {
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for",
+      "level": 1,
+      "page": 1,
+      "path": "BERT: Pre-training of Deep Bidirectional Transformers for"
+    },
+    {
+      "title": "Language Understanding",
+      "level": 1,
+      "page": 1,
+      "path": "Language Understanding"
+    },
+    {
+      "title": "Abstract",
+      "level": 1,
+      "page": 1,
+      "path": "Abstract"
+    },
+    {
+      "title": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "level": 1,
+      "page": 1,
+      "path": "arXiv:1810.04805v2 [cs.CL] 24 May 2019"
+    },
+    {
+      "title": "1 Introduction",
+      "level": 1,
+      "page": 1,
+      "path": "1 Introduction"
+    },
+    {
+      "title": "2 Related Work",
+      "level": 1,
+      "page": 2,
+      "path": "2 Related Work"
+    },
+    {
+      "title": "2.1 Unsupervised Feature-based Approaches",
+      "level": 2,
+      "page": 2,
+      "path": "2 Related Work > 2.1 Unsupervised Feature-based Approaches"
+    },
+    {
+      "title": "2.2 Unsupervised Fine-tuning Approaches",
+      "level": 2,
+      "page": 2,
+      "path": "2 Related Work > 2.2 Unsupervised Fine-tuning Approaches"
+    },
+    {
+      "title": "2.3 Transfer Learning from Supervised Data",
+      "level": 2,
+      "page": 3,
+      "path": "2 Related Work > 2.3 Transfer Learning from Supervised Data"
+    },
+    {
+      "title": "3 BERT",
+      "level": 1,
+      "page": 3,
+      "path": "3 BERT"
+    },
+    {
+      "title": "3.1 Pre-training BERT",
+      "level": 2,
+      "page": 4,
+      "path": "3 BERT > 3.1 Pre-training BERT"
+    },
+    {
+      "title": "3.2 Fine-tuning BERT",
+      "level": 2,
+      "page": 5,
+      "path": "3 BERT > 3.2 Fine-tuning BERT"
+    },
+    {
+      "title": "4 Experiments",
+      "level": 1,
+      "page": 5,
+      "path": "4 Experiments"
+    },
+    {
+      "title": "4.1 GLUE",
+      "level": 2,
+      "page": 5,
+      "path": "4 Experiments > 4.1 GLUE"
+    },
+    {
+      "title": "4.2 SQuAD v1.1",
+      "level": 2,
+      "page": 6,
+      "path": "4 Experiments > 4.2 SQuAD v1.1"
+    },
+    {
+      "title": "84.2 91.1 85.1 91.8",
+      "level": 2,
+      "page": 7,
+      "path": "4 Experiments > 84.2 91.1 85.1 91.8"
+    },
+    {
+      "title": "4.3 SQuAD v2.0",
+      "level": 2,
+      "page": 7,
+      "path": "4 Experiments > 4.3 SQuAD v2.0"
+    },
+    {
+      "title": "4.4 SWAG",
+      "level": 2,
+      "page": 7,
+      "path": "4 Experiments > 4.4 SWAG"
+    },
+    {
+      "title": "5 Ablation Studies",
+      "level": 1,
+      "page": 7,
+      "path": "5 Ablation Studies"
+    },
+    {
+      "title": "5.1 Effect of Pre-training Tasks",
+      "level": 2,
+      "page": 8,
+      "path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks"
+    },
+    {
+      "title": "5.2 Effect of Model Size",
+      "level": 2,
+      "page": 8,
+      "path": "5 Ablation Studies > 5.2 Effect of Model Size"
+    },
+    {
+      "title": "5.3 Feature-based Approach with BERT",
+      "level": 2,
+      "page": 9,
+      "path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT"
+    },
+    {
+      "title": "6 Conclusion",
+      "level": 1,
+      "page": 9,
+      "path": "6 Conclusion"
+    },
+    {
+      "title": "References",
+      "level": 1,
+      "page": 10,
+      "path": "References"
+    },
+    {
+      "title": "A Additional Details for BERT",
+      "level": 1,
+      "page": 12,
+      "path": "A Additional Details for BERT"
+    },
+    {
+      "title": "A.2 Pre-training Procedure",
+      "level": 1,
+      "page": 13,
+      "path": "A.2 Pre-training Procedure"
+    },
+    {
+      "title": "A.3 Fine-tuning Procedure",
+      "level": 1,
+      "page": 13,
+      "path": "A.3 Fine-tuning Procedure"
+    },
+    {
+      "title": "OpenAI GPT",
+      "level": 1,
+      "page": 14,
+      "path": "OpenAI GPT"
+    },
+    {
+      "title": "Tasks",
+      "level": 1,
+      "page": 14,
+      "path": "Tasks"
+    },
+    {
+      "title": "B Detailed Experimental Setup",
+      "level": 1,
+      "page": 14,
+      "path": "B Detailed Experimental Setup"
+    },
+    {
+      "title": "B.1 Detailed Descriptions for the GLUE",
+      "level": 1,
+      "page": 14,
+      "path": "B.1 Detailed Descriptions for the GLUE"
+    },
+    {
+      "title": "C Additional Ablation Studies",
+      "level": 1,
+      "page": 16,
+      "path": "C Additional Ablation Studies"
+    },
+    {
+      "title": "C.1 Effect of Number of Training Steps",
+      "level": 1,
+      "page": 16,
+      "path": "C.1 Effect of Number of Training Steps"
+    },
+    {
+      "title": "C.2 Ablation for Different Masking",
+      "level": 1,
+      "page": 16,
+      "path": "C.2 Ablation for Different Masking"
+    },
+    {
+      "title": "Procedures",
+      "level": 1,
+      "page": 16,
+      "path": "Procedures"
+    }
+  ],
+  "notes": [
+    {
+      "note_id": "n001",
+      "role": "method",
+      "section": "Abstract",
+      "section_path": "Abstract",
+      "page": 1,
+      "bbox": [
+        89.0,
+        245.8,
+        273.3,
+        255.8
+      ],
+      "block_id": "p1-b7",
+      "text": "We introduce a new language representa-"
+    },
+    {
+      "note_id": "n002",
+      "role": "method",
+      "section": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "section_path": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "page": 1,
+      "bbox": [
+        89.0,
+        257.7,
+        273.3,
+        423.2
+      ],
+      "block_id": "p1-b9",
+      "text": "tion model called BERT, which stands for Bidirectional Encoder Representations from Transformers."
+    },
+    {
+      "note_id": "n003",
+      "role": "method",
+      "section": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "section_path": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "page": 1,
+      "bbox": [
+        89.0,
+        257.7,
+        273.3,
+        423.2
+      ],
+      "block_id": "p1-b9",
+      "text": "As a result, the pre-trained BERT model can be finetuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial taskspecific architecture modifications."
+    },
+    {
+      "note_id": "n004",
+      "role": "data",
+      "section": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "section_path": "arXiv:1810.04805v2 [cs.CL] 24 May 2019",
+      "page": 1,
+      "bbox": [
+        89.0,
+        429.3,
+        273.3,
+        546.8
+      ],
+      "block_id": "p1-b10",
+      "text": "It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement)."
+    },
+    {
+      "note_id": "n005",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        225.2,
+        525.5,
+        670.8
+      ],
+      "block_id": "p1-b13",
+      "text": "The two approaches share the same objective function during pre-training, where they use unidirectional language models to learn general language representations."
+    },
+    {
+      "note_id": "n006",
+      "role": "limitation",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        225.2,
+        525.5,
+        670.8
+      ],
+      "block_id": "p1-b13",
+      "text": "The major limitation is that standard language models are unidirectional, and this limits the choice of architectures that can be used during pre-training."
+    },
+    {
+      "note_id": "n007",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        225.2,
+        525.5,
+        670.8
+      ],
+      "block_id": "p1-b13",
+      "text": "For example, in OpenAI GPT, the authors use a left-to-right architecture, where every token can only attend to previous tokens in the self-attention layers of the Transformer (Vaswani et al., 2017)."
+    },
+    {
+      "note_id": "n008",
+      "role": "condition",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        225.2,
+        525.5,
+        670.8
+      ],
+      "block_id": "p1-b13",
+      "text": "Such restrictions are sub-optimal for sentence-level tasks, and could be very harmful when applying finetuning based approaches to token-level tasks such as question answering, where it is crucial to incorporate context from both directions."
+    },
+    {
+      "note_id": "n009",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        225.2,
+        525.5,
+        670.8
+      ],
+      "block_id": "p1-b13",
+      "text": "In this paper, we improve the fine-tuning based approaches by proposing BERT: Bidirectional Encoder Representations"
+    },
+    {
+      "note_id": "n010",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        673.4,
+        525.5,
+        765.6
+      ],
+      "block_id": "p1-b16",
+      "text": "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953)."
+    },
+    {
+      "note_id": "n011",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 1,
+      "bbox": [
+        307.3,
+        673.4,
+        525.5,
+        765.6
+      ],
+      "block_id": "p1-b16",
+      "text": "The masked language model randomly masks some of the tokens from the input, and the objective is to predict the original vocabulary id of the masked"
+    },
+    {
+      "note_id": "n012",
+      "role": "method",
+      "section": "1 Introduction",
+      "section_path": "1 Introduction",
+      "page": 2,
+      "bbox": [
+        72.0,
+        65.5,
+        290.3,
+        184.8
+      ],
+      "block_id": "p2-b1",
+      "text": "Unlike left-to-right language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer."
+    },
+    {
+      "note_id": "n013",
+      "role": "condition",
+      "section": "2.1 Unsupervised Feature-based Approaches",
+      "section_path": "2 Related Work > 2.1 Unsupervised Feature-based Approaches",
+      "page": 2,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        511.7
+      ],
+      "block_id": "p2-b9",
+      "text": "When integrating contextual word embeddings with existing task-specific architectures, ELMo advances the state of the art for several major NLP benchmarks (Peters et al., 2018a) including question answering (Rajpurkar et al., 2016), sentiment analysis (Socher et al., 2013), and named entity recognition (Tjong Kim Sang and De Meulder, 2003)."
+    },
+    {
+      "note_id": "n014",
+      "role": "data",
+      "section": "2.2 Unsupervised Fine-tuning Approaches",
+      "section_path": "2 Related Work > 2.2 Unsupervised Fine-tuning Approaches",
+      "page": 2,
+      "bbox": [
+        307.3,
+        549.8,
+        525.5,
+        765.6
+      ],
+      "block_id": "p2-b11",
+      "text": "At least partly due to this advantage, OpenAI GPT (Radford et al., 2018) achieved previously state-of-the-art results on many sentencelevel tasks from the GLUE benchmark (Wang et al., 2018a)."
+    },
+    {
+      "note_id": "n015",
+      "role": "method",
+      "section": "2.2 Unsupervised Fine-tuning Approaches",
+      "section_path": "2 Related Work > 2.2 Unsupervised Fine-tuning Approaches",
+      "page": 3,
+      "bbox": [
+        72.0,
+        340.6,
+        290.3,
+        378.6
+      ],
+      "block_id": "p3-b62",
+      "text": "ing and auto-encoder objectives have been used for pre-training such models (Howard and Ruder, 2018; Radford et al., 2018; Dai and Le, 2015)."
+    },
+    {
+      "note_id": "n016",
+      "role": "data",
+      "section": "2.3 Transfer Learning from Supervised Data",
+      "section_path": "2 Related Work > 2.3 Transfer Learning from Supervised Data",
+      "page": 3,
+      "bbox": [
+        72.0,
+        409.5,
+        290.3,
+        528.8
+      ],
+      "block_id": "p3-b64",
+      "text": "Computer vision research has also demonstrated the importance of transfer learning from large pre-trained models, where an effective recipe is to fine-tune models pre-trained with ImageNet (Deng et al., 2009; Yosinski et al., 2014)."
+    },
+    {
+      "note_id": "n017",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 3,
+      "bbox": [
+        72.0,
+        564.7,
+        290.3,
+        765.6
+      ],
+      "block_id": "p3-b66",
+      "text": "We introduce BERT and its detailed implementation in this section."
+    },
+    {
+      "note_id": "n018",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 3,
+      "bbox": [
+        72.0,
+        564.7,
+        290.3,
+        765.6
+      ],
+      "block_id": "p3-b66",
+      "text": "A distinctive feature of BERT is its unified architecture across different tasks."
+    },
+    {
+      "note_id": "n019",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 3,
+      "bbox": [
+        307.3,
+        340.6,
+        525.5,
+        365.1
+      ],
+      "block_id": "p3-b67",
+      "text": "mal difference between the pre-trained architecture and the final downstream architecture."
+    },
+    {
+      "note_id": "n020",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 3,
+      "bbox": [
+        307.3,
+        377.3,
+        525.5,
+        701.2
+      ],
+      "block_id": "p3-b68",
+      "text": "Model Architecture BERT’s model architecture is a multi-layer bidirectional Transformer encoder based on the original implementation described in Vaswani et al."
+    },
+    {
+      "note_id": "n021",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 3,
+      "bbox": [
+        307.3,
+        377.3,
+        525.5,
+        701.2
+      ],
+      "block_id": "p3-b68",
+      "text": "(2017) and released in the tensor2tensor library.^{1} Because the use of Transformers has become common and our implementation is almost identical to the original, we will omit an exhaustive background description of the model architecture and refer readers to Vaswani et al."
+    },
+    {
+      "note_id": "n022",
+      "role": "method",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 4,
+      "bbox": [
+        72.0,
+        65.4,
+        290.3,
+        470.4
+      ],
+      "block_id": "p4-b1",
+      "text": "We use WordPiece embeddings (Wu et al., 2016) with a 30,000 token vocabulary."
+    },
+    {
+      "note_id": "n023",
+      "role": "question",
+      "section": "3 BERT",
+      "section_path": "3 BERT",
+      "page": 4,
+      "bbox": [
+        72.0,
+        65.4,
+        290.3,
+        470.4
+      ],
+      "block_id": "p4-b1",
+      "text": "Second, we add a learned embedding to every token indicating whether it belongs to sentence A or sentence B."
+    },
+    {
+      "note_id": "n024",
+      "role": "limitation",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        72.0,
+        502.2,
+        290.3,
+        580.9
+      ],
+      "block_id": "p4-b3",
+      "text": "(2018), we do not use traditional left-to-right or right-to-left language models to pre-train BERT."
+    },
+    {
+      "note_id": "n025",
+      "role": "method",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        72.0,
+        736.2,
+        290.3,
+        765.1
+      ],
+      "block_id": "p4-b5",
+      "text": "former is often referred to as a “Transformer encoder” while the left-context-only version is referred to as a “Transformer decoder” since it can be used for text generation."
+    },
+    {
+      "note_id": "n026",
+      "role": "limitation",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        455.8
+      ],
+      "block_id": "p4-b6",
+      "text": "To mitigate this, we do not always replace “masked” words with the actual [MASK] token."
+    },
+    {
+      "note_id": "n027",
+      "role": "condition",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        455.8
+      ],
+      "block_id": "p4-b6",
+      "text": "If the i-th token is chosen, we replace the i-th token with (1) the [MASK] token 80% of the time (2) a random token 10% of the time (3) the unchanged i-th token 10% of the time."
+    },
+    {
+      "note_id": "n028",
+      "role": "data",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        471.1,
+        525.5,
+        726.0
+      ],
+      "block_id": "p4-b7",
+      "text": "In order to train a model that understands sentence relationships, we pre-train for a binarized next sentence prediction task that can be trivially generated from any monolingual corpus."
+    },
+    {
+      "note_id": "n029",
+      "role": "data",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        471.1,
+        525.5,
+        726.0
+      ],
+      "block_id": "p4-b7",
+      "text": "Specifically, when choosing the sentences A and B for each pretraining example, 50% of the time B is the actual next sentence that follows A (labeled as IsNext), and 50% of the time it is a random sentence from the corpus (labeled as NotNext)."
+    },
+    {
+      "note_id": "n030",
+      "role": "condition",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        471.1,
+        525.5,
+        726.0
+      ],
+      "block_id": "p4-b7",
+      "text": "Specifically, when choosing the sentences A and B for each pretraining example, 50% of the time B is the actual next sentence that follows A (labeled as IsNext), and 50% of the time it is a random sentence from the corpus (labeled as NotNext)."
+    },
+    {
+      "note_id": "n031",
+      "role": "finding",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 4,
+      "bbox": [
+        307.3,
+        733.8,
+        525.5,
+        765.1
+      ],
+      "block_id": "p4-b8",
+      "text": "^{5}The final model achieves 97%-98% accuracy on NSP. ^{6}The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP."
+    },
+    {
+      "note_id": "n032",
+      "role": "data",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 5,
+      "bbox": [
+        72.0,
+        320.1,
+        290.3,
+        466.6
+      ],
+      "block_id": "p5-b51",
+      "text": "For the pre-training corpus we use the BooksCorpus (800M words) (Zhu et al., 2015) and English Wikipedia (2,500M words)."
+    },
+    {
+      "note_id": "n033",
+      "role": "method",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 5,
+      "bbox": [
+        72.0,
+        320.1,
+        290.3,
+        466.6
+      ],
+      "block_id": "p5-b51",
+      "text": "For the pre-training corpus we use the BooksCorpus (800M words) (Zhu et al., 2015) and English Wikipedia (2,500M words)."
+    },
+    {
+      "note_id": "n034",
+      "role": "data",
+      "section": "3.1 Pre-training BERT",
+      "section_path": "3 BERT > 3.1 Pre-training BERT",
+      "page": 5,
+      "bbox": [
+        72.0,
+        320.1,
+        290.3,
+        466.6
+      ],
+      "block_id": "p5-b51",
+      "text": "It is critical to use a document-level corpus rather than a shuffled sentence-level corpus such as the Billion Word Benchmark (Chelba et al., 2013) in order to extract long contiguous sequences."
+    },
+    {
+      "note_id": "n035",
+      "role": "question",
+      "section": "3.2 Fine-tuning BERT",
+      "section_path": "3 BERT > 3.2 Fine-tuning BERT",
+      "page": 5,
+      "bbox": [
+        72.0,
+        497.0,
+        290.3,
+        765.6
+      ],
+      "block_id": "p5-b53",
+      "text": "Fine-tuning is straightforward since the selfattention mechanism in the Transformer allows BERT to model many downstream tasks— whether they involve single text or text pairs—by swapping out the appropriate inputs and outputs."
+    },
+    {
+      "note_id": "n036",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 5,
+      "bbox": [
+        307.3,
+        516.0,
+        525.5,
+        716.6
+      ],
+      "block_id": "p5-b58",
+      "text": "The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks."
+    },
+    {
+      "note_id": "n037",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 5,
+      "bbox": [
+        307.3,
+        516.0,
+        525.5,
+        716.6
+      ],
+      "block_id": "p5-b58",
+      "text": "Detailed descriptions of GLUE datasets are included in Appendix B.1."
+    },
+    {
+      "note_id": "n038",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 5,
+      "bbox": [
+        307.3,
+        516.0,
+        525.5,
+        716.6
+      ],
+      "block_id": "p5-b58",
+      "text": "To fine-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the final hidden vector C ∈ R^{H} corresponding to the first input token ([CLS]) as the aggregate representation."
+    },
+    {
+      "note_id": "n039",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 5,
+      "bbox": [
+        307.3,
+        723.8,
+        525.5,
+        765.1
+      ],
+      "block_id": "p5-b59",
+      "text": "^{7}For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%. ^{8}See (10) in https://gluebenchmark.com/faq."
+    },
+    {
+      "note_id": "n040",
+      "role": "finding",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 5,
+      "bbox": [
+        307.3,
+        723.8,
+        525.5,
+        765.1
+      ],
+      "block_id": "p5-b59",
+      "text": "^{7}For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%. ^{8}See (10) in https://gluebenchmark.com/faq."
+    },
+    {
+      "note_id": "n041",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        164.7,
+        525.5,
+        222.5
+      ],
+      "block_id": "p6-b20",
+      "text": "Table 1: GLUE Test results, scored by the evaluation server (https://gluebenchmark.com/leaderboard)."
+    },
+    {
+      "note_id": "n042",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        164.7,
+        525.5,
+        222.5
+      ],
+      "block_id": "p6-b20",
+      "text": "The “Average” column is slightly different than the official GLUE score, since we exclude the problematic WNLI set.^{8} BERT and OpenAI GPT are singlemodel, single task."
+    },
+    {
+      "note_id": "n043",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        251.3,
+        290.3,
+        411.9
+      ],
+      "block_id": "p6-b21",
+      "text": "We use a batch size of 32 and fine-tune for 3 epochs over the data for all GLUE tasks."
+    },
+    {
+      "note_id": "n044",
+      "role": "method",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        251.3,
+        290.3,
+        411.9
+      ],
+      "block_id": "p6-b21",
+      "text": "We use a batch size of 32 and fine-tune for 3 epochs over the data for all GLUE tasks."
+    },
+    {
+      "note_id": "n045",
+      "role": "method",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        251.3,
+        290.3,
+        411.9
+      ],
+      "block_id": "p6-b21",
+      "text": "With random restarts, we use the same pre-trained checkpoint but perform different fine-tuning data shuffling and classifier layer initialization.^{9} Results are presented in Table 1."
+    },
+    {
+      "note_id": "n046",
+      "role": "finding",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        414.5,
+        290.3,
+        629.3
+      ],
+      "block_id": "p6-b23",
+      "text": "BERT_{BASE} and BERT_{LARGE} outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art."
+    },
+    {
+      "note_id": "n047",
+      "role": "method",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        414.5,
+        290.3,
+        629.3
+      ],
+      "block_id": "p6-b23",
+      "text": "Note that BERT_{BASE} and OpenAI GPT are nearly identical in terms of model architecture apart from the attention masking."
+    },
+    {
+      "note_id": "n048",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        414.5,
+        290.3,
+        629.3
+      ],
+      "block_id": "p6-b23",
+      "text": "For the largest and most widely reported GLUE task, MNLI, BERT obtains a 4.6% absolute accuracy improvement."
+    },
+    {
+      "note_id": "n049",
+      "role": "data",
+      "section": "4.1 GLUE",
+      "section_path": "4 Experiments > 4.1 GLUE",
+      "page": 6,
+      "bbox": [
+        72.0,
+        414.5,
+        290.3,
+        629.3
+      ],
+      "block_id": "p6-b23",
+      "text": "On the official GLUE leaderboard^{10}, BERT_{LARGE} obtains a score of 80.5, compared to OpenAI GPT, which obtains 72.8 as of the date of writing."
+    },
+    {
+      "note_id": "n050",
+      "role": "data",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        72.0,
+        661.6,
+        290.3,
+        713.1
+      ],
+      "block_id": "p6-b25",
+      "text": "The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowdsourced question/answer pairs (Rajpurkar et al., 2016)."
+    },
+    {
+      "note_id": "n051",
+      "role": "data",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        72.0,
+        723.8,
+        290.3,
+        765.1
+      ],
+      "block_id": "p6-b26",
+      "text": "^{9}The GLUE data set distribution does not include the Test labels, and we only made a single GLUE evaluation server submission for each of BERT_{BASE} and BERT_{LARGE}. ^{10}https://gluebenchmark.com/leaderboard"
+    },
+    {
+      "note_id": "n052",
+      "role": "method",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "The training objective is the sum of the log-likelihoods of the correct start and end positions."
+    },
+    {
+      "note_id": "n053",
+      "role": "method",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "We fine-tune for 3 epochs with a learning rate of 5e-5 and a batch size of 32."
+    },
+    {
+      "note_id": "n054",
+      "role": "data",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "The top results from the SQuAD leaderboard do not have up-to-date public system descriptions available,^{11} and are allowed to use any public data when training their systems."
+    },
+    {
+      "note_id": "n055",
+      "role": "condition",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "The top results from the SQuAD leaderboard do not have up-to-date public system descriptions available,^{11} and are allowed to use any public data when training their systems."
+    },
+    {
+      "note_id": "n056",
+      "role": "data",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "We therefore use modest data augmentation in our system by first fine-tuning on TriviaQA (Joshi et al., 2017) befor fine-tuning on SQuAD."
+    },
+    {
+      "note_id": "n057",
+      "role": "finding",
+      "section": "4.2 SQuAD v1.1",
+      "section_path": "4 Experiments > 4.2 SQuAD v1.1",
+      "page": 6,
+      "bbox": [
+        307.3,
+        420.6,
+        525.5,
+        732.0
+      ],
+      "block_id": "p6-b31",
+      "text": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling and +1.3 F1 as a single system."
+    },
+    {
+      "note_id": "n058",
+      "role": "data",
+      "section": "84.2 91.1 85.1 91.8",
+      "section_path": "4 Experiments > 84.2 91.1 85.1 91.8",
+      "page": 7,
+      "bbox": [
+        72.0,
+        251.1,
+        290.3,
+        285.0
+      ],
+      "block_id": "p7-b28",
+      "text": "Table 2: SQuAD 1.1 results."
+    },
+    {
+      "note_id": "n059",
+      "role": "data",
+      "section": "84.2 91.1 85.1 91.8",
+      "section_path": "4 Experiments > 84.2 91.1 85.1 91.8",
+      "page": 7,
+      "bbox": [
+        72.0,
+        447.6,
+        290.3,
+        469.5
+      ],
+      "block_id": "p7-b48",
+      "text": "Table 3: SQuAD 2.0 results."
+    },
+    {
+      "note_id": "n060",
+      "role": "data",
+      "section": "4.3 SQuAD v2.0",
+      "section_path": "4 Experiments > 4.3 SQuAD v2.0",
+      "page": 7,
+      "bbox": [
+        72.0,
+        550.4,
+        290.3,
+        724.5
+      ],
+      "block_id": "p7-b51",
+      "text": "The SQuAD 2.0 task extends the SQuAD 1.1 problem definition by allowing for the possibility that no short answer exists in the provided paragraph, making the problem more realistic."
+    },
+    {
+      "note_id": "n061",
+      "role": "data",
+      "section": "4.3 SQuAD v2.0",
+      "section_path": "4 Experiments > 4.3 SQuAD v2.0",
+      "page": 7,
+      "bbox": [
+        72.0,
+        550.4,
+        290.3,
+        724.5
+      ],
+      "block_id": "p7-b51",
+      "text": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task."
+    },
+    {
+      "note_id": "n062",
+      "role": "method",
+      "section": "4.3 SQuAD v2.0",
+      "section_path": "4 Experiments > 4.3 SQuAD v2.0",
+      "page": 7,
+      "bbox": [
+        72.0,
+        550.4,
+        290.3,
+        724.5
+      ],
+      "block_id": "p7-b51",
+      "text": "We use a simple approach to extend the SQuAD v1.1 BERT model for this task."
+    },
+    {
+      "note_id": "n063",
+      "role": "data",
+      "section": "4.3 SQuAD v2.0",
+      "section_path": "4 Experiments > 4.3 SQuAD v2.0",
+      "page": 7,
+      "bbox": [
+        307.3,
+        176.9,
+        525.5,
+        212.3
+      ],
+      "block_id": "p7-b67",
+      "text": "Table 4: SWAG Dev and Test accuracies._{}^{†}Human performance is measured with 100 samples, as reported in the SWAG paper."
+    },
+    {
+      "note_id": "n064",
+      "role": "condition",
+      "section": "4.3 SQuAD v2.0",
+      "section_path": "4 Experiments > 4.3 SQuAD v2.0",
+      "page": 7,
+      "bbox": [
+        307.3,
+        241.8,
+        525.5,
+        266.7
+      ],
+      "block_id": "p7-b68",
+      "text": "We predict a non-null ˆ answer when ˆ"
+    },
+    {
+      "note_id": "n065",
+      "role": "data",
+      "section": "4.4 SWAG",
+      "section_path": "4 Experiments > 4.4 SWAG",
+      "page": 7,
+      "bbox": [
+        307.3,
+        434.7,
+        525.5,
+        690.6
+      ],
+      "block_id": "p7-b72",
+      "text": "The Situations With Adversarial Generations (SWAG) dataset contains 113k sentence-pair completion examples that evaluate grounded commonsense inference (Zellers et al., 2018)."
+    },
+    {
+      "note_id": "n066",
+      "role": "data",
+      "section": "4.4 SWAG",
+      "section_path": "4 Experiments > 4.4 SWAG",
+      "page": 7,
+      "bbox": [
+        307.3,
+        434.7,
+        525.5,
+        690.6
+      ],
+      "block_id": "p7-b72",
+      "text": "When fine-tuning on the SWAG dataset, we construct four input sequences, each containing the concatenation of the given sentence (sentence A) and a possible continuation (sentence B)."
+    },
+    {
+      "note_id": "n067",
+      "role": "condition",
+      "section": "4.4 SWAG",
+      "section_path": "4 Experiments > 4.4 SWAG",
+      "page": 7,
+      "bbox": [
+        307.3,
+        434.7,
+        525.5,
+        690.6
+      ],
+      "block_id": "p7-b72",
+      "text": "When fine-tuning on the SWAG dataset, we construct four input sequences, each containing the concatenation of the given sentence (sentence A) and a possible continuation (sentence B)."
+    },
+    {
+      "note_id": "n068",
+      "role": "method",
+      "section": "4.4 SWAG",
+      "section_path": "4 Experiments > 4.4 SWAG",
+      "page": 7,
+      "bbox": [
+        307.3,
+        434.7,
+        525.5,
+        690.6
+      ],
+      "block_id": "p7-b72",
+      "text": "We fine-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16."
+    },
+    {
+      "note_id": "n069",
+      "role": "finding",
+      "section": "4.4 SWAG",
+      "section_path": "4 Experiments > 4.4 SWAG",
+      "page": 7,
+      "bbox": [
+        307.3,
+        434.7,
+        525.5,
+        690.6
+      ],
+      "block_id": "p7-b72",
+      "text": "BERT_{LARGE} outperforms the authors’ baseline ESIM+ELMo system by +27.1% and OpenAI GPT by 8.3%."
+    },
+    {
+      "note_id": "n070",
+      "role": "data",
+      "section": "5 Ablation Studies",
+      "section_path": "5 Ablation Studies",
+      "page": 8,
+      "bbox": [
+        135.8,
+        76.9,
+        292.1,
+        95.8
+      ],
+      "block_id": "p8-b3",
+      "text": "MNLI-m QNLI MRPC SST-2 SQuAD (Acc) (Acc) (Acc) (Acc) (F1)"
+    },
+    {
+      "note_id": "n071",
+      "role": "method",
+      "section": "5 Ablation Studies",
+      "section_path": "5 Ablation Studies",
+      "page": 8,
+      "bbox": [
+        72.0,
+        155.5,
+        290.3,
+        237.2
+      ],
+      "block_id": "p8-b20",
+      "text": "Table 5: Ablation over the pre-training tasks using the BERT_{BASE} architecture. “No NSP” is trained without the next sentence prediction task. “LTR & No NSP” is trained as a left-to-right LM without the next sentence prediction, like OpenAI GPT. “+ BiLSTM” adds a randomly initialized BiLSTM on top of the “LTR + No NSP” model during fine-tuning."
+    },
+    {
+      "note_id": "n072",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        72.0,
+        386.3,
+        290.3,
+        765.6
+      ],
+      "block_id": "p8-b24",
+      "text": "This is directly comparable to OpenAI GPT, but using our larger training dataset, our input representation, and our fine-tuning scheme."
+    },
+    {
+      "note_id": "n073",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        72.0,
+        386.3,
+        290.3,
+        765.6
+      ],
+      "block_id": "p8-b24",
+      "text": "In Table 5, we show that removing NSP hurts performance significantly on QNLI, MNLI, and SQuAD 1.1."
+    },
+    {
+      "note_id": "n074",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        72.0,
+        386.3,
+        290.3,
+        765.6
+      ],
+      "block_id": "p8-b24",
+      "text": "The LTR model performs worse than the MLM model on all tasks, with large drops on MRPC and SQuAD."
+    },
+    {
+      "note_id": "n075",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        72.0,
+        386.3,
+        290.3,
+        765.6
+      ],
+      "block_id": "p8-b24",
+      "text": "For SQuAD it is intuitively clear that a LTR model will perform poorly at token predictions, since the token-level hidden states have no rightside context."
+    },
+    {
+      "note_id": "n076",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        72.0,
+        386.3,
+        290.3,
+        765.6
+      ],
+      "block_id": "p8-b24",
+      "text": "This does significantly improve results on SQuAD, but the"
+    },
+    {
+      "note_id": "n077",
+      "role": "data",
+      "section": "5.1 Effect of Pre-training Tasks",
+      "section_path": "5 Ablation Studies > 5.1 Effect of Pre-training Tasks",
+      "page": 8,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        240.5
+      ],
+      "block_id": "p8-b25",
+      "text": "The BiLSTM hurts performance on the GLUE tasks."
+    },
+    {
+      "note_id": "n078",
+      "role": "data",
+      "section": "5.2 Effect of Model Size",
+      "section_path": "5 Ablation Studies > 5.2 Effect of Model Size",
+      "page": 8,
+      "bbox": [
+        307.3,
+        277.5,
+        525.5,
+        765.6
+      ],
+      "block_id": "p8-b27",
+      "text": "Results on selected GLUE tasks are shown in Table 6."
+    },
+    {
+      "note_id": "n079",
+      "role": "method",
+      "section": "5.2 Effect of Model Size",
+      "section_path": "5 Ablation Studies > 5.2 Effect of Model Size",
+      "page": 8,
+      "bbox": [
+        307.3,
+        277.5,
+        525.5,
+        765.6
+      ],
+      "block_id": "p8-b27",
+      "text": "(2017) is (L=6, H=1024, A=16) with 100M parameters for the encoder, and the largest Transformer we have found in the literature is (L=64, H=512, A=2) with 235M parameters (Al-Rfou et al., 2018)."
+    },
+    {
+      "note_id": "n080",
+      "role": "condition",
+      "section": "5.2 Effect of Model Size",
+      "section_path": "5 Ablation Studies > 5.2 Effect of Model Size",
+      "page": 8,
+      "bbox": [
+        307.3,
+        277.5,
+        525.5,
+        765.6
+      ],
+      "block_id": "p8-b27",
+      "text": "However, we believe that this is the first work to demonstrate convincingly that scaling to extreme model sizes also leads to large improvements on very small scale tasks, provided that the model has been sufficiently pre-trained."
+    },
+    {
+      "note_id": "n081",
+      "role": "condition",
+      "section": "5.2 Effect of Model Size",
+      "section_path": "5 Ablation Studies > 5.2 Effect of Model Size",
+      "page": 9,
+      "bbox": [
+        72.0,
+        65.5,
+        290.3,
+        252.5
+      ],
+      "block_id": "p9-b1",
+      "text": "Both of these prior works used a featurebased approach — we hypothesize that when the model is fine-tuned directly on the downstream tasks and uses only a very small number of randomly initialized additional parameters, the taskspecific models can benefit from the larger, more expressive pre-trained representations even when downstream task data is very small."
+    },
+    {
+      "note_id": "n082",
+      "role": "method",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        72.0,
+        285.5,
+        290.3,
+        581.7
+      ],
+      "block_id": "p9-b3",
+      "text": "First, not all tasks can be easily represented by a Transformer encoder architecture, and therefore require a task-specific model architecture to be added."
+    },
+    {
+      "note_id": "n083",
+      "role": "data",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        72.0,
+        285.5,
+        290.3,
+        581.7
+      ],
+      "block_id": "p9-b3",
+      "text": "In this section, we compare the two approaches by applying BERT to the CoNLL-2003 Named Entity Recognition (NER) task (Tjong Kim Sang and De Meulder, 2003)."
+    },
+    {
+      "note_id": "n084",
+      "role": "method",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        72.0,
+        285.5,
+        290.3,
+        581.7
+      ],
+      "block_id": "p9-b3",
+      "text": "In the input to BERT, we use a case-preserving WordPiece model, and we include the maximal document context provided by the data."
+    },
+    {
+      "note_id": "n085",
+      "role": "data",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        85.6,
+        622.4,
+        276.7,
+        631.4
+      ],
+      "block_id": "p9-b6",
+      "text": "#L #H #A LM (ppl) MNLI-m MRPC SST-2"
+    },
+    {
+      "note_id": "n086",
+      "role": "data",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        307.3,
+        236.2,
+        525.5,
+        282.0
+      ],
+      "block_id": "p9-b67",
+      "text": "Table 7: CoNLL-2003 Named Entity Recognition results."
+    },
+    {
+      "note_id": "n087",
+      "role": "method",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        307.3,
+        313.5,
+        525.5,
+        351.5
+      ],
+      "block_id": "p9-b68",
+      "text": "We use the representation of the first sub-token as the input to the token-level classifier over the NER label set."
+    },
+    {
+      "note_id": "n088",
+      "role": "method",
+      "section": "5.3 Feature-based Approach with BERT",
+      "section_path": "5 Ablation Studies > 5.3 Feature-based Approach with BERT",
+      "page": 9,
+      "bbox": [
+        307.3,
+        358.0,
+        525.5,
+        450.2
+      ],
+      "block_id": "p9-b69",
+      "text": "To ablate the fine-tuning approach, we apply the feature-based approach by extracting the activations from one or more layers without fine-tuning any parameters of BERT."
+    },
+    {
+      "note_id": "n089",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 10,
+      "bbox": [
+        72.0,
+        404.5,
+        290.3,
+        458.3
+      ],
+      "block_id": "p10-b9",
+      "text": "A large annotated corpus for learning natural language inference."
+    },
+    {
+      "note_id": "n090",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 10,
+      "bbox": [
+        72.0,
+        630.4,
+        290.3,
+        684.2
+      ],
+      "block_id": "p10-b14",
+      "text": "One billion word benchmark for measuring progress in statistical language modeling. arXiv preprint arXiv:1312.3005."
+    },
+    {
+      "note_id": "n091",
+      "role": "method",
+      "section": "References",
+      "section_path": "References",
+      "page": 10,
+      "bbox": [
+        307.3,
+        142.8,
+        525.5,
+        163.7
+      ],
+      "block_id": "p10-b18",
+      "text": "A unified architecture for natural language processing: Deep"
+    },
+    {
+      "note_id": "n092",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 10,
+      "bbox": [
+        307.3,
+        350.7,
+        525.5,
+        382.6
+      ],
+      "block_id": "p10-b23",
+      "text": "ImageNet: A Large-Scale Hierarchical Image Database."
+    },
+    {
+      "note_id": "n093",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 10,
+      "bbox": [
+        307.3,
+        394.4,
+        525.5,
+        437.3
+      ],
+      "block_id": "p10-b24",
+      "text": "Automatically constructing a corpus of sentential paraphrases."
+    },
+    {
+      "note_id": "n094",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 11,
+      "bbox": [
+        72.0,
+        66.2,
+        290.3,
+        109.1
+      ],
+      "block_id": "p11-b1",
+      "text": "Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension."
+    },
+    {
+      "note_id": "n095",
+      "role": "method",
+      "section": "References",
+      "section_path": "References",
+      "page": 11,
+      "bbox": [
+        307.3,
+        66.2,
+        525.5,
+        131.0
+      ],
+      "block_id": "p11-b16",
+      "text": "Dissecting contextual word embeddings: Architecture and representation."
+    },
+    {
+      "note_id": "n096",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 11,
+      "bbox": [
+        307.3,
+        193.5,
+        525.5,
+        247.3
+      ],
+      "block_id": "p11-b18",
+      "text": "Squad: 100,000+ questions for machine comprehension of text."
+    },
+    {
+      "note_id": "n097",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 11,
+      "bbox": [
+        307.3,
+        478.9,
+        525.5,
+        521.7
+      ],
+      "block_id": "p11-b27",
+      "text": "Introduction to the conll-2003 shared task: Language-independent named entity recognition."
+    },
+    {
+      "note_id": "n098",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 11,
+      "bbox": [
+        307.3,
+        733.5,
+        525.5,
+        765.4
+      ],
+      "block_id": "p11-b33",
+      "text": "Glue: A multi-task benchmark and analysis platform"
+    },
+    {
+      "note_id": "n099",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 12,
+      "bbox": [
+        72.0,
+        251.9,
+        290.3,
+        294.7
+      ],
+      "block_id": "p12-b4",
+      "text": "A broad-coverage challenge corpus for sentence understanding through inference."
+    },
+    {
+      "note_id": "n100",
+      "role": "question",
+      "section": "References",
+      "section_path": "References",
+      "page": 12,
+      "bbox": [
+        72.0,
+        393.9,
+        290.3,
+        436.7
+      ],
+      "block_id": "p12-b10",
+      "text": "How transferable are features in deep neural networks?"
+    },
+    {
+      "note_id": "n101",
+      "role": "data",
+      "section": "References",
+      "section_path": "References",
+      "page": 12,
+      "bbox": [
+        72.0,
+        514.0,
+        290.3,
+        567.8
+      ],
+      "block_id": "p12-b12",
+      "text": "Swag: A large-scale adversarial dataset for grounded commonsense inference."
+    },
+    {
+      "note_id": "n102",
+      "role": "condition",
+      "section": "A Additional Details for BERT",
+      "section_path": "A Additional Details for BERT",
+      "page": 12,
+      "bbox": [
+        307.3,
+        295.9,
+        525.5,
+        374.6
+      ],
+      "block_id": "p12-b26",
+      "text": "Masked LM and the Masking Procedure Assuming the unlabeled sentence is my dog is hairy, and during the random masking procedure we chose the 4-th token (which corresponding to hairy), our masking procedure can be further illustrated by"
+    },
+    {
+      "note_id": "n103",
+      "role": "method",
+      "section": "A Additional Details for BERT",
+      "section_path": "A Additional Details for BERT",
+      "page": 12,
+      "bbox": [
+        307.3,
+        564.8,
+        525.5,
+        765.6
+      ],
+      "block_id": "p12-b34",
+      "text": "The advantage of this procedure is that the Transformer encoder does not know which words it will be asked to predict or which have been replaced by random words, so it is forced to keep a distributional contextual representation of every input token."
+    },
+    {
+      "note_id": "n104",
+      "role": "method",
+      "section": "A Additional Details for BERT",
+      "section_path": "A Additional Details for BERT",
+      "page": 13,
+      "bbox": [
+        72.0,
+        183.5,
+        525.5,
+        241.2
+      ],
+      "block_id": "p13-b51",
+      "text": "In addition to the architecture differences, BERT and OpenAI GPT are fine-tuning approaches, while ELMo is a feature-based approach."
+    },
+    {
+      "note_id": "n105",
+      "role": "data",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        72.0,
+        537.5,
+        290.3,
+        765.6
+      ],
+      "block_id": "p13-b61",
+      "text": "To generate each training input sequence, we sample two spans of text from the corpus, which we refer to as “sentences” even though they are typically much longer than single sentences (but can be shorter also)."
+    },
+    {
+      "note_id": "n106",
+      "role": "method",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        72.0,
+        537.5,
+        290.3,
+        765.6
+      ],
+      "block_id": "p13-b61",
+      "text": "We train with batch size of 256 sequences (256 sequences * 512 tokens = 128,000 tokens/batch) for 1,000,000 steps, which is approximately 40"
+    },
+    {
+      "note_id": "n107",
+      "role": "data",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        307.3,
+        265.0,
+        525.5,
+        575.1
+      ],
+      "block_id": "p13-b62",
+      "text": "epochs over the 3.3 billion word corpus."
+    },
+    {
+      "note_id": "n108",
+      "role": "method",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        307.3,
+        265.0,
+        525.5,
+        575.1
+      ],
+      "block_id": "p13-b62",
+      "text": "We use Adam with learning rate of 1e-4, β_{1} = 0.9, β_{2} = 0.999, L2 weight decay of 0.01, learning rate warmup over the first 10,000 steps, and linear decay of the learning rate."
+    },
+    {
+      "note_id": "n109",
+      "role": "method",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        307.3,
+        265.0,
+        525.5,
+        575.1
+      ],
+      "block_id": "p13-b62",
+      "text": "We use a dropout probability of 0.1 on all layers."
+    },
+    {
+      "note_id": "n110",
+      "role": "method",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        307.3,
+        265.0,
+        525.5,
+        575.1
+      ],
+      "block_id": "p13-b62",
+      "text": "We use a gelu activation (Hendrycks and Gimpel, 2016) rather than the standard relu, following OpenAI GPT."
+    },
+    {
+      "note_id": "n111",
+      "role": "method",
+      "section": "A.2 Pre-training Procedure",
+      "section_path": "A.2 Pre-training Procedure",
+      "page": 13,
+      "bbox": [
+        307.3,
+        265.0,
+        525.5,
+        575.1
+      ],
+      "block_id": "p13-b62",
+      "text": "Then, we train the rest 10% of the steps of sequence of 512 to learn the positional embeddings."
+    },
+    {
+      "note_id": "n112",
+      "role": "method",
+      "section": "OpenAI GPT",
+      "section_path": "OpenAI GPT",
+      "page": 14,
+      "bbox": [
+        72.0,
+        239.6,
+        290.3,
+        508.1
+      ],
+      "block_id": "p14-b5",
+      "text": "Note that in addition to the architecture differences, BERT and OpenAI GPT are finetuning approaches, while ELMo is a feature-based approach."
+    },
+    {
+      "note_id": "n113",
+      "role": "data",
+      "section": "OpenAI GPT",
+      "section_path": "OpenAI GPT",
+      "page": 14,
+      "bbox": [
+        72.0,
+        239.6,
+        290.3,
+        508.1
+      ],
+      "block_id": "p14-b5",
+      "text": "The most comparable existing pre-training method to BERT is OpenAI GPT, which trains a left-to-right Transformer LM on a large text corpus."
+    },
+    {
+      "note_id": "n114",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        333.6,
+        378.3,
+        453.0,
+        389.2
+      ],
+      "block_id": "p14-b16",
+      "text": "Benchmark Experiments."
+    },
+    {
+      "note_id": "n115",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        395.9,
+        525.5,
+        406.8
+      ],
+      "block_id": "p14-b17",
+      "text": "Our GLUE results in Table1 are obtained"
+    },
+    {
+      "note_id": "n116",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        435.9,
+        525.5,
+        488.1
+      ],
+      "block_id": "p14-b22",
+      "text": "The GLUE benchmark includes the following datasets, the descriptions of which were originally summarized in Wang et al."
+    },
+    {
+      "note_id": "n117",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        497.3,
+        525.5,
+        576.1
+      ],
+      "block_id": "p14-b23",
+      "text": "MNLI Multi-Genre Natural Language Inference is a large-scale, crowdsourced entailment classification task (Williams et al., 2018)."
+    },
+    {
+      "note_id": "n118",
+      "role": "question",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        497.3,
+        525.5,
+        576.1
+      ],
+      "block_id": "p14-b23",
+      "text": "Given a pair of sentences, the goal is to predict whether the second sentence is an entailment, contradiction, or neutral with respect to the first one."
+    },
+    {
+      "note_id": "n119",
+      "role": "condition",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        585.3,
+        525.5,
+        637.0
+      ],
+      "block_id": "p14-b24",
+      "text": "QQP Quora Question Pairs is a binary classification task where the goal is to determine if two questions asked on Quora are semantically equivalent (Chen et al., 2018)."
+    },
+    {
+      "note_id": "n120",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 14,
+      "bbox": [
+        307.3,
+        646.2,
+        525.5,
+        765.6
+      ],
+      "block_id": "p14-b25",
+      "text": "QNLI Question Natural Language Inference is a version of the Stanford Question Answering Dataset (Rajpurkar et al., 2016) which has been converted to a binary classification task (Wang et al., 2018a)."
+    },
+    {
+      "note_id": "n121",
+      "role": "question",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        487.1,
+        525.5,
+        525.2
+      ],
+      "block_id": "p15-b102",
+      "text": "SST-2 The Stanford Sentiment Treebank is a for whether the sentences in the pair are semantibinary single-sentence classification task consist- cally equivalent (Dolan and Brockett, 2005). ing of sentences extracted from movie reviews"
+    },
+    {
+      "note_id": "n122",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        307.3,
+        537.3,
+        525.5,
+        548.2
+      ],
+      "block_id": "p15-b105",
+      "text": "nary entailment task similar to MNLI, but with"
+    },
+    {
+      "note_id": "n123",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        562.7,
+        290.3,
+        573.7
+      ],
+      "block_id": "p15-b108",
+      "text": "CoLA The Corpus of Linguistic Acceptability is"
+    },
+    {
+      "note_id": "n124",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        307.3,
+        587.5,
+        525.5,
+        598.4
+      ],
+      "block_id": "p15-b111",
+      "text": "guage inference dataset (Levesque et al., 2011)."
+    },
+    {
+      "note_id": "n125",
+      "role": "question",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        589.9,
+        290.3,
+        600.8
+      ],
+      "block_id": "p15-b112",
+      "text": "the goal is to predict whether an English sentence"
+    },
+    {
+      "note_id": "n126",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        307.3,
+        601.0,
+        525.5,
+        611.9
+      ],
+      "block_id": "p15-b113",
+      "text": "The GLUE webpage notes that there are issues"
+    },
+    {
+      "note_id": "n127",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        307.3,
+        610.6,
+        525.5,
+        625.5
+      ],
+      "block_id": "p15-b115",
+      "text": "with the construction of this dataset,_{}^{15} and every"
+    },
+    {
+      "note_id": "n128",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        307.3,
+        628.1,
+        525.5,
+        639.0
+      ],
+      "block_id": "p15-b117",
+      "text": "trained system that’s been submitted to GLUE has"
+    },
+    {
+      "note_id": "n129",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        638.3,
+        525.5,
+        703.5
+      ],
+      "block_id": "p15-b118",
+      "text": "They were annotated with a score from 1 GLUE submission, we always predicted the mato 5 denoting how similar the two sentences are in"
+    },
+    {
+      "note_id": "n130",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        727.5,
+        290.3,
+        738.5
+      ],
+      "block_id": "p15-b122",
+      "text": "MRPC Microsoft Research Paraphrase Corpus"
+    },
+    {
+      "note_id": "n131",
+      "role": "data",
+      "section": "B.1 Detailed Descriptions for the GLUE",
+      "section_path": "B.1 Detailed Descriptions for the GLUE",
+      "page": 15,
+      "bbox": [
+        72.0,
+        741.1,
+        397.4,
+        754.3
+      ],
+      "block_id": "p15-b124",
+      "text": "consists of sentence pairs automatically extracted task training with MNLI."
+    },
+    {
+      "note_id": "n132",
+      "role": "data",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        72.0,
+        132.6,
+        290.3,
+        184.2
+      ],
+      "block_id": "p16-b4",
+      "text": "Figure 5 presents MNLI Dev accuracy after finetuning from a checkpoint that has been pre-trained for k steps."
+    },
+    {
+      "note_id": "n133",
+      "role": "question",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        80.7,
+        199.6,
+        290.3,
+        291.8
+      ],
+      "block_id": "p16-b5",
+      "text": "Question: Does BERT really need such a large amount of pre-training (128,000 words/batch * 1,000,000 steps) to achieve high fine-tuning accuracy?"
+    },
+    {
+      "note_id": "n134",
+      "role": "data",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        80.7,
+        199.6,
+        290.3,
+        291.8
+      ],
+      "block_id": "p16-b5",
+      "text": "Answer: Yes, BERT_{BASE} achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps."
+    },
+    {
+      "note_id": "n135",
+      "role": "finding",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        80.7,
+        199.6,
+        290.3,
+        291.8
+      ],
+      "block_id": "p16-b5",
+      "text": "Answer: Yes, BERT_{BASE} achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps."
+    },
+    {
+      "note_id": "n136",
+      "role": "condition",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        80.7,
+        199.6,
+        290.3,
+        291.8
+      ],
+      "block_id": "p16-b5",
+      "text": "Answer: Yes, BERT_{BASE} achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps."
+    },
+    {
+      "note_id": "n137",
+      "role": "question",
+      "section": "C.1 Effect of Number of Training Steps",
+      "section_path": "C.1 Effect of Number of Training Steps",
+      "page": 16,
+      "bbox": [
+        80.7,
+        305.9,
+        290.3,
+        425.2
+      ],
+      "block_id": "p16-b6",
+      "text": "Question: Does MLM pre-training converge slower than LTR pre-training, since only 15% of words are predicted in each batch rather than every word?"
+    },
+    {
+      "note_id": "n138",
+      "role": "method",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        72.0,
+        472.9,
+        290.3,
+        551.5
+      ],
+      "block_id": "p16-b9",
+      "text": "In Section 3.1, we mention that BERT uses a mixed strategy for masking the target tokens when pre-training with the masked language model (MLM) objective."
+    },
+    {
+      "note_id": "n139",
+      "role": "condition",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        72.0,
+        472.9,
+        290.3,
+        551.5
+      ],
+      "block_id": "p16-b9",
+      "text": "In Section 3.1, we mention that BERT uses a mixed strategy for masking the target tokens when pre-training with the masked language model (MLM) objective."
+    },
+    {
+      "note_id": "n140",
+      "role": "data",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        75.0,
+        596.9,
+        94.8,
+        656.3
+      ],
+      "block_id": "p16-b11",
+      "text": "MNLI Dev Accuracy 82"
+    },
+    {
+      "note_id": "n141",
+      "role": "data",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        72.0,
+        716.0,
+        290.3,
+        761.8
+      ],
+      "block_id": "p16-b23",
+      "text": "This shows the MNLI accuracy after fine-tuning, starting from model parameters that have been pre-trained for k steps."
+    },
+    {
+      "note_id": "n142",
+      "role": "data",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        307.3,
+        65.5,
+        525.5,
+        198.3
+      ],
+      "block_id": "p16-b24",
+      "text": "We report the Dev results for both MNLI and NER."
+    },
+    {
+      "note_id": "n143",
+      "role": "condition",
+      "section": "Procedures",
+      "section_path": "Procedures",
+      "page": 16,
+      "bbox": [
+        307.3,
+        359.7,
+        525.5,
+        641.5
+      ],
+      "block_id": "p16-b61",
+      "text": "However, as expected, using only the M_{ASK} strategy was problematic when applying the featurebased approach to NER."
+    }
+  ],
+  "verify": {
+    "notes": 143,
+    "verified": 143,
+    "fidelity": 1.0,
+    "failures": []
+  },
+  "matrix": {
+    "per_section": {
+      "BERT: Pre-training of Deep Bidirectional Transformers for": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "Language Understanding": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "Abstract": {
+        "question": 0,
+        "data": 0,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "arXiv:1810.04805v2 [cs.CL] 24 May 2019": {
+        "question": 0,
+        "data": 1,
+        "method": 2,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "1 Introduction": {
+        "question": 0,
+        "data": 0,
+        "method": 6,
+        "finding": 0,
+        "limitation": 1,
+        "condition": 1
+      },
+      "2 Related Work": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "2.1 Unsupervised Feature-based Approaches": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 1
+      },
+      "2.2 Unsupervised Fine-tuning Approaches": {
+        "question": 0,
+        "data": 1,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "2.3 Transfer Learning from Supervised Data": {
+        "question": 0,
+        "data": 1,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "3 BERT": {
+        "question": 1,
+        "data": 0,
+        "method": 6,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "3.1 Pre-training BERT": {
+        "question": 0,
+        "data": 4,
+        "method": 2,
+        "finding": 1,
+        "limitation": 2,
+        "condition": 2
+      },
+      "3.2 Fine-tuning BERT": {
+        "question": 1,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "4 Experiments": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "4.1 GLUE": {
+        "question": 0,
+        "data": 9,
+        "method": 3,
+        "finding": 2,
+        "limitation": 0,
+        "condition": 0
+      },
+      "4.2 SQuAD v1.1": {
+        "question": 0,
+        "data": 4,
+        "method": 2,
+        "finding": 1,
+        "limitation": 0,
+        "condition": 1
+      },
+      "84.2 91.1 85.1 91.8": {
+        "question": 0,
+        "data": 2,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "4.3 SQuAD v2.0": {
+        "question": 0,
+        "data": 3,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 1
+      },
+      "4.4 SWAG": {
+        "question": 0,
+        "data": 2,
+        "method": 1,
+        "finding": 1,
+        "limitation": 0,
+        "condition": 1
+      },
+      "5 Ablation Studies": {
+        "question": 0,
+        "data": 1,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "5.1 Effect of Pre-training Tasks": {
+        "question": 0,
+        "data": 6,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "5.2 Effect of Model Size": {
+        "question": 0,
+        "data": 1,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 2
+      },
+      "5.3 Feature-based Approach with BERT": {
+        "question": 0,
+        "data": 3,
+        "method": 4,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "6 Conclusion": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "References": {
+        "question": 1,
+        "data": 10,
+        "method": 2,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "A Additional Details for BERT": {
+        "question": 0,
+        "data": 0,
+        "method": 2,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 1
+      },
+      "A.2 Pre-training Procedure": {
+        "question": 0,
+        "data": 2,
+        "method": 5,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "A.3 Fine-tuning Procedure": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "OpenAI GPT": {
+        "question": 0,
+        "data": 1,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "Tasks": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "B Detailed Experimental Setup": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "B.1 Detailed Descriptions for the GLUE": {
+        "question": 3,
+        "data": 14,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 1
+      },
+      "C Additional Ablation Studies": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "C.1 Effect of Number of Training Steps": {
+        "question": 2,
+        "data": 2,
+        "method": 0,
+        "finding": 1,
+        "limitation": 0,
+        "condition": 1
+      },
+      "C.2 Ablation for Different Masking": {
+        "question": 0,
+        "data": 0,
+        "method": 0,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 0
+      },
+      "Procedures": {
+        "question": 0,
+        "data": 3,
+        "method": 1,
+        "finding": 0,
+        "limitation": 0,
+        "condition": 2
+      }
+    },
+    "roles_present": [
+      "condition",
+      "data",
+      "finding",
+      "limitation",
+      "method",
+      "question"
+    ],
+    "roles_missing": [],
+    "sections_without_notes": [
+      "BERT: Pre-training of Deep Bidirectional Transformers for",
+      "Language Understanding",
+      "2 Related Work",
+      "4 Experiments",
+      "6 Conclusion",
+      "A.3 Fine-tuning Procedure",
+      "Tasks",
+      "B Detailed Experimental Setup",
+      "C Additional Ablation Studies",
+      "C.2 Ablation for Different Masking"
+    ]
+  },
+  "corpus": {
+    "cases": 4,
+    "correct": 4,
+    "role_detection_accuracy": 1.0,
+    "per_case": [
+      {
+        "case": "00_complete",
+        "expected": [
+          "condition",
+          "data",
+          "finding",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "detected": [
+          "condition",
+          "data",
+          "finding",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "ok": true,
+        "notes": 9,
+        "anchor_fidelity": 1.0
+      },
+      {
+        "case": "01_no_limitation",
+        "expected": [
+          "data",
+          "finding",
+          "method",
+          "question"
+        ],
+        "detected": [
+          "data",
+          "finding",
+          "method",
+          "question"
+        ],
+        "ok": true,
+        "notes": 6,
+        "anchor_fidelity": 1.0
+      },
+      {
+        "case": "02_no_data",
+        "expected": [
+          "condition",
+          "finding",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "detected": [
+          "condition",
+          "finding",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "ok": true,
+        "notes": 7,
+        "anchor_fidelity": 1.0
+      },
+      {
+        "case": "03_no_finding",
+        "expected": [
+          "condition",
+          "data",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "detected": [
+          "condition",
+          "data",
+          "limitation",
+          "method",
+          "question"
+        ],
+        "ok": true,
+        "notes": 8,
+        "anchor_fidelity": 1.0
+      }
+    ]
+  },
+  "notes_path": "notes.md",
+  "evidence": {
+    "locator": "page + bbox + block_id per note, verified by substring",
+    "notes": 143,
+    "anchor_fidelity": 1.0,
+    "roles_present": [
+      "condition",
+      "data",
+      "finding",
+      "limitation",
+      "method",
+      "question"
+    ],
+    "roles_missing": [],
+    "sections_without_notes": [
+      "BERT: Pre-training of Deep Bidirectional Transformers for",
+      "Language Understanding",
+      "2 Related Work",
+      "4 Experiments",
+      "6 Conclusion",
+      "A.3 Fine-tuning Procedure",
+      "Tasks",
+      "B Detailed Experimental Setup",
+      "C Additional Ablation Studies",
+      "C.2 Ablation for Different Masking"
+    ]
+  },
+  "uncertainties": [
+    {
+      "kind": "role_detection",
+      "detail": "roles come from sentence patterns; a finding without a comparative verb or a number is missed and appears as a gap in the matrix"
+    },
+    {
+      "kind": "anchor_is_not_a_judgement",
+      "detail": "a verified anchor proves the excerpt sits in that block, not that the excerpt is the best evidence for the role"
+    }
+  ],
+  "elapsed_s": 3.78
+}
