@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "nanopub-kit/1.0/nanopub.json",
+  "title": "nanopub-kit nanopublication",
+  "type": "object",
+  "required": ["schema_version", "assertion", "provenance", "pubinfo"],
+  "properties": {
+    "schema_version": { "type": "string", "enum": ["nanopub-kit/1.0"] },
+    "assertion": {
+      "type": "object",
+      "required": ["claims"],
+      "properties": {
+        "claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["claim_id", "text", "atomic", "evidence"],
+            "properties": {
+              "claim_id": { "type": "string" },
+              "text": { "type": "string" },
+              "atomic": { "type": "boolean" },
+              "split_how": { "type": "string" },
+              "evidence": {
+                "type": "object",
+                "required": ["page", "bbox", "block_id", "quote"],
+                "properties": {
+                  "page": { "type": "integer" },
+                  "bbox": { "type": "array" },
+                  "block_id": { "type": "string" },
+                  "section": { "type": "string" },
+                  "quote": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["paper_sha256", "title", "authors", "year", "tool", "version"],
+      "properties": {
+        "paper_sha256": { "type": "string" },
+        "title": { "type": "string" },
+        "authors": { "type": "string" },
+        "year": { "type": "integer" },
+        "source_pages": { "type": "integer" },
+        "tool": { "type": "string" },
+        "version": { "type": "string" }
+      }
+    },
+    "pubinfo": {
+      "type": "object",
+      "required": ["created_at", "license"],
+      "properties": {
+        "created_at": { "type": "string" },
+        "license": { "type": "string" },
+        "generator": { "type": "string" }
+      }
+    }
+  }
+}
