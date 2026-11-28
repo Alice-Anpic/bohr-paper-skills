@@ -1,0 +1,471 @@
+{
+  "schema_version": "nanopub-kit/1.0",
+  "assertion": {
+    "claims": [
+      {
+        "claim_id": "c001",
+        "text": "In this paper, we improve the fine-tuning based approaches by proposing BERT: Bidirectional Encoder Representations",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 1,
+          "bbox": [
+            307.3,
+            225.2,
+            525.5,
+            670.8
+          ],
+          "block_id": "p1-b13",
+          "section": "1 Introduction",
+          "quote": "In this paper, we improve the fine-tuning based approaches by proposing BERT: Bidirectional Encoder Representations"
+        }
+      },
+      {
+        "claim_id": "c002",
+        "text": "Unlike left-to-right language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 2,
+          "bbox": [
+            72.0,
+            65.5,
+            290.3,
+            184.8
+          ],
+          "block_id": "p2-b1",
+          "section": "1 Introduction",
+          "quote": "Unlike left-to-right language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer."
+        }
+      },
+      {
+        "claim_id": "c003",
+        "text": "(2018), which uses unidirectional language models for pre-training, BERT uses masked language models to enable pretrained deep bidirectional representations.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 2,
+          "bbox": [
+            74.1,
+            194.4,
+            290.3,
+            313.7
+          ],
+          "block_id": "p2-b2",
+          "section": "1 Introduction",
+          "quote": "(2018), which uses unidirectional language models for pre-training, BERT uses masked language models to enable pretrained deep bidirectional representations."
+        }
+      },
+      {
+        "claim_id": "c004",
+        "text": "• We show that pre-trained representations reduce the need for many heavily-engineered taskspecific architectures.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 2,
+          "bbox": [
+            74.1,
+            324.5,
+            290.3,
+            416.7
+          ],
+          "block_id": "p2-b3",
+          "section": "1 Introduction",
+          "quote": "• We show that pre-trained representations reduce the need for many heavily-engineered taskspecific architectures."
+        }
+      },
+      {
+        "claim_id": "c005",
+        "text": "BERT is the first finetuning based representation model that achieves state-of-the-art performance on a large suite of sentence-level and token-level tasks, outperforming many task-specific architectures.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 2,
+          "bbox": [
+            74.1,
+            324.5,
+            290.3,
+            416.7
+          ],
+          "block_id": "p2-b3",
+          "section": "1 Introduction",
+          "quote": "BERT is the first finetuning based representation model that achieves state-of-the-art performance on a large suite of sentence-level and token-level tasks, outperforming many task-specific architectu"
+        }
+      },
+      {
+        "claim_id": "c006",
+        "text": "(2018) shows that the cloze task can be used to improve the robustness of text generation models.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 2,
+          "bbox": [
+            307.3,
+            65.5,
+            525.5,
+            511.7
+          ],
+          "block_id": "p2-b9",
+          "section": "2.1 Unsupervised Feature-based Approaches",
+          "quote": "(2018) shows that the cloze task can be used to improve the robustness of text generation models."
+        }
+      },
+      {
+        "claim_id": "c007",
+        "text": "^{5}The final model achieves 97%-98% accuracy on NSP. ^{6}The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 4,
+          "bbox": [
+            307.3,
+            733.8,
+            525.5,
+            765.1
+          ],
+          "block_id": "p4-b8",
+          "section": "3.1 Pre-training BERT",
+          "quote": "^{5}The final model achieves 97%-98% accuracy on NSP. ^{6}The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP."
+        }
+      },
+      {
+        "claim_id": "c008",
+        "text": "^{7}For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%. ^{8}See (10) in https://gluebenchmark.com/faq.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 5,
+          "bbox": [
+            307.3,
+            723.8,
+            525.5,
+            765.1
+          ],
+          "block_id": "p5-b59",
+          "section": "4.1 GLUE",
+          "quote": "^{7}For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%. ^{8}See (10) in https://gluebenchmark.com/faq."
+        }
+      },
+      {
+        "claim_id": "c009",
+        "text": "BERT_{BASE} and BERT_{LARGE} outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 6,
+          "bbox": [
+            72.0,
+            414.5,
+            290.3,
+            629.3
+          ],
+          "block_id": "p6-b23",
+          "section": "4.1 GLUE",
+          "quote": "BERT_{BASE} and BERT_{LARGE} outperform all systems on all tasks by a substantial margin, obtaining 4.5% and 7.0% respective average accuracy improvement over the prior state of the art."
+        }
+      },
+      {
+        "claim_id": "c010",
+        "text": "We find that BERT_{LARGE} significantly outperforms BERT_{BASE} across all tasks, especially those with very little training data.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 6,
+          "bbox": [
+            72.0,
+            414.5,
+            290.3,
+            629.3
+          ],
+          "block_id": "p6-b23",
+          "section": "4.1 GLUE",
+          "quote": "We find that BERT_{LARGE} significantly outperforms BERT_{BASE} across all tasks, especially those with very little training data."
+        }
+      },
+      {
+        "claim_id": "c011",
+        "text": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 6,
+          "bbox": [
+            307.3,
+            420.6,
+            525.5,
+            732.0
+          ],
+          "block_id": "p6-b31",
+          "section": "4.2 SQuAD v1.1",
+          "quote": "Our best performing system outperforms the top leaderboard system by +1.5 F1 in ensembling"
+        }
+      },
+      {
+        "claim_id": "c012",
+        "text": "+1.3 F1 as a single system.",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 6,
+          "bbox": [
+            307.3,
+            420.6,
+            525.5,
+            732.0
+          ],
+          "block_id": "p6-b31",
+          "section": "4.2 SQuAD v1.1",
+          "quote": "+1.3 F1 as a single system."
+        }
+      },
+      {
+        "claim_id": "c013",
+        "text": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 6,
+          "bbox": [
+            307.3,
+            420.6,
+            525.5,
+            732.0
+          ],
+          "block_id": "p6-b31",
+          "section": "4.2 SQuAD v1.1",
+          "quote": "In fact, our single BERT model outperforms the top ensemble system in terms of F1 score."
+        }
+      },
+      {
+        "claim_id": "c014",
+        "text": "BERT_{LARGE} outperforms the authors’ baseline ESIM+ELMo system by +27.1%",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 7,
+          "bbox": [
+            307.3,
+            434.7,
+            525.5,
+            690.6
+          ],
+          "block_id": "p7-b72",
+          "section": "4.4 SWAG",
+          "quote": "BERT_{LARGE} outperforms the authors’ baseline ESIM+ELMo system by +27.1%"
+        }
+      },
+      {
+        "claim_id": "c015",
+        "text": "OpenAI GPT by 8.3%.",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 7,
+          "bbox": [
+            307.3,
+            434.7,
+            525.5,
+            690.6
+          ],
+          "block_id": "p7-b72",
+          "section": "4.4 SWAG",
+          "quote": "OpenAI GPT by 8.3%."
+        }
+      },
+      {
+        "claim_id": "c016",
+        "text": "This does significantly improve results on SQuAD, but the",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 8,
+          "bbox": [
+            72.0,
+            386.3,
+            290.3,
+            765.6
+          ],
+          "block_id": "p8-b24",
+          "section": "5.1 Effect of Pre-training Tasks",
+          "quote": "This does significantly improve results on SQuAD, but the"
+        }
+      },
+      {
+        "claim_id": "c017",
+        "text": "It is also perhaps surprising that we are able to achieve such significant improvements on top of models which are already quite large relative to the existing literature.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 8,
+          "bbox": [
+            307.3,
+            277.5,
+            525.5,
+            765.6
+          ],
+          "block_id": "p8-b27",
+          "section": "5.2 Effect of Model Size",
+          "quote": "It is also perhaps surprising that we are able to achieve such significant improvements on top of models which are already quite large relative to the existing literature."
+        }
+      },
+      {
+        "claim_id": "c018",
+        "text": "First, not all tasks can be easily represented by a Transformer encoder architecture, and therefore require a task-specific model architecture to be added.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 9,
+          "bbox": [
+            72.0,
+            285.5,
+            290.3,
+            581.7
+          ],
+          "block_id": "p9-b3",
+          "section": "5.3 Feature-based Approach with BERT",
+          "quote": "First, not all tasks can be easily represented by a Transformer encoder architecture, and therefore require a task-specific model architecture to be added."
+        }
+      },
+      {
+        "claim_id": "c019",
+        "text": "In particular, these results enable even low-resource tasks to benefit from deep unidirectional architectures.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 9,
+          "bbox": [
+            307.3,
+            619.2,
+            525.5,
+            752.1
+          ],
+          "block_id": "p9-b72",
+          "section": "6 Conclusion",
+          "quote": "In particular, these results enable even low-resource tasks to benefit from deep unidirectional architectures."
+        }
+      },
+      {
+        "claim_id": "c020",
+        "text": "To isolate the effect of these differences, we perform ablation experiments in Section 5.1 which demonstrate that the majority of the improvements are in fact coming from the two pre-training tasks",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 14,
+          "bbox": [
+            307.3,
+            65.5,
+            525.5,
+            130.6
+          ],
+          "block_id": "p14-b10",
+          "section": "OpenAI GPT",
+          "quote": "To isolate the effect of these differences, we perform ablation experiments in Section 5.1 which demonstrate that the majority of the improvements are in fact coming from the two pre-training tasks"
+        }
+      },
+      {
+        "claim_id": "c021",
+        "text": "the bidirectionality they enable.",
+        "atomic": true,
+        "split_how": "coordination",
+        "evidence": {
+          "page": 14,
+          "bbox": [
+            307.3,
+            65.5,
+            525.5,
+            130.6
+          ],
+          "block_id": "p14-b10",
+          "section": "OpenAI GPT",
+          "quote": "the bidirectionality they enable."
+        }
+      },
+      {
+        "claim_id": "c022",
+        "text": "Question: Does BERT really need such a large amount of pre-training (128,000 words/batch * 1,000,000 steps) to achieve high fine-tuning accuracy?",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 16,
+          "bbox": [
+            80.7,
+            199.6,
+            290.3,
+            291.8
+          ],
+          "block_id": "p16-b5",
+          "section": "C.1 Effect of Number of Training Steps",
+          "quote": "Question: Does BERT really need such a large amount of pre-training (128,000 words/batch * 1,000,000 steps) to achieve high fine-tuning accuracy?"
+        }
+      },
+      {
+        "claim_id": "c023",
+        "text": "Answer: Yes, BERT_{BASE} achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 16,
+          "bbox": [
+            80.7,
+            199.6,
+            290.3,
+            291.8
+          ],
+          "block_id": "p16-b5",
+          "section": "C.1 Effect of Number of Training Steps",
+          "quote": "Answer: Yes, BERT_{BASE} achieves almost 1.0% additional accuracy on MNLI when trained on 1M steps compared to 500k steps."
+        }
+      },
+      {
+        "claim_id": "c024",
+        "text": "However, in terms of absolute accuracy the MLM model begins to outperform the LTR model almost immediately.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 16,
+          "bbox": [
+            80.7,
+            305.9,
+            290.3,
+            425.2
+          ],
+          "block_id": "p16-b6",
+          "section": "C.1 Effect of Number of Training Steps",
+          "quote": "However, in terms of absolute accuracy the MLM model begins to outperform the LTR model almost immediately."
+        }
+      },
+      {
+        "claim_id": "c025",
+        "text": "Note that the purpose of the masking strategies is to reduce the mismatch between pre-training and fine-tuning, as the [MASK] symbol never appears during the fine-tuning stage.",
+        "atomic": false,
+        "split_how": "whole",
+        "evidence": {
+          "page": 16,
+          "bbox": [
+            307.3,
+            65.5,
+            525.5,
+            198.3
+          ],
+          "block_id": "p16-b24",
+          "section": "Procedures",
+          "quote": "Note that the purpose of the masking strategies is to reduce the mismatch between pre-training and fine-tuning, as the [MASK] symbol never appears during the fine-tuning stage."
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "paper_sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+    "authors": "Devlin, J.; Chang, M.-W.; Lee, K.; Toutanova, K.",
+    "year": 2019,
+    "source_pages": 16,
+    "tool": "nanopub-kit",
+    "version": "1.0.0"
+  },
+  "pubinfo": {
+    "created_at": "2026-11-26T05:11:33Z",
+    "license": "CC-BY-4.0",
+    "generator": "nanopub-kit/1.0.0"
+  }
+}
